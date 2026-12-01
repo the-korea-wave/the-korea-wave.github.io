@@ -1,29 +1,31 @@
 ---
-title: "Korea’s Weekly Box Office Revenue Falls 5% as Top Three Gain Share"
+title: "Korea’s Top-10 Box Office Sales Fall 5% as Top Three Gain Share"
 date: "2026-12-01"
 draft: false
-description: "Korean box office revenue fell 5% in week 48, while the top three films increased their share of sales to 52.2%."
+description: "Sales of the top 10 films at South Korea’s box office fell 5% in week 48, while the top three films increased their share of sales to 52.2%."
 slug: "koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share"
-keywords: ["Korean box office", "weekly ticket sales", "Heavy Snow", "KOBIS"]
+keywords: ["Korean box office", "weekly ticket sales", "White Blast", "KOBIS"]
 categories: ["Film & Box Office"]
 media_type: "news"
 news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do"], "issue_cluster_id": "c-2b80cba1356c"}
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share.jpg"
 ---
 
-South Korea’s box office revenue fell 5.0% in week 48 of 2026, even as the three highest-ranked films took a larger share of sales. Their combined share rose from 50.3% to 52.2%, according to KOBIS data.
+Combined sales of the top 10 films at South Korea’s box office fell 5.0% in week 48 of 2026, even as the three highest-ranked films took a larger share of sales. Their combined share rose from 50.3% to 52.2%, according to KOBIS data.
 
-## *Heavy Snow* holds the lead
+## *White Blast* holds the lead
 
-*Heavy Snow* (폭설) ranked first with ₩3,701,229,160 in weekly revenue and 379,692 admissions. Its cumulative audience reached 802,913.
+*White Blast* (폭설) ranked first with ₩3,701,229,160 in weekly revenue and 379,692 admissions. Its cumulative audience reached 802,913.
 
-New entry *Hex: Witch Kingdom* (헥스: 마녀왕국) placed second with ₩1,543,403,430 and 162,559 admissions. *Sad Tropics* (슬픈 열대) followed in third with ₩1,253,186,410 and 132,057 admissions.
+New entry *HEXED* (헥스: 마녀왕국) placed second with ₩1,543,403,430 and 162,559 admissions. *Tristes Tropiques* (슬픈 열대) followed in third with ₩1,253,186,410 and 132,057 admissions.
 
 ## New arrivals reshape the chart
 
-Four films entered the weekly ranking, including *Hex: Witch Kingdom*, *Sad Tropics* and *Meet the Parents 4*. The latter ranked eighth with 23,591 admissions. Five films moved down the chart, while none moved up.
+Four films entered the weekly ranking, including *HEXED*, *Tristes Tropiques* and *Focker In-Law*. The latter ranked eighth with 23,591 admissions. Five films moved down the chart, while none moved up.
 
-The higher concentration of revenue among the top three came during a week of falling sales overall. KOBIS did not provide a weekly total in the figures reported here, so the 5.0% decline does not indicate how much revenue the market lost in won.
+The higher concentration of revenue among the top three came during a week of falling top-10 sales. The 5.0% figure covers the top 10 films only, not the whole market.
+
+*Correction (2026-12-01): An earlier version used unofficial English titles for four films and described the 5.0% decline as a market-wide figure. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
