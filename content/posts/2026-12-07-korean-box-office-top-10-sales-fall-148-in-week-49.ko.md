@@ -17,7 +17,7 @@ og_image: "images/posts/korean-box-office-top-10-sales-fall-148-in-week-49.jpg"
 
 ‘극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스’는 관객 17만 3113명, 매출 17억 1000만 원으로 2위에 올랐다. ‘헥스: 마녀왕국’은 관객 10만 8000명, 매출 9억 8200만 원으로 3위를 차지했다.
 
-새로 진입한 작품 중 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’는 6위, 특별판으로 집계된 ‘듄: 파트 2 특별판’은 8위였다. 순위가 내려간 영화는 5편이었고, 올라간 영화는 없었다.
+새로 진입한 작품 중 ‘아기상어 크리스마스 스페셜: 산타 선발 대회’는 6위, 특별판으로 집계된 ‘듄: 파트 2 특별판’은 8위였다. 지난주에도 10위 안에 있던 영화 중 5편은 순위가 내려갔고, 오른 영화는 없었다.
 
 ## 상위 3편의 매출 비중 축소
 
@@ -33,10 +33,9 @@ og_image: "images/posts/korean-box-office-top-10-sales-fall-148-in-week-49.jpg"
 | 매출액(상위 10편) | 1위 작품의 상위 10편 매출 점유율 | 32.38% | 2026-W49 |
 
 <details class="sources">
-<summary>Sources (2) — KOBIS (Korean Film Council) · Wikipedia</summary>
+<summary>Sources (1) — KOBIS (Korean Film Council)</summary>
 <ul>
 <li><a href="https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do">KOBIS (Korean Film Council)</a>, 2026-11-30</li>
-<li><a href="https://en.wikipedia.org/wiki/JJ_Project">Wikipedia</a></li>
 </ul>
 <p>출처: 영화진흥위원회 영화관입장권통합전산망(KOBIS)</p>
 </details>
