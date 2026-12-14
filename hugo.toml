@@ -3,7 +3,7 @@ baseURL = "https://wave.koreasignals.com/"
 title = "The Korea Wave"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-languageCode = "en-US"
+locale = "en-US"
 enableRobotsTXT = true
 timeZone = "Asia/Seoul"
 
