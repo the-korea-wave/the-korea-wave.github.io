@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 date: 2026-07-07
 media_type: "webpage"
-description: "Privacy Policy for The Korea Wave, including how third-party vendors use cookies for advertising."
+description: "How The Korea Wave handles data and how ad vendors use cookies on this site."
 ---
 
 _Last updated: July 7, 2026_
@@ -13,7 +13,7 @@ This policy explains what data is collected on **The Korea Wave** (this website)
 
 Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to users based on their visits to this site and/or other sites on the internet.
 
-Users may opt out of personalized advertising by visiting [Google's Ads Settings](https://adssettings.google.com/). Alternatively, users can opt out of a third-party vendor's use of cookies for personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/choices/).
+Users may opt out of personalized advertising by visiting [Google's Ads Settings](https://adssettings.google.com/). Alternatively, users can opt out of a third-party vendor's use of cookies for personalized advertising by visiting [www.aboutads.info](https://optout.aboutads.info/).
 
 ## Analytics cookies
 

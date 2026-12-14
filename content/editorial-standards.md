@@ -2,7 +2,7 @@
 title: "Editorial Standards"
 date: 2026-08-26
 media_type: "webpage"
-description: "How The Korea Wave is edited: sourcing rules, the role of AI in drafting, publication checks, and how we handle corrections."
+description: "How we source, draft with AI, check and correct articles at The Korea Wave."
 ---
 
 [한국어 안내](#ko)
