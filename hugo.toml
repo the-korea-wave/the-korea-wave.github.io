@@ -83,6 +83,12 @@ timeZone = "Asia/Seoul"
       label_taxonomy_empty     = "아직 분류가 없습니다."
       label_view_all           = "전체 보기 →"
 
+    # ko 카테고리 표시명(2026-12-14, 테마 partials/term-title.html) — 표시만 바꾼다. URL·term 키·en/ko 짝·noindex는 그대로.
+    # 키 = 카테고리 URL 슬러그, 값 = 평범한 직역(기획 검토 대상).
+    [languages.ko.params.category_names]
+      "film--box-office" = "영화·박스오피스"  # Film & Box Office
+      "music--k-pop" = "음악·K팝"  # Music & K-pop
+
 # 홈에서 검색 색인(index.json) + LLM 인덱스(llms.txt) 생성 — media-hugo-shared 모듈 소비
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
