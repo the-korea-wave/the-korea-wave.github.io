@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 date: 2026-07-07
 media_type: "webpage"
-description: "How The Korea Wave handles data and how ad vendors use cookies on this site."
+description: "Privacy Policy for The Korea Wave, including how third-party vendors use cookies for advertising."
 ---
 
 _Last updated: July 7, 2026_

@@ -2,7 +2,7 @@
 title: "About The Korea Wave"
 date: 2026-07-07
 media_type: "webpage"
-description: "About The Korea Wave: analysis of Korea’s film and performing-arts business."
+description: "About The Korea Wave — industry and business analysis of K-pop, K-drama, and Korean entertainment, with our editorial and AI-use policy."
 ---
 
 [한국어 안내](#ko)
