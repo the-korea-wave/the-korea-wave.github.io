@@ -36,6 +36,11 @@ timeZone = "Asia/Seoul"
       name   = "Privacy"
       pageRef = "/privacy/"
       weight = 5
+    [languages.en.params]
+      home_title = "The Korea Wave — K-Pop, Box Office & Performing Arts Analysis"
+    [languages.en.params.category_descriptions]
+      "film--box-office" = "Business analysis of South Korea's film market, weekly KOBIS box-office revenue, audience admissions, and cinema distribution trends."
+      "music--k-pop" = "Coverage of K-pop, concerts, musicals, and Korea's live performing-arts market backed by KOPIS ticketing data and industry disclosures."
   [languages.ko]
     label = "한국어"
     weight = 2
@@ -48,6 +53,7 @@ timeZone = "Asia/Seoul"
       pageRef = "/categories/"
       weight = 2
     [languages.ko.params]
+      home_title = "The Korea Wave — 한국 엔터테인먼트·공연 분석"
       label_byline = "편집 책임"
       author_url = "https://wave.koreasignals.com/editorial-standards/#ko"
       # F4/B-5: ko 전용 소셜 메타 — 없으면 영문 description + og:locale=en_US가
@@ -62,6 +68,7 @@ timeZone = "Asia/Seoul"
       date_format              = "2006년 1월 2일"
       label_ai_image           = "AI 생성 이미지"
       label_all_categories     = "← 모든 카테고리"
+      label_all_keywords       = "← 모든 키워드"
       label_categories         = "카테고리"
       label_categories_desc    = "카테고리별 기사를 살펴보세요."
       label_count_suffix       = "개 기사"
@@ -89,6 +96,24 @@ timeZone = "Asia/Seoul"
       "film--box-office" = "영화·박스오피스"  # Film & Box Office
       "music--k-pop" = "음악·K팝"  # Music & K-pop
 
+    [languages.ko.params.category_descriptions]
+      "film--box-office" = "영화관입장권통합전산망(KOBIS) 통계로 한국 영화 시장과 주간 박스오피스를 분석합니다."
+      "music--k-pop" = "공연예술통합전산망(KOPIS) 티켓 자료로 K팝·콘서트·뮤지컬 등 공연 산업을 분석합니다."
+
+    # ko 판에는 별도 번역 파일이 없는 신뢰·정책 페이지를 한국어 섹션 앵커로 푸터에 연결한다(E-E-A-T).
+    [[languages.ko.params.footer_fallback_links]]
+      label = "소개"
+      url   = "/about/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "편집 원칙"
+      url   = "/editorial-standards/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "연락처"
+      url   = "/contact/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "개인정보처리방침"
+      url   = "/privacy/"
+
 # 홈에서 검색 색인(index.json) + LLM 인덱스(llms.txt) 생성 — media-hugo-shared 모듈 소비
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
@@ -104,6 +129,8 @@ timeZone = "Asia/Seoul"
   tier           = "B"
   websubhub      = "https://pubsubhubbub.appspot.com/"
   googleprune    = true  # 축 A 없는 글은 구글에만 noindex·사이트맵 제외(테마 is-google-pruned.html). false로 되돌리면 원복
+  noindex_keywords = true  # 자동 부여 키워드 중복 아카이브의 크롤 예산 분산 방지(noindex,follow)
+  noindex_section_posts = true  # 홈 피드와 중복되고 내부 유입이 없는 /posts/ 섹션 루트 제외(noindex,follow)
   description    = "Analysis of the business of Korean entertainment using Korean box-office and performing-arts data, with links to the underlying sources."
   og_site_name   = "The Korea Wave"
   og_locale      = "en_US"
@@ -137,6 +164,7 @@ timeZone = "Asia/Seoul"
   label_recent              = "Recent Articles"
   label_categories          = "Categories"
   label_all_categories      = "← All Categories"
+  label_all_keywords        = "← All Keywords"
   label_related             = "Related Articles"
   label_no_posts            = "No articles in this category."
   label_count_suffix        = " articles"
