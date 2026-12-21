@@ -1401,6 +1401,24 @@
       "slug_hint": "musicals-claim-42-of-koreas-weekly-performance-top-50",
       "title": "Musicals Claim 42% of Korea’s Weekly Performance Top 50",
       "url": "https://wave.koreasignals.com/posts/musicals-claim-42-of-koreas-weekly-performance-top-50/"
+    },
+    {
+      "content_id": "synd:c-f7793fa4ce72",
+      "gate_version": "1.4.0",
+      "keywords": [
+        "Korea box office",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "KOBIS",
+        "film sales"
+      ],
+      "language": "en",
+      "path": "content/posts/2026-12-22-avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office.md",
+      "platform": "github_site",
+      "published_at": "2026-12-21T23:59:23.507679Z",
+      "slug_hint": "avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office",
+      "title": "Avengers: Doomsday drives sharp rise in Korea’s weekly box office",
+      "url": "https://wave.koreasignals.com/posts/avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office/"
     }
   ],
   "version": 1
