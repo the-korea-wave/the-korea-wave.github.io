@@ -13,15 +13,15 @@ og_image: "images/posts/avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box
 
 South Korea’s top 10 films recorded a 457.5% increase in weekly ticket sales in week 51 of 2026, led by the arrival of *Avengers: Doomsday* (어벤져스: 둠스데이). It topped the chart with ₩29.64 billion in sales and 2,778,083 admissions.
 
-## Two releases take the lead
+## Two Dec. 16 releases take the lead
 
-*Dune: Part Three* (듄: 파트 3) entered at No. 2 with ₩6.73 billion in sales and 546,150 admissions. KOBIS reported that the top three films’ share of sales rose from 43.9% to 92.4% over the week.
+*Dune: Part Three* (듄: 파트 3), released the same day, rose to No. 2 from No. 53 in the week before its release with ₩6.73 billion in sales and 546,150 admissions. KOBIS reported that the top three films’ share of sales rose from 43.9% to 92.4% over the week.
 
 *Crayon Shin-chan the Movie: Spooky! My Yokai Vacation* (극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스) placed third with ₩701.3 million in sales. The gap between it and the two new leaders shows how heavily the week’s business rested on the biggest releases.
 
-## New entries reshape the chart
+## Few films moved up
 
-The third new entry, *LIM YOUNG WOONGㅣIM HERO THE STADIUM 2* (임영웅ㅣ아임 히어로 더 스타디움 2), ranked tenth with ₩276.7 million in sales and 11,355 admissions. Six films fell in the rankings, and none moved up.
+*LIM YOUNG WOONG | IM HERO THE STADIUM 2* (임영웅ㅣ아임 히어로 더 스타디움 2) rose one place to tenth with ₩276.7 million in sales and 11,355 admissions. It and *Dune: Part Three* were the only films to move up, while six films fell. *Avengers: Doomsday* was the week’s only new entry.
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
