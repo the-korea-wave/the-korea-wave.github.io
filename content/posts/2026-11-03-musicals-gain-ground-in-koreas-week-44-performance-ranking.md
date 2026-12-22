@@ -17,13 +17,15 @@ Musicals took 36% of Korea’s top 50 performances in week 44 of 2026, up from 2
 
 *Rebecca* ranked second overall, *Frozen* fourth and *Elisabeth* seventh. Popular music held seven of the top 10 places, led by NMIXX’s Incheon finale at No. 1. Concerts by Lee Seung-yoon in Goyang and Kyuhyun in Seoul placed third and fifth.
 
-The remaining four places in the top 50 went to two plays, one dance performance and one classical music performance. The leading genre’s share rose from 54% to 56%, showing that musicals gained ground within a ranking still led by popular music.
+The remaining four places in the top 50 went to two plays, one dance performance and one classical music performance. Popular music remained the largest genre, and its share also rose, from 54% to 56%.
 
 ## New entries reshape the chart
 
 Thirty-five productions entered the top 50 during the week, including the NMIXX, Lee Seung-yoon and Kyuhyun shows. Six productions moved up the ranking and eight moved down.
 
 Seven of the top 10 performances were in Seoul. The other three were in Incheon, Goyang and Daegu, with Lee Mujin’s tour concert taking the Daegu spot at No. 10.
+
+*Correction (2026-12-22): An earlier version cited the rise from 54% to 56% as showing that musicals gained ground. That figure is popular music's share; musicals rose from 26% to 36%.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

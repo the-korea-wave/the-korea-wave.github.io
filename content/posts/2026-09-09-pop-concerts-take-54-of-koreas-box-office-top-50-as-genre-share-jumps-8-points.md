@@ -27,9 +27,11 @@ The concentration figure tells the same story from another angle. The leading ge
 
 ## Why the Balance Is Tilting
 
-The pattern in the data points to supply as the driver. A 28-production intake in one week is a heavy rotation for a 50-slot chart, and when that intake skews toward one-off and short-run concerts, the ranking naturally tilts toward pop music even if musical attendance holds steady. Musicals like "Dracula" and "Dear Evan Hansen" run for weeks or months and accumulate sales continuously; concerts spike, chart, and exit. A week in which Kim Dong-ryul, a major international act, a festival, and a two-city indie tour all go on sale or on stage at once will compress the musicals' presence regardless of their underlying health.
+The pattern in the data points to supply as the driver. A 28-production intake in one week is a heavy rotation for a 50-slot chart, and when that intake skews toward one-off and short-run concerts, the ranking naturally tilts toward pop music even if musical attendance holds steady. Musicals like "Dracula" and "Dear Evan Hansen" run for weeks or months; concerts spike, chart, and exit. A week in which Kim Dong-ryul, a major international act, a festival, and a two-city indie tour all go on sale or on stage at once will compress the musicals' presence regardless of their underlying health.
 
-The question for the coming weeks is whether the 54% share marks a seasonal peak or a new baseline. With autumn touring schedules filling out and year-end musical season still ahead, the two blocs are set to keep trading points — but for now, the concert stage is where Korean audiences are spending.
+The question for the coming weeks is whether the 54% share marks a seasonal peak or a new baseline. With autumn touring schedules filling out and year-end musical season still ahead, the two blocs are set to keep trading points — but for now, concerts hold more than half of the ranked places.
+
+*Correction (2026-12-22): An earlier version referred to ticket sales and audience spending. The ranking figures used in this article count places in the top 50 and do not show sales or spending, so those statements have been removed.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
