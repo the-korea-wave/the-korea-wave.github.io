@@ -2,7 +2,7 @@
 title: "Classical Music Gains Ground in Korea's Live Performance Market as Chart Turnover Accelerates"
 date: "2026-09-02"
 draft: false
-description: "Korea's weekly performance box office shows classical music's share rising from 4% to 6%, with 34 new productions entering the top 50 and concentration easing."
+description: "Korea's weekly performance box office shows classical music's share rising from 4% to 6%, with 34 new productions entering the top 50."
 slug: "classical-music-gains-ground-in-koreas-live-performance-market-as-chart-turnover"
 keywords: ["Korea performing arts", "classical music", "KOPIS", "box office", "musicals", "K-pop concerts"]
 categories: ["Music & K-pop"]
@@ -23,13 +23,15 @@ Musicals filled much of the remaining space with 16 entries, led by two producti
 
 Against that backdrop, classical music's move from two chart entries to three is modest in absolute terms but notable as a share shift. Western classical repertoire held 6% of the top 50, up from 4% the week before. Theater matched classical with three entries, while dance and circus/magic productions held two apiece.
 
-The genre's gain coincided with a slight loosening of the market's concentration: the combined share of the leading genres fell from 50% to 48%. In a chart where pop music and musicals together account for 40 of 50 slots, even small movements in the remaining tail change the texture of what audiences can find in the ranking.
+Pop music was the largest genre, with 24 of the 50 places (48%). In a chart where pop music and musicals together account for 40 of 50 slots, even small movements in the remaining tail change the texture of what audiences can find in the ranking.
 
 ## Turnover as the Week's Defining Feature
 
 The more telling number may be churn. With 34 of 50 positions occupied by newcomers, more than two-thirds of the chart turned over in a single week — a pattern driven by the concert calendar, where major pop acts open and close runs quickly, in contrast to musicals' long engagements. The imbalance between risers (4) and fallers (11) among returning titles reflects that squeeze: incumbent productions largely gave ground as the new wave of concerts arrived.
 
-Whether classical music holds its expanded share will depend on how the genre's typically shorter engagement cycles interact with that churn. For now, the week's data points to a market that remains concert- and musical-led, but marginally less so than before.
+Whether classical music holds its expanded share will depend on how the genre's typically shorter engagement cycles interact with that churn. For now, the week's data points to a market that remains concert- and musical-led.
+
+*Correction (2026-12-22): An earlier version said the combined share of the leading genres fell from 50% to 48% and that the chart had become less concentrated. The 48% is popular music's share alone (24 of 50 places), so those statements have been removed.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

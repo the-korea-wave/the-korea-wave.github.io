@@ -11,17 +11,19 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-rise-to-46-of-koreas-weekly-box-office-top-50.jpg"
 ---
 
-Musicals accounted for 23 of the 50 productions in Korea’s weekly performance box office ranking, lifting their share from 36% to 46%. The 10 percentage point gain brought musicals nearly level with popular music, which had 22 entries.
+Musicals accounted for 23 of the 50 productions in Korea’s weekly performance box office ranking, lifting their share from 36% to 46%. The 10 percentage point gain lifted musicals past popular music, which had 22 entries.
 
 ## New arrivals reshape the ranking
 
 Twenty-eight productions entered the top 50 this week. Among them were the Busan run of *Hamilton*, which debuted at No. 2, HYUKOH’s Seoul tour stop at No. 3, and TOUCHED’s *HIGHLIGHT Ⅴ* concert at No. 5. Six productions rose in the ranking, while 15 fell.
 
-The remaining top 50 entries comprised three plays, one dance production and one circus or magic production. KOPIS’s measure of concentration in the leading genre declined from 52% to 46%, despite musicals’ growing presence.
+The remaining top 50 entries comprised three plays, one dance production and one circus or magic production. The largest genre changed: popular music led the previous week with 52% of places, while musicals now lead with 46%.
 
 ## Concerts retain the top spot
 
 Sung Si-kyung’s year-end concert ranked No. 1. Popular music productions held six of the top 10 places; musicals held four, including *Chicago* at No. 7, *A Tale of Two Cities* at No. 8 and *The Phantom of the Opera* 40th anniversary special season at No. 9.
+
+*Correction (2026-12-22): An earlier version said musicals came nearly level with popular music and that concentration in the leading genre fell from 52% to 46%. Musicals (23 entries) overtook popular music (22), and the two percentages belong to different genres: 52% was popular music's share the previous week, and 46% is musicals' share this week.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

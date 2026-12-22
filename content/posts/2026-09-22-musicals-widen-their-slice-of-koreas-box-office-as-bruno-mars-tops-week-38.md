@@ -1,8 +1,8 @@
 ---
-title: "Musicals Widen Their Slice of Korea's Box Office as Bruno Mars Tops Week 38"
+title: "Musicals Widen Their Slice of Korea's Top 50 Performance Ranking as Bruno Mars Tops Week 38"
 date: "2026-09-22"
 draft: false
-description: "KOPIS data for week 38 of 2026 shows musicals rising to 30% of Korea's performance box office, with 39 new entries led by Bruno Mars and Cho Yong-pil."
+description: "KOPIS data for week 38 of 2026 shows musicals rising to 30% of the 50 ranked performances, with 39 new entries led by Bruno Mars and Cho Yong-pil."
 slug: "musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38"
 keywords: ["Korea performance market", "KOPIS", "musicals", "Bruno Mars Seoul", "Cho Yong-pil", "K-pop concerts"]
 categories: ["Music & K-pop"]
@@ -11,11 +11,11 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38.jpg"
 ---
 
-Musicals took a markedly larger share of Korea's live-performance box office in week 38 of 2026, climbing from 22% to 30% of the tracked market, an 8 percentage-point gain in a single week, according to the Korea Performing Arts Box Office Information System (KOPIS). The shift came in a week dominated at the very top by concerts: Bruno Mars's Korea dates, Cho Yong-pil's national tour stop in Seoul, and Roy Kim's live tour filled the first three positions in the ranking of 50 productions.
+Musicals took a markedly larger share of Korea's 50-title performance box office ranking in week 38 of 2026, climbing from 22% to 30% of the ranked productions, an 8 percentage-point gain in a single week, according to the Korea Performing Arts Box Office Information System (KOPIS). The shift came in a week dominated at the very top by concerts: Bruno Mars's Korea dates, Cho Yong-pil's national tour stop in Seoul, and Roy Kim's live tour filled the first three positions in the ranking of 50 productions.
 
 ## Concerts Hold the Peak, Musicals Fill the Middle
 
-The two headline numbers pull in different directions, and both are true. Popular-music concerts accounted for 31 of the 50 ranked productions and nine of the top ten. Yet the musical genre's overall share of the box office expanded by 8 points. The reconciliation lies in ticket volume rather than chart position: 15 musicals sat in the ranking, and their combined sales grew faster than the market as a whole even without a musical breaking into the top three.
+Popular-music concerts accounted for 31 of the 50 ranked productions and eight of the top ten. Musicals held 15 of the 50 ranked places (30%), up from 11 (22%), though none reached the top three.
 
 The remaining slots were thin. Circus and magic contributed 2 productions, Western classical music 1, and spoken theater 1. For the week, Korea's ranked performance market was almost entirely a two-genre affair.
 
@@ -52,7 +52,9 @@ Geographically, the top ten spread across Gyeonggi, Seoul, Daegu, Incheon, and G
 
 ## What the Numbers Do Not Say
 
-KOPIS ranking data measures box-office position, not revenue in won, and the genre shares reported here are shares of the tracked market rather than of all live performance in Korea. The week-over-week comparison covers a single seven-day window. A jump of 8 points in the musical share can reverse just as quickly when a major concert run ends and a touring production opens, so the more durable indicator is the concentration figure, which has been moving in one direction.
+KOPIS ranking data measures box-office position, not revenue in won, and the genre shares reported here are shares of the 50 ranked productions, not of ticket sales or of all live performance in Korea. The week-over-week comparison covers a single seven-day window. A jump of 8 points in the musical share can reverse just as quickly when a major concert run ends and a touring production opens, so the more durable indicator is the concentration figure, which has been moving in one direction.
+
+*Correction (2026-12-22): An earlier version said musicals' combined ticket sales grew faster than the market, that concerts held nine of the top ten places, and presented the move from 22% to 30% as a share of the box office market. The data used here includes no sales figures, concerts held eight of the top ten, and 22% and 30% are musicals' share of the 50 ranked productions.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
