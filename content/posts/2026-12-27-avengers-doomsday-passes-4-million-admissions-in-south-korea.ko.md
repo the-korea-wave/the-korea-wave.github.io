@@ -36,13 +36,13 @@ og_image: "images/posts/avengers-doomsday-passes-4-million-admissions-in-south-k
 <ul>
 <li><a href="https://www.mydaily.co.kr/page/view/2026122520424981443">MyDaily (Movie)</a>, 2026-12-25</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026120621295345591">MyDaily (Movie)</a>, 2026-12-06</li>
-<li><a href="https://www.mydaily.co.kr/page/view/2026120308153210942">MyDaily (Movie)</a>, 2026-12-02</li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026120308153210942">MyDaily (Movie)</a>, 2026-12-03</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026120111181190484">MyDaily (Movie)</a>, 2026-12-01</li>
-<li><a href="https://www.mydaily.co.kr/page/view/2026113008060660740">MyDaily (Movie)</a>, 2026-11-29</li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026113008060660740">MyDaily (Movie)</a>, 2026-11-30</li>
 <li><a href="https://www.newsis.com/view/NISX20261226_0003924233">Newsis (Entertainment)</a>, 2026-12-26</li>
-<li><a href="https://www.mydaily.co.kr/page/view/2026121808030300815">MyDaily (Movie)</a>, 2026-12-17</li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026121808030300815">MyDaily (Movie)</a>, 2026-12-18</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026121216521997681">MyDaily (Movie)</a>, 2026-12-12</li>
-<li><a href="https://www.mydaily.co.kr/page/view/2026121008055251447">MyDaily (Movie)</a>, 2026-12-09</li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026121008055251447">MyDaily (Movie)</a>, 2026-12-10</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026121610203782070">MyDaily (Movie)</a>, 2026-12-16</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026121309262476502">MyDaily (Movie)</a>, 2026-12-13</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026121513301375417">MyDaily (Movie)</a>, 2026-12-15</li>
