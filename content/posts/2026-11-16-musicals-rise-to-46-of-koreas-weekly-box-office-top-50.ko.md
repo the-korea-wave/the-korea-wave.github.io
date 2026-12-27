@@ -11,6 +11,8 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-rise-to-46-of-koreas-weekly-box-office-top-50.jpg"
 ---
 
+*갱신(2026-12-28): KOPIS가 이 주의 순위를 나중에 고쳤다. 2026년 12월 28일에 다시 조회한 기록에서는 대중음악이 50편 중 24편(48%), 뮤지컬이 20편(40%)으로 대중음악이 가장 많았다. 아래 글은 발행 당시 순위를 전한 것이다.*
+
 국내 주간 공연 흥행 상위 50편 가운데 뮤지컬은 23편으로, 비중이 36%에서 46%로 10%p 올랐다. 대중음악 공연은 22편으로 뮤지컬과 한 편 차이다.
 
 ## 새 공연 28편 진입하며 순위 재편

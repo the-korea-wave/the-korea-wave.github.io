@@ -11,6 +11,8 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-gain-ground-in-koreas-weekly-performance-rankings.jpg"
 ---
 
+*갱신(2026-12-28): KOPIS가 이 주의 순위를 나중에 고쳤다. 2026년 12월 28일에 다시 조회한 기록에서는 뮤지컬이 50편 중 16편(32%)으로 전주 18편(36%)보다 줄었고, 대중음악은 25편(50%)으로 같다. 아래 글은 발행 당시 순위를 전한 것이다.*
+
 2026년 45주 국내 공연 순위 상위 50위에서 뮤지컬 비중은 38%로, 전주 36%보다 2%p 높아졌다. 순위에 오른 뮤지컬은 19편이다. 대중음악 공연은 25편으로 여전히 가장 많았다.
 
 ## 상위 10위 중 절반이 뮤지컬

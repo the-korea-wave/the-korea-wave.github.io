@@ -11,6 +11,8 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-gain-ground-in-koreas-weekly-performance-rankings.jpg"
 ---
 
+*Update (2026-12-28): KOPIS has since revised this week's ranking. In the record retrieved on December 28, 2026, musicals held 16 of the 50 places (32%), down from 18 (36%) the previous week, while popular music kept 25 (50%). The article below reports the ranking as it stood at publication.*
+
 Musicals expanded their share of Korea’s weekly top 50 performances to 38% in week 45 of 2026, up from 36% the previous week. They accounted for 19 ranked productions, while popular music remained the largest category with 25.
 
 ## Musicals claim half of the top 10
