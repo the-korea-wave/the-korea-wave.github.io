@@ -1,21 +1,21 @@
 ---
 title: "South Korea Box Office 2026: Weekly Sales, Admissions & No. 1 Films"
-date: "2026-12-20"
-lastmod: "2026-12-20"
+date: "2026-12-27"
+lastmod: "2026-12-27"
 draft: false
-description: "South Korea box office 2026: in December 14–20, 2026 (W51), top-10 sales hit ₩38.98B from 3.59M admissions (avg. ₩10,871), led by Avengers: Doomsday."
-summary_md: "In the week of December 14–20, 2026 (W51), top-10 sales reached **₩38.98B** across **3.59M** admissions (avg. **₩10,871**), led by *Avengers: Doomsday* (76.0%)."
-dataset: {"name": "South Korea Box Office 2026 Weekly Top-10 Tracker (KOBIS-derived)", "description": "South Korea box office 2026: in December 14–20, 2026 (W51), top-10 sales hit ₩38.98B from 3.59M admissions (avg. ₩10,871), led by Avengers: Doomsday.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "Weekly, monthly, and year-to-date aggregation of KOBIS weekly top-10 box-office reports.", "variableMeasured": ["Top-10 weekly gross ticket sales (KRW)", "Top-10 weekly admissions", "Average ticket price (top-10 sales divided by top-10 admissions)", "No. 1 film share of top-10 weekly sales (%)"], "isBasedOn": "https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do"}
+description: "South Korea box office 2026: in December 21–27, 2026 (W52), top-10 sales hit ₩30.71B from 2.82M admissions (avg. ₩10,880), led by Avengers: Doomsday."
+summary_md: "In the week of December 21–27, 2026 (W52), top-10 sales reached **₩30.71B** across **2.82M** admissions (avg. **₩10,880**), led by *Avengers: Doomsday* (62.4%)."
+dataset: {"name": "South Korea Box Office 2026 Weekly Top-10 Tracker (KOBIS-derived)", "description": "South Korea box office 2026: in December 21–27, 2026 (W52), top-10 sales hit ₩30.71B from 2.82M admissions (avg. ₩10,880), led by Avengers: Doomsday.", "temporalCoverage": "2024-12-23/2026-12-27", "measurementTechnique": "Weekly, monthly, and year-to-date aggregation of KOBIS weekly top-10 box-office reports.", "variableMeasured": ["Top-10 weekly gross ticket sales (KRW)", "Top-10 weekly admissions", "Average ticket price (top-10 sales divided by top-10 admissions)", "No. 1 film share of top-10 weekly sales (%)"], "isBasedOn": "https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do"}
 ---
 
-In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films generated **₩38.98B** in combined ticket sales from **3.59M** admissions, at an average ticket price of **₩10,871**. Compared with the same week a year earlier (2025-W51, ₩32.15B), top-10 weekly sales **rose 21.2%**. *Avengers: Doomsday* led the chart, capturing **76.0%** of top-10 weekly sales.
+In the week of **December 21–27, 2026 (W52)**, South Korea's top-10 films generated **₩30.71B** in combined ticket sales from **2.82M** admissions, at an average ticket price of **₩10,880**. Compared with the same week a year earlier (2025-W52, ₩45.20B), top-10 weekly sales **fell 32.1%**. *Avengers: Doomsday* led the chart, capturing **62.4%** of top-10 weekly sales.
 
 ## Weekly Trend Charts
 
 <figure class="data-chart">
 <svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="bo-sales-title-en-d bo-sales-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <title id="bo-sales-title-en-d">Weekly Top-10 Box-Office Sales Trend (52 Weeks)</title>
-<desc id="bo-sales-desc-en-d">Weekly top-10 gross ticket sales from 2025-W52 to 2026-W51 compared with the same ISO week a year earlier.</desc>
+<desc id="bo-sales-desc-en-d">Weekly top-10 gross ticket sales from 2026-W01 to 2026-W52 compared with the same ISO week a year earlier.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="66" y1="22" x2="84" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
 <text x="90" y="26" font-size="12" fill="var(--text, #1a1a1a)">Recent 52 weeks</text>
@@ -29,18 +29,18 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="58.0" y="107.3" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">₩40B</text>
 <line x1="66.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="58.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">₩60B</text>
-<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="66.0,104.4 76.9,143.2 87.7,188.9 98.6,201.2 109.5,175.6 120.3,134.9 131.2,192.0 142.0,183.9 152.9,193.4 163.8,173.0 174.6,178.0 185.5,193.2 196.4,196.6 207.2,189.6 218.1,191.1 228.9,200.2 239.8,190.6 250.7,181.8 261.5,153.3 272.4,165.3 283.3,181.7 294.1,176.6 305.0,180.9 315.8,150.2 326.7,185.6 337.6,185.1 348.4,179.4 359.3,151.7 370.2,152.1 381.0,160.8 391.9,147.0 402.7,112.4 413.6,142.1 424.5,147.6 435.3,137.6 446.2,149.9 457.1,172.8 467.9,177.2 478.8,184.6 489.6,158.6 500.5,141.6 511.4,109.7 522.2,187.8 533.1,191.7 544.0,192.3 554.8,196.9 565.7,188.8 576.5,183.5 587.4,142.5 598.3,146.2 609.1,161.0 620.0,126.6"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="66.0,87.9 76.9,121.1 87.7,169.7 98.6,175.4 109.5,183.4 120.3,193.4 131.2,175.6 142.0,152.5 152.9,79.8 163.8,132.7 174.6,119.1 185.5,153.0 196.4,158.5 207.2,171.0 218.1,183.9 228.9,174.7 239.8,180.1 250.7,183.1 261.5,146.7 272.4,167.3 283.3,178.9 294.1,147.6 305.0,126.4 315.8,144.3 326.7,181.6 337.6,170.6 348.4,173.9 359.3,175.2 370.2,173.0 381.0,118.0 391.9,164.2 402.7,81.9 413.6,60.0 424.5,71.3 435.3,93.5 446.2,135.4 457.1,161.3 467.9,176.7 478.8,179.2 489.6,103.6 500.5,145.2 511.4,149.8 522.2,182.9 533.1,193.0 544.0,194.6 554.8,198.1 565.7,200.2 576.5,190.8 587.4,192.4 598.3,196.8 609.1,201.3 620.0,106.4"/>
-<circle cx="620.0" cy="106.4" r="4" fill="var(--link, #7048e8)"/>
-<text x="66.0" y="244.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="207.2" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="348.4" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="489.6" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="244.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="66.0,143.2 76.9,188.9 87.7,201.2 98.6,175.6 109.5,134.9 120.3,192.0 131.2,183.9 142.0,193.4 152.9,173.0 163.8,178.0 174.6,193.2 185.5,196.6 196.4,189.6 207.2,191.1 218.1,200.2 228.9,190.6 239.8,181.8 250.7,153.3 261.5,165.3 272.4,181.7 283.3,176.6 294.1,180.9 305.0,150.2 315.8,185.6 326.7,185.1 337.6,179.4 348.4,151.7 359.3,152.1 370.2,160.8 381.0,147.0 391.9,112.4 402.7,142.1 413.6,147.6 424.5,137.6 435.3,149.9 446.2,172.8 457.1,177.2 467.9,184.6 478.8,158.6 489.6,141.6 500.5,109.7 511.4,187.8 522.2,191.7 533.1,192.3 544.0,196.9 554.8,188.8 565.7,183.5 576.5,142.5 587.4,146.2 598.3,161.0 609.1,126.6 620.0,87.9"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="66.0,121.1 76.9,169.7 87.7,175.4 98.6,183.4 109.5,193.4 120.3,175.6 131.2,152.5 142.0,79.8 152.9,132.7 163.8,119.1 174.6,153.0 185.5,158.5 196.4,171.0 207.2,183.9 218.1,174.7 228.9,180.1 239.8,183.1 250.7,146.7 261.5,167.3 272.4,178.9 283.3,147.6 294.1,126.4 305.0,144.3 315.8,181.6 326.7,170.6 337.6,173.9 348.4,175.2 359.3,173.0 370.2,118.0 381.0,164.2 391.9,81.9 402.7,60.0 413.6,71.3 424.5,93.5 435.3,135.4 446.2,161.3 457.1,176.7 467.9,179.2 478.8,103.6 489.6,145.2 500.5,149.8 511.4,182.9 522.2,193.0 533.1,194.6 544.0,198.1 554.8,200.2 565.7,190.8 576.5,192.4 587.4,196.8 598.3,201.3 609.1,106.4 620.0,130.9"/>
+<circle cx="620.0" cy="130.9" r="4" fill="var(--link, #7048e8)"/>
+<text x="66.0" y="244.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2026-W01</text>
+<text x="207.2" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W14</text>
+<text x="348.4" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W27</text>
+<text x="489.6" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
+<text x="620.0" y="244.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
 <svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="bo-sales-title-en-m bo-sales-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <title id="bo-sales-title-en-m">Weekly Top-10 Box-Office Sales Trend (52 Weeks)</title>
-<desc id="bo-sales-desc-en-m">Weekly top-10 gross ticket sales from 2025-W52 to 2026-W51 compared with the same ISO week a year earlier.</desc>
+<desc id="bo-sales-desc-en-m">Weekly top-10 gross ticket sales from 2026-W01 to 2026-W52 compared with the same ISO week a year earlier.</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="16" y1="22" x2="34" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
 <text x="40" y="26" font-size="12" fill="var(--text, #1a1a1a)">Recent 52 weeks</text>
@@ -54,12 +54,12 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="48.0" y="96.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">₩40B</text>
 <line x1="56.0" y1="44.0" x2="344.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="48.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">₩60B</text>
-<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="56.0,92.9 61.6,124.2 67.3,161.2 72.9,171.1 78.6,150.5 84.2,117.5 89.9,163.7 95.5,157.1 101.2,164.9 106.8,148.4 112.5,152.4 118.1,164.7 123.8,167.5 129.4,161.8 135.1,163.0 140.7,170.3 146.4,162.6 152.0,155.5 157.6,132.4 163.3,142.1 168.9,155.4 174.6,151.3 180.2,154.8 185.9,129.9 191.5,158.5 197.2,158.2 202.8,153.5 208.5,131.2 214.1,131.5 219.8,138.5 225.4,127.3 231.1,99.4 236.7,123.3 242.4,127.8 248.0,119.7 253.6,129.7 259.3,148.2 264.9,151.8 270.6,157.8 276.2,136.7 281.9,122.9 287.5,97.2 293.2,160.4 298.8,163.5 304.5,163.9 310.1,167.7 315.8,161.1 321.4,156.9 327.1,123.7 332.7,126.6 338.4,138.7 344.0,110.8"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,79.5 61.6,106.4 67.3,145.7 72.9,150.3 78.6,156.8 84.2,164.9 89.9,150.5 95.5,131.7 101.2,72.9 106.8,115.7 112.5,104.8 118.1,132.2 123.8,136.6 129.4,146.7 135.1,157.2 140.7,149.7 146.4,154.1 152.0,156.6 157.6,127.1 163.3,143.8 168.9,153.1 174.6,127.8 180.2,110.7 185.9,125.2 191.5,155.3 197.2,146.4 202.8,149.1 208.5,150.2 214.1,148.4 219.8,103.8 225.4,141.3 231.1,74.7 236.7,56.9 242.4,66.1 248.0,84.1 253.6,117.9 259.3,138.9 264.9,151.4 270.6,153.4 276.2,92.2 281.9,125.8 287.5,129.6 293.2,156.4 298.8,164.6 304.5,165.8 310.1,168.6 315.8,170.4 321.4,162.8 327.1,164.0 332.7,167.6 338.4,171.2 344.0,94.4"/>
-<circle cx="344.0" cy="94.4" r="4" fill="var(--link, #7048e8)"/>
-<text x="56.0" y="210.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
-<text x="202.8" y="210.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
-<text x="344.0" y="210.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="56.0,124.2 61.6,161.2 67.3,171.1 72.9,150.5 78.6,117.5 84.2,163.7 89.9,157.1 95.5,164.9 101.2,148.4 106.8,152.4 112.5,164.7 118.1,167.5 123.8,161.8 129.4,163.0 135.1,170.3 140.7,162.6 146.4,155.5 152.0,132.4 157.6,142.1 163.3,155.4 168.9,151.3 174.6,154.8 180.2,129.9 185.9,158.5 191.5,158.2 197.2,153.5 202.8,131.2 208.5,131.5 214.1,138.5 219.8,127.3 225.4,99.4 231.1,123.3 236.7,127.8 242.4,119.7 248.0,129.7 253.6,148.2 259.3,151.8 264.9,157.8 270.6,136.7 276.2,122.9 281.9,97.2 287.5,160.4 293.2,163.5 298.8,163.9 304.5,167.7 310.1,161.1 315.8,156.9 321.4,123.7 327.1,126.6 332.7,138.7 338.4,110.8 344.0,79.5"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,106.4 61.6,145.7 67.3,150.3 72.9,156.8 78.6,164.9 84.2,150.5 89.9,131.7 95.5,72.9 101.2,115.7 106.8,104.8 112.5,132.2 118.1,136.6 123.8,146.7 129.4,157.2 135.1,149.7 140.7,154.1 146.4,156.6 152.0,127.1 157.6,143.8 163.3,153.1 168.9,127.8 174.6,110.7 180.2,125.2 185.9,155.3 191.5,146.4 197.2,149.1 202.8,150.2 208.5,148.4 214.1,103.8 219.8,141.3 225.4,74.7 231.1,56.9 236.7,66.1 242.4,84.1 248.0,117.9 253.6,138.9 259.3,151.4 264.9,153.4 270.6,92.2 276.2,125.8 281.9,129.6 287.5,156.4 293.2,164.6 298.8,165.8 304.5,168.6 310.1,170.4 315.8,162.8 321.4,164.0 327.1,167.6 332.7,171.2 338.4,94.4 344.0,114.3"/>
+<circle cx="344.0" cy="114.3" r="4" fill="var(--link, #7048e8)"/>
+<text x="56.0" y="210.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">26-W01</text>
+<text x="202.8" y="210.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W27</text>
+<text x="344.0" y="210.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W52</text>
 </svg>
 <figcaption>Weekly Top-10 Box-Office Sales Trend (52 Weeks)</figcaption>
 </figure>
@@ -67,7 +67,7 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <figure class="data-chart">
 <svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-labelledby="bo-share-title-en-d bo-share-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <title id="bo-share-title-en-d">Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)</title>
-<desc id="bo-share-desc-en-d">Weekly share of top-10 box-office sales captured by the No. 1 film from 2025-W52 to 2026-W51.</desc>
+<desc id="bo-share-desc-en-d">Weekly share of top-10 box-office sales captured by the No. 1 film from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="240" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54.0" y1="194.0" x2="620.0" y2="194.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="46.0" y="198.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
@@ -79,16 +79,16 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="46.0" y="76.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="54.0" y1="32.0" x2="620.0" y2="32.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="46.0" y="36.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,99.0 65.1,110.5 76.2,144.1 87.3,140.4 98.4,141.3 109.5,142.2 120.6,98.4 131.7,106.2 142.8,78.1 153.9,58.1 165.0,57.3 176.1,61.8 187.2,99.4 198.3,116.9 209.4,125.9 220.5,120.4 231.6,107.0 242.7,127.3 253.8,147.9 264.9,140.9 276.0,114.2 287.1,86.4 298.2,89.4 309.3,115.6 320.4,135.3 331.5,109.4 342.5,117.9 353.6,131.6 364.7,138.6 375.8,85.1 386.9,81.4 398.0,71.0 409.1,116.8 420.2,100.2 431.3,87.3 442.4,83.8 453.5,87.7 464.6,99.1 475.7,132.5 486.8,131.7 497.9,154.0 509.0,144.3 520.1,126.0 531.2,122.5 542.3,134.0 553.4,152.4 564.5,158.8 575.6,129.4 586.7,133.9 597.8,141.6 608.9,144.7 620.0,70.8"/>
-<text x="54.0" y="216.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="198.3" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="342.5" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="486.8" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="216.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,110.5 65.1,144.1 76.2,140.4 87.3,141.3 98.4,142.2 109.5,98.4 120.6,106.2 131.7,78.1 142.8,58.1 153.9,57.3 165.0,61.8 176.1,99.4 187.2,116.9 198.3,125.9 209.4,120.4 220.5,107.0 231.6,127.3 242.7,147.9 253.8,140.9 264.9,114.2 276.0,86.4 287.1,89.4 298.2,115.6 309.3,135.3 320.4,109.4 331.5,117.9 342.5,131.6 353.6,138.6 364.7,85.1 375.8,81.4 386.9,71.0 398.0,116.8 409.1,100.2 420.2,87.3 431.3,83.8 442.4,87.7 453.5,99.1 464.6,132.5 475.7,131.7 486.8,154.0 497.9,144.3 509.0,126.0 520.1,122.5 531.2,134.0 542.3,152.4 553.4,158.8 564.5,129.4 575.6,133.9 586.7,141.6 597.8,144.7 608.9,70.8 620.0,92.9"/>
+<text x="54.0" y="216.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2026-W01</text>
+<text x="198.3" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W14</text>
+<text x="342.5" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W27</text>
+<text x="486.8" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
+<text x="620.0" y="216.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
 <svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-labelledby="bo-share-title-en-m bo-share-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <title id="bo-share-title-en-m">Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)</title>
-<desc id="bo-share-desc-en-m">Weekly share of top-10 box-office sales captured by the No. 1 film from 2025-W52 to 2026-W51.</desc>
+<desc id="bo-share-desc-en-m">Weekly share of top-10 box-office sales captured by the No. 1 film from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="206" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="48.0" y1="164.0" x2="344.0" y2="164.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="40.0" y="168.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
@@ -100,34 +100,34 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="40.0" y="61.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="48.0" y1="22.0" x2="344.0" y2="22.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="40.0" y="26.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,80.7 53.8,90.8 59.6,120.2 65.4,117.0 71.2,117.8 77.0,118.6 82.8,80.2 88.6,87.0 94.4,62.4 100.2,44.8 106.0,44.2 111.8,48.1 117.6,81.0 123.5,96.4 129.3,104.3 135.1,99.5 140.9,87.7 146.7,105.6 152.5,123.6 158.3,117.4 164.1,94.1 169.9,69.7 175.7,72.3 181.5,95.3 187.3,112.6 193.1,89.9 198.9,97.3 204.7,109.3 210.5,115.5 216.3,68.6 222.1,65.3 227.9,56.2 233.7,96.4 239.5,81.8 245.3,70.5 251.1,67.4 256.9,70.8 262.7,80.8 268.5,110.1 274.4,109.4 280.2,128.9 286.0,120.5 291.8,104.4 297.6,101.3 303.4,111.4 309.2,127.6 315.0,133.1 320.8,107.4 326.6,111.3 332.4,118.0 338.2,120.8 344.0,56.0"/>
-<text x="48.0" y="186.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
-<text x="198.9" y="186.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
-<text x="344.0" y="186.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,90.8 53.8,120.2 59.6,117.0 65.4,117.8 71.2,118.6 77.0,80.2 82.8,87.0 88.6,62.4 94.4,44.8 100.2,44.2 106.0,48.1 111.8,81.0 117.6,96.4 123.5,104.3 129.3,99.5 135.1,87.7 140.9,105.6 146.7,123.6 152.5,117.4 158.3,94.1 164.1,69.7 169.9,72.3 175.7,95.3 181.5,112.6 187.3,89.9 193.1,97.3 198.9,109.3 204.7,115.5 210.5,68.6 216.3,65.3 222.1,56.2 227.9,96.4 233.7,81.8 239.5,70.5 245.3,67.4 251.1,70.8 256.9,80.8 262.7,110.1 268.5,109.4 274.4,128.9 280.2,120.5 286.0,104.4 291.8,101.3 297.6,111.4 303.4,127.6 309.2,133.1 315.0,107.4 320.8,111.3 326.6,118.0 332.4,120.8 338.2,56.0 344.0,75.3"/>
+<text x="48.0" y="186.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">26-W01</text>
+<text x="198.9" y="186.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W27</text>
+<text x="344.0" y="186.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W52</text>
 </svg>
 <figcaption>Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)</figcaption>
 </figure>
 
-## Year-over-Year Comparison (2025 vs. 2026, W01–W51)
+## Year-over-Year Comparison (2025 vs. 2026, W01–W52)
 
-Through W51 of 2026, cumulative top-10 ticket sales reached **₩1,123.5B**, which **rose 23.7%** from ₩908.0B over the same 2025 weeks. Cumulative top-10 admissions totaled 108.58M (+17.6% YoY). The weighted average ticket price moved from ₩9,836 to ₩10,348 (+5.2%).
+Through W52 of 2026, cumulative top-10 ticket sales reached **₩1,154.2B**, which **rose 21.1%** from ₩953.2B over the same 2025 weeks. Cumulative top-10 admissions totaled 111.40M (+15.4% YoY). The weighted average ticket price moved from ₩9,874 to ₩10,361 (+4.9%).
 
 <div class="data-table-wrap">
 
-| Metric | 2025 (W01–W51) | 2026 (W01–W51) | YoY Change |
+| Metric | 2025 (W01–W52) | 2026 (W01–W52) | YoY Change |
 |---|---|---|---|
-| Top-10 cumulative sales | ₩908.0B | ₩1,123.5B | +23.7% |
-| Top-10 cumulative admissions | 92.31M | 108.58M | +17.6% |
-| Weighted average ticket price | ₩9,836 | ₩10,348 | +5.2% |
-| Avg. No. 1 share of top-10 sales | 46.2% | 48.9% | +2.7 pp |
-| Peak sales week | 2025-W41 (₩37.85B) | 2026-W32 (₩54.62B) | — |
+| Top-10 cumulative sales | ₩953.2B | ₩1,154.2B | +21.1% |
+| Top-10 cumulative admissions | 96.54M | 111.40M | +15.4% |
+| Weighted average ticket price | ₩9,874 | ₩10,361 | +4.9% |
+| Avg. No. 1 share of top-10 sales | 46.5% | 49.2% | +2.7 pp |
+| Peak sales week | 2025-W52 (₩45.20B) | 2026-W32 (₩54.62B) | — |
 | Lowest sales week | 2025-W03 (₩7.02B) | 2026-W50 (₩6.99B) | — |
 
 </div>
 
 ## Quarterly Comparison (2025 vs. 2026)
 
-In 2026, top-10 quarterly sales peaked in **Q3** at **₩402.0B** and were lowest in **Q4** at **₩172.8B**. Q3 sales **rose 33.8%** from the same 2025 weeks.
+In 2026, top-10 quarterly sales peaked in **Q3** at **₩402.0B** and were lowest in **Q4** at **₩203.5B**. Q3 sales **rose 33.8%** from the same 2025 weeks.
 
 <div class="data-table-wrap">
 
@@ -136,7 +136,7 @@ In 2026, top-10 quarterly sales peaked in **Q3** at **₩402.0B** and were lowes
 | Q1 (W01–W13) | ₩182.9B | ₩303.7B | +66.0% | 19.00M | 30.56M | +60.9% |
 | Q2 (W14–W26) | ₩190.2B | ₩245.0B | +28.8% | 19.84M | 23.58M | +18.8% |
 | Q3 (W27–W39) | ₩300.5B | ₩402.0B | +33.8% | 29.90M | 37.88M | +26.7% |
-| Q4 (W40–W51) | ₩234.4B | ₩172.8B | -26.3% | 23.57M | 16.55M | -29.8% |
+| Q4 (W40–W52) | ₩279.6B | ₩203.5B | -27.2% | 27.80M | 19.37M | -30.3% |
 
 </div>
 
@@ -150,18 +150,18 @@ A total of **18 films** reached No. 1 in 2026, led by *The King's Warden* with *
 |---|---:|---|---:|---:|---:|
 | The King's Warden | 8 | 2026-W06 | 84.4% | ₩162.7B | 16.85M |
 | The Odyssey | 6 | 2026-W33 | 68.0% | ₩140.8B | 12.33M |
-| Chiikawa the Movie: The Secret of the Mermaid Island | 5 | 2026-W42 | 44.1% | ₩33.76B | 3.30M |
+| Chiikawa the Movie: The Secret of the Mermaid Island | 5 | 2026-W42 | 44.1% | ₩34.25B | 3.35M |
 | COLONY | 4 | 2026-W21 | 66.4% | ₩62.69B | 5.95M |
 | Once We Were Us | 4 | 2026-W02 | 33.1% | ₩25.18B | 2.57M |
-| White Blast | 4 | 2026-W47 | 39.9% | ₩13.40B | 1.37M |
+| White Blast | 4 | 2026-W47 | 39.9% | ₩13.69B | 1.40M |
 | The Assassin(s) | 3 | 2026-W39 | 38.5% | ₩34.08B | 3.48M |
 | Salmokji : Whispering Water | 3 | 2026-W15 | 53.7% | ₩33.04B | 3.21M |
 | Toy Story 5 | 3 | 2026-W25 | 52.2% | ₩30.19B | 2.94M |
 | Spider-Man: Brand New Day | 2 | 2026-W31 | 75.9% | ₩93.39B | 9.03M |
+| Avengers: Doomsday | 2 | 2026-W51 | 76.0% | ₩48.81B | 4.59M |
 | HOPE | 2 | 2026-W29 | 69.5% | ₩48.64B | 4.55M |
 | PROJECT HAIL MARY | 1 | 2026-W14 | 42.0% | ₩32.60B | 2.87M |
 | Avatar: Fire and Ash | 1 | 2026-W01 | 51.5% | ₩31.97B | 2.69M |
-| Avengers: Doomsday | 1 | 2026-W51 | 76.0% | ₩29.64B | 2.78M |
 | Michael | 1 | 2026-W20 | 49.3% | ₩17.66B | 1.60M |
 | The Devil Wears Prada 2 | 1 | 2026-W18 | 28.5% | ₩16.06B | 1.59M |
 | THE SUPER MARIO GALAXY MOVIE | 1 | 2026-W19 | 32.8% | ₩15.79B | 1.63M |
@@ -234,6 +234,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 
 | Week | Dates | Top-10 Sales | Top-10 Admissions | Avg. Price | No. 1 Film (Share of Top-10 Sales) |
 |---|---|---:|---:|---:|---|
+| 2026-W52 | 12-21 to 12-27 | ₩30.71B | 2.82M | ₩10,880 | Avengers: Doomsday (62.4%) |
 | 2026-W51 | 12-14 to 12-20 | ₩38.98B | 3.59M | ₩10,871 | Avengers: Doomsday (76.0%) |
 | 2026-W50 | 12-07 to 12-13 | ₩6.99B | 712,545 | ₩9,812 | White Blast (30.4%) |
 | 2026-W49 | 11-30 to 12-06 | ₩8.50B | 819,590 | ₩10,375 | White Blast (32.4%) |
@@ -285,7 +286,6 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 | 2026-W03 | 01-12 to 01-18 | ₩15.72B | 1.54M | ₩10,190 | Once We Were Us (33.1%) |
 | 2026-W02 | 01-05 to 01-11 | ₩17.64B | 1.68M | ₩10,479 | Once We Were Us (30.8%) |
 | 2026-W01 | 12-29 to 01-04 | ₩34.01B | 3.28M | ₩10,379 | Avatar: Fire and Ash (51.5%) |
-| 2025-W52 | 12-22 to 12-28 | ₩45.20B | 4.23M | ₩10,697 | Avatar: Fire and Ash (58.7%) |
 
 </div>
 
@@ -295,7 +295,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 
 | Month | Weeks | Top-10 Sales | Top-10 Admissions | Avg. Ticket Price | Avg. No. 1 Share |
 |---|---:|---:|---:|---:|---:|
-| 2026-12 (through W51) | 2 | ₩45.97B | 4.30M | ₩10,696 | 53.2% |
+| 2026-12 (through W52) | 3 | ₩76.68B | 7.12M | ₩10,769 | 56.3% |
 | 2026-11 | 5 | ₩44.41B | 4.24M | ₩10,478 | 31.3% |
 | 2026-10 | 4 | ₩56.53B | 5.51M | ₩10,259 | 38.4% |
 | 2026-09 | 4 | ₩95.48B | 9.00M | ₩10,613 | 39.9% |
@@ -347,5 +347,5 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 
 ## Data Date & Source
 
-- Data through: 2026-12-20
+- Data through: 2026-12-27
 - Source: [Korean Film Council (KOBIS)](https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do)

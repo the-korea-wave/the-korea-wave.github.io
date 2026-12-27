@@ -1,7 +1,7 @@
 ---
 title: "Data"
-date: "2026-12-20"
-lastmod: "2026-12-20"
+date: "2026-12-27"
+lastmod: "2026-12-27"
 draft: false
 description: "Long-term weekly trackers for South Korea's top-10 box office (KOBIS) and top-50 performing arts ranking (KOPIS), updated weekly from official reports."
 outputs: ["HTML"]
