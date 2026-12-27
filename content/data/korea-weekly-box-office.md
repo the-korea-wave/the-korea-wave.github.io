@@ -79,7 +79,7 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="46.0" y="76.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="54.0" y1="32.0" x2="620.0" y2="32.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="46.0" y="36.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,99.0 65.1,110.5 76.2,144.1 87.3,140.4 98.4,141.3 109.5,142.2 120.6,98.4 131.7,106.2 142.8,78.1 153.9,58.0 165.0,57.3 176.1,61.8 187.2,99.4 198.3,116.9 209.4,125.9 220.5,120.4 231.6,107.0 242.7,127.3 253.8,147.9 264.9,140.9 276.0,114.2 287.1,86.4 298.2,89.4 309.3,115.6 320.4,135.3 331.5,109.4 342.5,117.9 353.6,131.6 364.7,138.6 375.8,85.1 386.9,81.4 398.0,71.0 409.1,116.8 420.2,100.2 431.3,87.3 442.4,83.8 453.5,87.7 464.6,99.1 475.7,132.5 486.8,131.7 497.9,154.0 509.0,144.3 520.1,126.0 531.2,122.5 542.3,134.0 553.4,152.4 564.5,158.7 575.6,129.4 586.7,133.9 597.8,141.6 608.9,144.7 620.0,70.8"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,99.0 65.1,110.5 76.2,144.1 87.3,140.4 98.4,141.3 109.5,142.2 120.6,98.4 131.7,106.2 142.8,78.1 153.9,58.1 165.0,57.3 176.1,61.8 187.2,99.4 198.3,116.9 209.4,125.9 220.5,120.4 231.6,107.0 242.7,127.3 253.8,147.9 264.9,140.9 276.0,114.2 287.1,86.4 298.2,89.4 309.3,115.6 320.4,135.3 331.5,109.4 342.5,117.9 353.6,131.6 364.7,138.6 375.8,85.1 386.9,81.4 398.0,71.0 409.1,116.8 420.2,100.2 431.3,87.3 442.4,83.8 453.5,87.7 464.6,99.1 475.7,132.5 486.8,131.7 497.9,154.0 509.0,144.3 520.1,126.0 531.2,122.5 542.3,134.0 553.4,152.4 564.5,158.8 575.6,129.4 586.7,133.9 597.8,141.6 608.9,144.7 620.0,70.8"/>
 <text x="54.0" y="216.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
 <text x="198.3" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
 <text x="342.5" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
@@ -100,7 +100,7 @@ In the week of **December 14–20, 2026 (W51)**, South Korea's top-10 films gene
 <text x="40.0" y="61.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="48.0" y1="22.0" x2="344.0" y2="22.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="40.0" y="26.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,80.7 53.8,90.8 59.6,120.2 65.4,117.0 71.2,117.8 77.0,118.6 82.8,80.2 88.6,87.0 94.4,62.4 100.2,44.8 106.0,44.2 111.8,48.1 117.6,81.0 123.5,96.4 129.3,104.3 135.1,99.5 140.9,87.7 146.7,105.6 152.5,123.6 158.3,117.4 164.1,94.1 169.9,69.7 175.7,72.3 181.5,95.3 187.3,112.6 193.1,89.8 198.9,97.3 204.7,109.3 210.5,115.5 216.3,68.5 222.1,65.3 227.9,56.2 233.7,96.4 239.5,81.8 245.3,70.5 251.1,67.4 256.9,70.8 262.7,80.8 268.5,110.1 274.4,109.4 280.2,128.9 286.0,120.5 291.8,104.4 297.6,101.3 303.4,111.4 309.2,127.6 315.0,133.1 320.8,107.4 326.6,111.3 332.4,118.0 338.2,120.8 344.0,56.0"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,80.7 53.8,90.8 59.6,120.2 65.4,117.0 71.2,117.8 77.0,118.6 82.8,80.2 88.6,87.0 94.4,62.4 100.2,44.8 106.0,44.2 111.8,48.1 117.6,81.0 123.5,96.4 129.3,104.3 135.1,99.5 140.9,87.7 146.7,105.6 152.5,123.6 158.3,117.4 164.1,94.1 169.9,69.7 175.7,72.3 181.5,95.3 187.3,112.6 193.1,89.9 198.9,97.3 204.7,109.3 210.5,115.5 216.3,68.6 222.1,65.3 227.9,56.2 233.7,96.4 239.5,81.8 245.3,70.5 251.1,67.4 256.9,70.8 262.7,80.8 268.5,110.1 274.4,109.4 280.2,128.9 286.0,120.5 291.8,104.4 297.6,101.3 303.4,111.4 309.2,127.6 315.0,133.1 320.8,107.4 326.6,111.3 332.4,118.0 338.2,120.8 344.0,56.0"/>
 <text x="48.0" y="186.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
 <text x="198.9" y="186.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
 <text x="344.0" y="186.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
@@ -134,7 +134,7 @@ In 2026, top-10 quarterly sales peaked in **Q3** at **₩402.0B** and were lowes
 | Quarter | 2025 Sales | 2026 Sales | Sales YoY | 2025 Admissions | 2026 Admissions | Admissions YoY |
 |---|---:|---:|---:|---:|---:|---:|
 | Q1 (W01–W13) | ₩182.9B | ₩303.7B | +66.0% | 19.00M | 30.56M | +60.9% |
-| Q2 (W14–W26) | ₩190.2B | ₩245.0B | +28.8% | 19.84M | 23.58M | +18.9% |
+| Q2 (W14–W26) | ₩190.2B | ₩245.0B | +28.8% | 19.84M | 23.58M | +18.8% |
 | Q3 (W27–W39) | ₩300.5B | ₩402.0B | +33.8% | 29.90M | 37.88M | +26.7% |
 | Q4 (W40–W51) | ₩234.4B | ₩172.8B | -26.3% | 23.57M | 16.55M | -29.8% |
 
@@ -162,7 +162,7 @@ A total of **18 films** reached No. 1 in 2026, led by *The King's Warden* with *
 | PROJECT HAIL MARY | 1 | 2026-W14 | 42.0% | ₩32.60B | 2.87M |
 | Avatar: Fire and Ash | 1 | 2026-W01 | 51.5% | ₩31.97B | 2.69M |
 | Avengers: Doomsday | 1 | 2026-W51 | 76.0% | ₩29.64B | 2.78M |
-| Michael | 1 | 2026-W20 | 49.2% | ₩17.66B | 1.60M |
+| Michael | 1 | 2026-W20 | 49.3% | ₩17.66B | 1.60M |
 | The Devil Wears Prada 2 | 1 | 2026-W18 | 28.5% | ₩16.06B | 1.59M |
 | THE SUPER MARIO GALAXY MOVIE | 1 | 2026-W19 | 32.8% | ₩15.79B | 1.63M |
 | Moana | 1 | 2026-W28 | 34.2% | ₩10.82B | 1.02M |
@@ -196,11 +196,11 @@ A total of **25 films** reached No. 1 in 2025, led by *Demon Slayer: Kimetsu No 
 | BOSS | 1 | 2025-W41 | 34.8% | ₩23.23B | 2.42M |
 | HI-FIVE | 1 | 2025-W23 | 28.8% | ₩17.40B | 1.88M |
 | Dark Nuns | 1 | 2025-W04 | 37.6% | ₩15.96B | 1.65M |
-| Now You See Me: Now You Don’t | 1 | 2025-W46 | 50.0% | ₩12.85B | 1.36M |
+| Now You See Me: Now You Don’t | 1 | 2025-W46 | 49.9% | ₩12.85B | 1.36M |
 | The Ugly | 1 | 2025-W38 | 33.3% | ₩10.91B | 1.07M |
 | Omniscient Reader | 1 | 2025-W30 | 24.9% | ₩9.91B | 1.04M |
 | Wicked: For Good | 1 | 2025-W47 | 43.1% | ₩9.81B | 961,174 |
-| The First Ride | 1 | 2025-W44 | 32.5% | ₩6.61B | 717,210 |
+| The First Ride | 1 | 2025-W44 | 32.6% | ₩6.61B | 717,210 |
 | Predator: Badlands | 1 | 2025-W45 | 27.1% | ₩4.24B | 419,751 |
 
 </div>
@@ -265,7 +265,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 | 2026-W23 | 06-01 to 06-07 | ₩26.18B | 2.56M | ₩10,237 | COLONY (48.4%) |
 | 2026-W22 | 05-25 to 05-31 | ₩32.22B | 3.03M | ₩10,616 | COLONY (64.6%) |
 | 2026-W21 | 05-18 to 05-24 | ₩25.09B | 2.27M | ₩11,046 | COLONY (66.4%) |
-| 2026-W20 | 05-11 to 05-17 | ₩14.53B | 1.33M | ₩10,911 | Michael (49.2%) |
+| 2026-W20 | 05-11 to 05-17 | ₩14.53B | 1.33M | ₩10,911 | Michael (49.3%) |
 | 2026-W19 | 05-04 to 05-10 | ₩18.43B | 1.84M | ₩10,038 | THE SUPER MARIO GALAXY MOVIE (32.8%) |
 | 2026-W18 | 04-27 to 05-03 | ₩25.37B | 2.56M | ₩9,911 | The Devil Wears Prada 2 (28.5%) |
 | 2026-W17 | 04-20 to 04-26 | ₩13.10B | 1.26M | ₩10,402 | Salmokji : Whispering Water (41.2%) |
@@ -281,11 +281,11 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 | 2026-W07 | 02-09 to 02-15 | ₩23.44B | 2.42M | ₩9,704 | The King's Warden (54.2%) |
 | 2026-W06 | 02-02 to 02-08 | ₩15.64B | 1.62M | ₩9,645 | The King's Warden (59.0%) |
 | 2026-W05 | 01-26 to 02-01 | ₩9.63B | 991,455 | ₩9,713 | Once We Were Us (32.0%) |
-| 2026-W04 | 01-19 to 01-25 | ₩13.01B | 1.28M | ₩10,149 | Once We Were Us (32.5%) |
+| 2026-W04 | 01-19 to 01-25 | ₩13.01B | 1.28M | ₩10,149 | Once We Were Us (32.6%) |
 | 2026-W03 | 01-12 to 01-18 | ₩15.72B | 1.54M | ₩10,190 | Once We Were Us (33.1%) |
 | 2026-W02 | 01-05 to 01-11 | ₩17.64B | 1.68M | ₩10,479 | Once We Were Us (30.8%) |
 | 2026-W01 | 12-29 to 01-04 | ₩34.01B | 3.28M | ₩10,379 | Avatar: Fire and Ash (51.5%) |
-| 2025-W52 | 12-22 to 12-28 | ₩45.20B | 4.23M | ₩10,697 | Avatar: Fire and Ash (58.6%) |
+| 2025-W52 | 12-22 to 12-28 | ₩45.20B | 4.23M | ₩10,697 | Avatar: Fire and Ash (58.7%) |
 
 </div>
 
@@ -296,8 +296,8 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 | Month | Weeks | Top-10 Sales | Top-10 Admissions | Avg. Ticket Price | Avg. No. 1 Share |
 |---|---:|---:|---:|---:|---:|
 | 2026-12 (through W51) | 2 | ₩45.97B | 4.30M | ₩10,696 | 53.2% |
-| 2026-11 | 5 | ₩44.41B | 4.24M | ₩10,478 | 31.4% |
-| 2026-10 | 4 | ₩56.53B | 5.51M | ₩10,259 | 38.5% |
+| 2026-11 | 5 | ₩44.41B | 4.24M | ₩10,478 | 31.3% |
+| 2026-10 | 4 | ₩56.53B | 5.51M | ₩10,259 | 38.4% |
 | 2026-09 | 4 | ₩95.48B | 9.00M | ₩10,613 | 39.9% |
 | 2026-08 | 5 | ₩198.4B | 18.65M | ₩10,640 | 61.0% |
 | 2026-07 | 4 | ₩118.3B | 11.18M | ₩10,577 | 61.7% |
@@ -345,7 +345,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 - [Korea’s Box Office: Top-10 Revenue Falls 45.9% in Week 42](/posts/koreas-weekly-box-office-revenue-falls-459-in-week-42/) (2026-10-20)
 - [Korea’s Box Office: Top-10 Revenue Falls 6% as Top Three Gain Share](/posts/koreas-weekly-box-office-revenue-falls-6-as-top-three-gain-share/) (2026-10-12)
 
-## Updates & Source
+## Data Date & Source
 
-- Last updated: 2026-12-20
+- Data through: 2026-12-20
 - Source: [Korean Film Council (KOBIS)](https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do)

@@ -141,7 +141,7 @@ Across W01–W51 of 2026, pop music averaged **52.4%** of top-50 ranked producti
 | Avg. weekly new-entry turnover | 62.1% | 61.9% | -0.2 pp |
 | Avg. Seoul share | 67.5% | 70.2% | +2.7 pp |
 | Avg. Capital Area share | 81.5% | 84.0% | +2.5 pp |
-| Avg. median venue capacity (seats) | 1,679 | 1,658 | -1.2% |
+| Avg. median venue capacity (seats) | 1,679 | 1,658 | -1.3% |
 | Peak Pop Music week | 2025-W11 (78.0%) | 2026-W39 (68.0%) | — |
 | Peak Musicals week | 2025-W01 (60.0%) | 2026-W06 (54.0%) | — |
 
@@ -324,7 +324,7 @@ Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, med
 - [Popular Dance Takes 8% of Korea’s Weekly Performance Ranking](/posts/popular-dance-takes-8-of-koreas-weekly-performance-ranking/) (2026-10-13)
 - [Musicals Take 16 of 50 Places in Korea’s Week 40 Performance Rankings](/posts/musicals-gain-ground-in-koreas-weekly-performance-rankings-2026-w40/) (2026-10-05)
 
-## Updates & Source
+## Data Date & Source
 
-- Last updated: 2026-12-20
+- Data through: 2026-12-20
 - Source: [Korea Arts Management Service (KOPIS)](https://kopis.or.kr/por/boxoffice/boxoffice.do?menuId=MNU_00024)
