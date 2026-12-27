@@ -100,6 +100,18 @@ timeZone = "Asia/Seoul"
       "film--box-office" = "영화관입장권통합전산망(KOBIS) 통계로 한국 영화 시장과 주간 박스오피스를 분석합니다."
       "music--k-pop" = "공연예술통합전산망(KOPIS) 티켓 자료로 K팝·콘서트·뮤지컬 등 공연 산업을 분석합니다."
 
+    # 자매 매체 최신 글은 같은 언어끼리 잇는다(2026-12-27) — 최상위 [[params.network_links]]는 영문판용.
+    [[languages.ko.params.network_links]]
+      name = "HW Insight"
+      url  = "https://insight.thishw.com/"
+      feed = "https://insight.thishw.com/index.xml"
+      latest = 5
+    [[languages.ko.params.network_links]]
+      name = "The Korea Pulse"
+      url  = "https://pulse.koreasignals.com/ko/"
+      feed = "https://pulse.koreasignals.com/ko/index.xml"
+      latest = 5
+
     # ko 판에는 별도 번역 파일이 없는 신뢰·정책 페이지를 한국어 섹션 앵커로 푸터에 연결한다(E-E-A-T).
     [[languages.ko.params.footer_fallback_links]]
       label = "소개"
@@ -187,8 +199,8 @@ timeZone = "Asia/Seoul"
 # WP-W: 자매 매체 내비게이션(공유 테마 footer partial) — 자기 자신 제외, 형제 2개
 [[params.network_links]]
   name = "HW Insight"
-  url  = "https://insight.thishw.com/"
-  feed = "https://insight.thishw.com/index.xml"
+  url  = "https://insight.thishw.com/en/"
+  feed = "https://insight.thishw.com/en/index.xml"
   latest = 5
 [[params.network_links]]
   name = "The Korea Pulse"
