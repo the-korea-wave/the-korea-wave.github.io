@@ -147,6 +147,63 @@ Across W01–W51 of 2026, pop music averaged **52.4%** of top-50 ranked producti
 
 </div>
 
+## Longest-Running Productions in Top 50 (Top 10)
+
+Across the full series (2024-W52 to 2026-W51), *데스노트 [서울]* stayed in the top 50 longest at **35 weeks**, while every title in the top 10 logged at least **22 weeks**. Counts are grouped by unique KOPIS production ID (`mt20id`), so separate runs or regional tour stops with distinct IDs are counted separately.
+
+<div class="data-table-wrap">
+
+| Production | Weeks in Top 50 | First Week | Last Week | Genre | Region |
+|---|---:|---|---|---|---|
+| 데스노트 [서울] | 35 | 2025-W35 | 2026-W20 | Musicals | Seoul |
+| 태양의서커스, 쿠자 [서울] | 31 | 2025-W20 | 2025-W51 | Circus & Magic | Seoul |
+| 겨울왕국 [서울] | 30 | 2026-W22 | 2026-W51 | Musicals | Seoul |
+| 빌리 엘리어트 | 26 | 2026-W05 | 2026-W30 | Musicals | Seoul |
+| 알라딘 | 25 | 2024-W52 | 2025-W24 | Musicals | Seoul |
+| 위키드 내한 공연 | 24 | 2025-W19 | 2025-W43 | Musicals | Seoul |
+| 킹키부츠 | 23 | 2025-W42 | 2026-W12 | Musicals | Seoul |
+| 알라딘 [부산] | 22 | 2025-W17 | 2025-W39 | Musicals | Busan |
+| 태양의서커스, 쿠자 [부산] | 22 | 2025-W18 | 2025-W39 | Circus & Magic | Busan |
+| 물랑루즈! | 22 | 2025-W38 | 2026-W08 | Musicals | Seoul |
+
+</div>
+
+## Genre Peak and Trough Weeks
+
+Among the four main genres, **pop music** showed the widest weekly range, spanning **52.0 pp** between its trough (26.0% in 2026-W06) and peak (78.0% in 2025-W11).
+
+<div class="data-table-wrap">
+
+| Genre | Archive Avg. | Peak Week (Share, Count) | Trough Week (Share, Count) |
+|---|---:|---|---|
+| Pop Music | 51.6% | 2025-W11 (78.0%, 39) | 2026-W06 (26.0%, 13) |
+| Musicals | 33.9% | 2025-W01 (60.0%, 30) | 2025-W11 (18.0%, 9) |
+| Plays | 6.2% | 2026-W08 (18.0%, 9) | 2025-W19 (0.0%, 0) |
+| Classical Music | 4.5% | 2026-W21 (14.0%, 7) | 2025-W01 (0.0%, 0) |
+
+</div>
+
+## Most Frequent Venues in Top 50 (Top 10)
+
+**올림픽공원 KSPO DOME(체조경기장)** (Seoul) led all venues with **255 weekly top-50 appearances** across 85 distinct productions, outpacing 10th-ranked 블루스퀘어 우리WON뱅킹홀(구. SOL트래블홀) (88) by **167 appearances**.
+
+<div class="data-table-wrap">
+
+| Venue | Region | Top-50 Appearances | Distinct Productions | Seats |
+|---|---|---:|---:|---:|
+| 올림픽공원 KSPO DOME(체조경기장) | Seoul | 255 | 85 | 15,000 |
+| 세종문화회관 세종대극장 | Seoul | 165 | 47 | 3,022 |
+| 올림픽공원 올림픽홀 | Seoul | 124 | 92 | 2,452 |
+| 샤롯데씨어터 샤롯데씨어터 | Seoul | 124 | 7 | 1,230 |
+| 블루스퀘어 우리은행홀 (구. 인터파크홀, 구. 신한카드홀) | Seoul | 122 | 7 | 1,766 |
+| LG아트센터 서울 LG SIGNATURE 홀 | Seoul | 118 | 22 | 1,335 |
+| 네이버 아레나 앳 인스파이어(구. 인스파이어 엔터테인먼트 리조트) 아레나 | Incheon | 114 | 53 | 14,483 |
+| 충무아트센터 대극장 | Seoul | 98 | 7 | 1,250 |
+| 디큐브링크아트센터 디큐브씨어터 | Seoul | 89 | 7 | 1,242 |
+| 블루스퀘어 우리WON뱅킹홀(구. SOL트래블홀) | Seoul | 88 | 79 | 1,373 |
+
+</div>
+
 ## Recent 52-Week Performing Arts Table
 
 Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, median venue seating capacity, and the No. 1 ranked production.

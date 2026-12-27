@@ -125,6 +125,107 @@ Through W51 of 2026, cumulative top-10 ticket sales reached **₩1,123.5B**, whi
 
 </div>
 
+## Quarterly Comparison (2025 vs. 2026)
+
+In 2026, top-10 quarterly sales peaked in **Q3** at **₩402.0B** and were lowest in **Q4** at **₩172.8B**. Q3 sales **rose 33.8%** from the same 2025 weeks.
+
+<div class="data-table-wrap">
+
+| Quarter | 2025 Sales | 2026 Sales | Sales YoY | 2025 Admissions | 2026 Admissions | Admissions YoY |
+|---|---:|---:|---:|---:|---:|---:|
+| Q1 (W01–W13) | ₩182.9B | ₩303.7B | +66.0% | 19.00M | 30.56M | +60.9% |
+| Q2 (W14–W26) | ₩190.2B | ₩245.0B | +28.8% | 19.84M | 23.58M | +18.9% |
+| Q3 (W27–W39) | ₩300.5B | ₩402.0B | +33.8% | 29.90M | 37.88M | +26.7% |
+| Q4 (W40–W51) | ₩234.4B | ₩172.8B | -26.3% | 23.57M | 16.55M | -29.8% |
+
+</div>
+
+## 2026 Weekly No. 1 Films
+
+A total of **18 films** reached No. 1 in 2026, led by *The King's Warden* with **8 weeks** at the top. Across all weekly top-10 appearances in 2026, *The King's Warden* recorded the highest cumulative sales at **₩162.7B**.
+
+<div class="data-table-wrap">
+
+| Film | Weeks at #1 | First #1 Week | Peak #1 Share | Top-10 Cum. Sales | Top-10 Cum. Admissions |
+|---|---:|---|---:|---:|---:|
+| The King's Warden | 8 | 2026-W06 | 84.4% | ₩162.7B | 16.85M |
+| The Odyssey | 6 | 2026-W33 | 68.0% | ₩140.8B | 12.33M |
+| Chiikawa the Movie: The Secret of the Mermaid Island | 5 | 2026-W42 | 44.1% | ₩33.76B | 3.30M |
+| COLONY | 4 | 2026-W21 | 66.4% | ₩62.69B | 5.95M |
+| Once We Were Us | 4 | 2026-W02 | 33.1% | ₩25.18B | 2.57M |
+| White Blast | 4 | 2026-W47 | 39.9% | ₩13.40B | 1.37M |
+| The Assassin(s) | 3 | 2026-W39 | 38.5% | ₩34.08B | 3.48M |
+| Salmokji : Whispering Water | 3 | 2026-W15 | 53.7% | ₩33.04B | 3.21M |
+| Toy Story 5 | 3 | 2026-W25 | 52.2% | ₩30.19B | 2.94M |
+| Spider-Man: Brand New Day | 2 | 2026-W31 | 75.9% | ₩93.39B | 9.03M |
+| HOPE | 2 | 2026-W29 | 69.5% | ₩48.64B | 4.55M |
+| PROJECT HAIL MARY | 1 | 2026-W14 | 42.0% | ₩32.60B | 2.87M |
+| Avatar: Fire and Ash | 1 | 2026-W01 | 51.5% | ₩31.97B | 2.69M |
+| Avengers: Doomsday | 1 | 2026-W51 | 76.0% | ₩29.64B | 2.78M |
+| Michael | 1 | 2026-W20 | 49.2% | ₩17.66B | 1.60M |
+| The Devil Wears Prada 2 | 1 | 2026-W18 | 28.5% | ₩16.06B | 1.59M |
+| THE SUPER MARIO GALAXY MOVIE | 1 | 2026-W19 | 32.8% | ₩15.79B | 1.63M |
+| Moana | 1 | 2026-W28 | 34.2% | ₩10.82B | 1.02M |
+
+</div>
+
+## 2025 Weekly No. 1 Films
+
+A total of **25 films** reached No. 1 in 2025, led by *Demon Slayer: Kimetsu No Yaiba Infinity Castle Arc* with **4 weeks** at the top. Across all weekly top-10 appearances in 2025, *Zootopia 2* recorded the highest cumulative sales at **₩72.13B**.
+
+<div class="data-table-wrap">
+
+| Film | Weeks at #1 | First #1 Week | Peak #1 Share | Top-10 Cum. Sales | Top-10 Cum. Admissions |
+|---|---:|---|---:|---:|---:|
+| Demon Slayer: Kimetsu No Yaiba Infinity Castle Arc | 4 | 2025-W34 | 66.2% | ₩60.64B | 5.64M |
+| YADANG: THE SNITCH | 4 | 2025-W16 | 69.3% | ₩31.91B | 3.37M |
+| Mickey 17 | 4 | 2025-W09 | 73.8% | ₩29.51B | 3.00M |
+| Zootopia 2 | 3 | 2025-W48 | 75.1% | ₩72.13B | 7.48M |
+| My Daughter is a Zombie | 3 | 2025-W31 | 52.5% | ₩52.93B | 5.61M |
+| Mission: Impossible - The Final Reckoning | 3 | 2025-W20 | 70.2% | ₩33.09B | 3.37M |
+| HARBIN | 3 | 2025-W01 | 46.1% | ₩23.98B | 2.51M |
+| The Match | 3 | 2025-W13 | 59.3% | ₩19.90B | 2.13M |
+| F1 | 2 | 2025-W26 | 36.2% | ₩54.57B | 5.17M |
+| Avatar: Fire and Ash | 2 | 2025-W51 | 62.7% | ₩46.68B | 4.03M |
+| Chainsaw Man The Movie: Reze Arc | 2 | 2025-W42 | 34.7% | ₩35.67B | 3.39M |
+| NO OTHER CHOICE | 2 | 2025-W39 | 49.0% | ₩28.55B | 2.92M |
+| HITMAN2 | 2 | 2025-W05 | 43.8% | ₩23.77B | 2.52M |
+| Jurassic World: Rebirth | 2 | 2025-W27 | 42.7% | ₩21.09B | 2.21M |
+| How to Train Your Dragon | 2 | 2025-W24 | 36.1% | ₩17.79B | 1.78M |
+| Captain America: Brave New World | 2 | 2025-W07 | 62.2% | ₩16.34B | 1.65M |
+| BOSS | 1 | 2025-W41 | 34.8% | ₩23.23B | 2.42M |
+| HI-FIVE | 1 | 2025-W23 | 28.8% | ₩17.40B | 1.88M |
+| Dark Nuns | 1 | 2025-W04 | 37.6% | ₩15.96B | 1.65M |
+| Now You See Me: Now You Don’t | 1 | 2025-W46 | 50.0% | ₩12.85B | 1.36M |
+| The Ugly | 1 | 2025-W38 | 33.3% | ₩10.91B | 1.07M |
+| Omniscient Reader | 1 | 2025-W30 | 24.9% | ₩9.91B | 1.04M |
+| Wicked: For Good | 1 | 2025-W47 | 43.1% | ₩9.81B | 961,174 |
+| The First Ride | 1 | 2025-W44 | 32.5% | ₩6.61B | 717,210 |
+| Predator: Badlands | 1 | 2025-W45 | 27.1% | ₩4.24B | 419,751 |
+
+</div>
+
+## Largest Week-over-Week Swings
+
+The largest week-over-week jump occurred in **2026-W51** (**+457.5%**, No. 1: *Avengers: Doomsday*), while the steepest drop occurred in **2025-W42** (**-69.6%**, No. 1: *Chainsaw Man The Movie: Reze Arc*).
+
+<div class="data-table-wrap">
+
+| Direction | Week | Dates | Top-10 Sales | WoW Change | No. 1 Film |
+|---|---|---|---:|---:|---|
+| Gain | 2026-W51 | 2026-12-14 to 2026-12-20 | ₩38.98B | +457.5% | Avengers: Doomsday |
+| Gain | 2026-W39 | 2026-09-21 to 2026-09-27 | ₩39.90B | +176.8% | The Assassin(s) |
+| Gain | 2026-W31 | 2026-07-27 to 2026-08-02 | ₩47.23B | +142.6% | Spider-Man: Brand New Day |
+| Gain | 2025-W04 | 2025-01-20 to 2025-01-26 | ₩15.63B | +122.5% | Dark Nuns |
+| Gain | 2026-W29 | 2026-07-13 to 2026-07-19 | ₩35.07B | +112.5% | HOPE |
+| Drop | 2025-W42 | 2025-10-13 to 2025-10-19 | ₩11.52B | -69.6% | Chainsaw Man The Movie: Reze Arc |
+| Drop | 2025-W06 | 2025-02-03 to 2025-02-09 | ₩10.13B | -65.5% | HITMAN2 |
+| Drop | 2025-W02 | 2025-01-06 to 2025-01-12 | ₩11.17B | -58.0% | HARBIN |
+| Drop | 2025-W24 | 2025-06-09 to 2025-06-15 | ₩12.28B | -49.3% | How to Train Your Dragon |
+| Drop | 2026-W02 | 2026-01-05 to 2026-01-11 | ₩17.64B | -48.1% | Once We Were Us |
+
+</div>
+
 ## Recent 52-Week Box Office Table
 
 Weekly aggregates below cover only the top-10 films combined and the No. 1 title's share of top-10 sales.
