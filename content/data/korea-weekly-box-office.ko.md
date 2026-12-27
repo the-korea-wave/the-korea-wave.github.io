@@ -1,77 +1,120 @@
 ---
-title: "한국 주간 박스오피스 데이터 (최근 52주·연간 추이)"
-date: "2026-12-28"
-lastmod: "2026-12-28"
+title: "2026년 한국 박스오피스: 주간 매출·관객·1위 영화"
+date: "2026-12-20"
+lastmod: "2026-12-20"
 draft: false
-description: "2026-W51 한국 박스오피스 상위 10편 합계 매출 389.8억 원, 관객 358.6만 명, 평균 객단가 10,871원."
-dataset: {"name": "한국 주간 박스오피스 상위 10편 집계 (KOBIS 기반)", "description": "2026-W51 한국 박스오피스 상위 10편 합계 매출 389.8억 원, 관객 358.6만 명, 평균 객단가 10,871원.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "영화진흥위원회 KOBIS 주간 박스오피스 상위 10편 원자료의 주별·월별·연간 누계 합산 및 비율 계산", "variableMeasured": ["상위 10편 합계 매출액 (KRW)", "상위 10편 합계 관객수", "평균 객단가 (상위 10편 합계 매출 ÷ 관객수)", "1위 영화의 상위 10편 매출 점유율 (%)"], "isBasedOn": "https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do"}
+description: "2026년 한국 박스오피스 주간 상위 10편 집계. 2026년 12월 14~20일(51주차) 매출 389.8억 원, 관객 358.6만 명, 객단가 10,871원, 1위 어벤져스: 둠스데이."
+summary_md: "2026년 12월 14~20일(51주차) 상위 10편 매출 **389.8억 원**, 관객 **358.6만 명**, 평균 객단가 **10,871원**. 1위는 *어벤져스: 둠스데이*(76.0%)."
+dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KOBIS 기반)", "description": "2026년 한국 박스오피스 주간 상위 10편 집계. 2026년 12월 14~20일(51주차) 매출 389.8억 원, 관객 358.6만 명, 객단가 10,871원, 1위 어벤져스: 둠스데이.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "영화진흥위원회 KOBIS 주간 박스오피스 상위 10편 집계 자료의 주별·월별·연간 누계 합산 및 비율 계산", "variableMeasured": ["상위 10편 합계 매출액 (KRW)", "상위 10편 합계 관객수", "평균 객단가 (상위 10편 합계 매출 ÷ 관객수)", "1위 영화의 상위 10편 매출 점유율 (%)"], "isBasedOn": "https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do"}
 ---
 
-가장 최근 집계 주인 **2026-W51**(2026-12-14~2026-12-20) 한국 박스오피스 상위 10편 합계 매출은 **389.8억 원**, 관객은 **358.6만 명**, 평균 객단가는 **10,871원**다. 전년 같은 주(2025-W51, 321.5억 원)보다 상위 10편 합계 매출이 **21.2% 늘었다**. 주간 1위는 *어벤져스: 둠스데이*로, 상위 10편 합계 매출의 **76.0%**를 차지했다.
+**2026년 12월 14~20일(51주차)** 한국 박스오피스 상위 10편 합계 매출은 **389.8억 원**, 관객은 **358.6만 명**, 평균 객단가는 **10,871원**이다. 전년 같은 주(2025-W51, 321.5억 원)보다 상위 10편 합계 매출이 **21.2% 늘었다**. 주간 1위는 *어벤져스: 둠스데이*로, 상위 10편 합계 매출의 **76.0%**를 차지했다.
 
 ## 주간 추세 그래프
 
 <figure class="data-chart">
-<svg viewBox="0 0 640 270" role="img" aria-labelledby="bo-sales-title-ko bo-sales-desc-ko" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="bo-sales-title-ko">최근 52주 박스오피스 상위 10편 주간 매출 추이</title>
-<desc id="bo-sales-desc-ko">2025-W52부터 2026-W51까지 상위 10편 합계 주간 매출과 전년 같은 주차 비교 그래프</desc>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="bo-sales-title-ko-d bo-sales-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
+<title id="bo-sales-title-ko-d">최근 52주 박스오피스 상위 10편 주간 매출 추이</title>
+<desc id="bo-sales-desc-ko-d">2025-W52부터 2026-W51까지 상위 10편 합계 주간 매출과 전년 같은 주차 비교 그래프</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
-<line x1="68" y1="22" x2="90" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
-<text x="96" y="26" font-size="12" fill="var(--text, #1a1a1a)">최근 52주</text>
-<line x1="180" y1="22" x2="202" y2="22" stroke="#d97706" stroke-width="2" stroke-dasharray="5,4"/>
-<text x="208" y="26" font-size="12" fill="var(--text-muted, #666)">전년 같은 주</text>
-<line x1="68.0" y1="222.0" x2="620.0" y2="222.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="60.0" y="226.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">0.0억</text>
-<line x1="68.0" y1="162.0" x2="620.0" y2="162.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="60.0" y="166.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">333억</text>
-<line x1="68.0" y1="102.0" x2="620.0" y2="102.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="60.0" y="106.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">667억</text>
-<line x1="68.0" y1="42.0" x2="620.0" y2="42.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="60.0" y="46.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">1,000억</text>
-<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="68.0,150.7 78.8,174.2 89.6,201.9 100.5,209.4 111.3,193.9 122.1,169.1 132.9,203.8 143.8,198.9 154.6,204.6 165.4,192.3 176.2,195.3 187.1,204.5 197.9,206.6 208.7,202.4 219.5,203.2 230.4,208.8 241.2,202.9 252.0,197.6 262.8,180.3 273.6,187.6 284.5,197.5 295.3,194.5 306.1,197.1 316.9,178.4 327.8,199.9 338.6,199.6 349.4,196.1 360.2,179.4 371.1,179.6 381.9,184.9 392.7,176.5 403.5,155.5 414.4,173.5 425.2,176.9 436.0,170.8 446.8,178.3 457.6,192.2 468.5,194.8 479.3,199.3 490.1,183.6 500.9,173.2 511.8,153.9 522.6,201.3 533.4,203.6 544.2,204.0 555.1,206.8 565.9,201.8 576.7,198.7 587.5,173.7 598.4,176.0 609.2,185.0 620.0,164.1"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="68.0,140.6 78.8,160.8 89.6,190.2 100.5,193.7 111.3,198.6 122.1,204.7 132.9,193.8 143.8,179.8 154.6,135.7 165.4,167.8 176.2,159.6 187.1,180.1 197.9,183.4 208.7,191.1 219.5,198.9 230.4,193.3 241.2,196.6 252.0,198.4 262.8,176.3 273.6,188.8 284.5,195.8 295.3,176.8 306.1,164.0 316.9,174.9 327.8,197.5 338.6,190.8 349.4,192.8 360.2,193.6 371.1,192.3 381.9,158.9 392.7,187.0 403.5,137.0 414.4,123.7 425.2,130.5 436.0,144.0 446.8,169.4 457.6,185.2 468.5,194.5 479.3,196.1 490.1,150.2 500.9,175.4 511.8,178.2 522.6,198.3 533.4,204.4 544.2,205.4 555.1,207.5 565.9,208.8 576.7,203.1 587.5,204.0 598.4,206.7 609.2,209.4 620.0,151.8"/>
-<circle cx="620.0" cy="151.8" r="4" fill="var(--link, #7048e8)"/>
-<text x="68.0" y="242.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="208.7" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="349.4" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="490.1" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="242.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">2026-W51</text>
+<line x1="66" y1="22" x2="84" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
+<text x="90" y="26" font-size="12" fill="var(--text, #1a1a1a)">최근 52주</text>
+<line x1="180" y1="22" x2="198" y2="22" stroke="#d97706" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="204" y="26" font-size="12" fill="var(--text-muted, #666)">전년 같은 주</text>
+<line x1="66.0" y1="222.0" x2="620.0" y2="222.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="58.0" y="226.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0</text>
+<line x1="66.0" y1="162.7" x2="620.0" y2="162.7" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="58.0" y="166.7" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">200억</text>
+<line x1="66.0" y1="103.3" x2="620.0" y2="103.3" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="58.0" y="107.3" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">400억</text>
+<line x1="66.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="58.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">600억</text>
+<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="66.0,104.4 76.9,143.2 87.7,188.9 98.6,201.2 109.5,175.6 120.3,134.9 131.2,192.0 142.0,183.9 152.9,193.4 163.8,173.0 174.6,178.0 185.5,193.2 196.4,196.6 207.2,189.6 218.1,191.1 228.9,200.2 239.8,190.6 250.7,181.8 261.5,153.3 272.4,165.3 283.3,181.7 294.1,176.6 305.0,180.9 315.8,150.2 326.7,185.6 337.6,185.1 348.4,179.4 359.3,151.7 370.2,152.1 381.0,160.8 391.9,147.0 402.7,112.4 413.6,142.1 424.5,147.6 435.3,137.6 446.2,149.9 457.1,172.8 467.9,177.2 478.8,184.6 489.6,158.6 500.5,141.6 511.4,109.7 522.2,187.8 533.1,191.7 544.0,192.3 554.8,196.9 565.7,188.8 576.5,183.5 587.4,142.5 598.3,146.2 609.1,161.0 620.0,126.6"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="66.0,87.9 76.9,121.1 87.7,169.7 98.6,175.4 109.5,183.4 120.3,193.4 131.2,175.6 142.0,152.5 152.9,79.8 163.8,132.7 174.6,119.1 185.5,153.0 196.4,158.5 207.2,171.0 218.1,183.9 228.9,174.7 239.8,180.1 250.7,183.1 261.5,146.7 272.4,167.3 283.3,178.9 294.1,147.6 305.0,126.4 315.8,144.3 326.7,181.6 337.6,170.6 348.4,173.9 359.3,175.2 370.2,173.0 381.0,118.0 391.9,164.2 402.7,81.9 413.6,60.0 424.5,71.3 435.3,93.5 446.2,135.4 457.1,161.3 467.9,176.7 478.8,179.2 489.6,103.6 500.5,145.2 511.4,149.8 522.2,182.9 533.1,193.0 544.0,194.6 554.8,198.1 565.7,200.2 576.5,190.8 587.4,192.4 598.3,196.8 609.1,201.3 620.0,106.4"/>
+<circle cx="620.0" cy="106.4" r="4" fill="var(--link, #7048e8)"/>
+<text x="66.0" y="244.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
+<text x="207.2" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
+<text x="348.4" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
+<text x="489.6" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
+<text x="620.0" y="244.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+</svg>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="bo-sales-title-ko-m bo-sales-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
+<title id="bo-sales-title-ko-m">최근 52주 박스오피스 상위 10편 주간 매출 추이</title>
+<desc id="bo-sales-desc-ko-m">2025-W52부터 2026-W51까지 상위 10편 합계 주간 매출과 전년 같은 주차 비교 그래프</desc>
+<rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
+<line x1="16" y1="22" x2="34" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
+<text x="40" y="26" font-size="12" fill="var(--text, #1a1a1a)">최근 52주</text>
+<line x1="130" y1="22" x2="148" y2="22" stroke="#d97706" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="154" y="26" font-size="12" fill="var(--text-muted, #666)">전년 같은 주</text>
+<line x1="56.0" y1="188.0" x2="344.0" y2="188.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="48.0" y="192.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0</text>
+<line x1="56.0" y1="140.0" x2="344.0" y2="140.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="48.0" y="144.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">200억</text>
+<line x1="56.0" y1="92.0" x2="344.0" y2="92.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="48.0" y="96.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">400억</text>
+<line x1="56.0" y1="44.0" x2="344.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="48.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">600억</text>
+<polyline fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.85" points="56.0,92.9 61.6,124.2 67.3,161.2 72.9,171.1 78.6,150.5 84.2,117.5 89.9,163.7 95.5,157.1 101.2,164.9 106.8,148.4 112.5,152.4 118.1,164.7 123.8,167.5 129.4,161.8 135.1,163.0 140.7,170.3 146.4,162.6 152.0,155.5 157.6,132.4 163.3,142.1 168.9,155.4 174.6,151.3 180.2,154.8 185.9,129.9 191.5,158.5 197.2,158.2 202.8,153.5 208.5,131.2 214.1,131.5 219.8,138.5 225.4,127.3 231.1,99.4 236.7,123.3 242.4,127.8 248.0,119.7 253.6,129.7 259.3,148.2 264.9,151.8 270.6,157.8 276.2,136.7 281.9,122.9 287.5,97.2 293.2,160.4 298.8,163.5 304.5,163.9 310.1,167.7 315.8,161.1 321.4,156.9 327.1,123.7 332.7,126.6 338.4,138.7 344.0,110.8"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,79.5 61.6,106.4 67.3,145.7 72.9,150.3 78.6,156.8 84.2,164.9 89.9,150.5 95.5,131.7 101.2,72.9 106.8,115.7 112.5,104.8 118.1,132.2 123.8,136.6 129.4,146.7 135.1,157.2 140.7,149.7 146.4,154.1 152.0,156.6 157.6,127.1 163.3,143.8 168.9,153.1 174.6,127.8 180.2,110.7 185.9,125.2 191.5,155.3 197.2,146.4 202.8,149.1 208.5,150.2 214.1,148.4 219.8,103.8 225.4,141.3 231.1,74.7 236.7,56.9 242.4,66.1 248.0,84.1 253.6,117.9 259.3,138.9 264.9,151.4 270.6,153.4 276.2,92.2 281.9,125.8 287.5,129.6 293.2,156.4 298.8,164.6 304.5,165.8 310.1,168.6 315.8,170.4 321.4,162.8 327.1,164.0 332.7,167.6 338.4,171.2 344.0,94.4"/>
+<circle cx="344.0" cy="94.4" r="4" fill="var(--link, #7048e8)"/>
+<text x="56.0" y="210.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
+<text x="202.8" y="210.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
+<text x="344.0" y="210.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
 </svg>
 <figcaption>최근 52주 박스오피스 상위 10편 주간 매출 추이</figcaption>
 </figure>
 
 <figure class="data-chart">
-<svg viewBox="0 0 640 240" role="img" aria-labelledby="bo-share-title-ko bo-share-desc-ko" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="bo-share-title-ko">최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</title>
-<desc id="bo-share-desc-ko">2025-W52부터 2026-W51까지 주간 1위 영화가 상위 10편 합계 매출에서 차지한 비중 추이</desc>
+<svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-labelledby="bo-share-title-ko-d bo-share-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
+<title id="bo-share-title-ko-d">최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</title>
+<desc id="bo-share-desc-ko-d">2025-W52부터 2026-W51까지 주간 1위 영화가 상위 10편 합계 매출에서 차지한 비중 추이</desc>
 <rect x="0" y="0" width="640" height="240" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54.0" y1="194.0" x2="620.0" y2="194.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="198.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">0%</text>
-<line x1="54.0" y1="155.0" x2="620.0" y2="155.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="159.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">25%</text>
-<line x1="54.0" y1="116.0" x2="620.0" y2="116.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="120.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">50%</text>
-<line x1="54.0" y1="77.0" x2="620.0" y2="77.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="81.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">75%</text>
-<line x1="54.0" y1="38.0" x2="620.0" y2="38.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="42.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,102.5 65.1,113.6 76.2,145.9 87.3,142.3 98.4,143.2 109.5,144.1 120.6,101.9 131.7,109.4 142.8,82.4 153.9,63.1 165.0,62.4 176.1,66.7 187.2,102.9 198.3,119.7 209.4,128.4 220.5,123.2 231.6,110.2 242.7,129.8 253.8,149.6 264.9,142.8 276.0,117.2 287.1,90.4 298.2,93.2 309.3,118.5 320.4,137.5 331.5,112.5 342.5,120.7 353.6,133.9 364.7,140.7 375.8,89.1 386.9,85.6 398.0,75.5 409.1,119.7 420.2,103.7 431.3,91.3 442.4,87.9 453.5,91.6 464.6,102.6 475.7,134.7 486.8,134.0 497.9,155.5 509.0,146.2 520.1,128.5 531.2,125.1 542.3,136.2 553.4,154.0 564.5,160.1 575.6,131.8 586.7,136.2 597.8,143.5 608.9,146.5 620.0,75.4"/>
-<text x="54.0" y="214.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="198.3" y="214.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="342.5" y="214.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="486.8" y="214.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="214.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">2026-W51</text>
+<text x="46.0" y="198.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="54.0" y1="153.5" x2="620.0" y2="153.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="157.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="54.0" y1="113.0" x2="620.0" y2="113.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="117.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="54.0" y1="72.5" x2="620.0" y2="72.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="76.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
+<line x1="54.0" y1="32.0" x2="620.0" y2="32.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="36.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,99.0 65.1,110.5 76.2,144.1 87.3,140.4 98.4,141.3 109.5,142.2 120.6,98.4 131.7,106.2 142.8,78.1 153.9,58.0 165.0,57.3 176.1,61.8 187.2,99.4 198.3,116.9 209.4,125.9 220.5,120.4 231.6,107.0 242.7,127.3 253.8,147.9 264.9,140.9 276.0,114.2 287.1,86.4 298.2,89.4 309.3,115.6 320.4,135.3 331.5,109.4 342.5,117.9 353.6,131.6 364.7,138.6 375.8,85.1 386.9,81.4 398.0,71.0 409.1,116.8 420.2,100.2 431.3,87.3 442.4,83.8 453.5,87.7 464.6,99.1 475.7,132.5 486.8,131.7 497.9,154.0 509.0,144.3 520.1,126.0 531.2,122.5 542.3,134.0 553.4,152.4 564.5,158.7 575.6,129.4 586.7,133.9 597.8,141.6 608.9,144.7 620.0,70.8"/>
+<text x="54.0" y="216.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
+<text x="198.3" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
+<text x="342.5" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
+<text x="486.8" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
+<text x="620.0" y="216.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+</svg>
+<svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-labelledby="bo-share-title-ko-m bo-share-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
+<title id="bo-share-title-ko-m">최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</title>
+<desc id="bo-share-desc-ko-m">2025-W52부터 2026-W51까지 주간 1위 영화가 상위 10편 합계 매출에서 차지한 비중 추이</desc>
+<rect x="0" y="0" width="360" height="206" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
+<line x1="48.0" y1="164.0" x2="344.0" y2="164.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="168.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="48.0" y1="128.5" x2="344.0" y2="128.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="132.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="48.0" y1="93.0" x2="344.0" y2="93.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="97.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="48.0" y1="57.5" x2="344.0" y2="57.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="61.5" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
+<line x1="48.0" y1="22.0" x2="344.0" y2="22.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="26.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,80.7 53.8,90.8 59.6,120.2 65.4,117.0 71.2,117.8 77.0,118.6 82.8,80.2 88.6,87.0 94.4,62.4 100.2,44.8 106.0,44.2 111.8,48.1 117.6,81.0 123.5,96.4 129.3,104.3 135.1,99.5 140.9,87.7 146.7,105.6 152.5,123.6 158.3,117.4 164.1,94.1 169.9,69.7 175.7,72.3 181.5,95.3 187.3,112.6 193.1,89.8 198.9,97.3 204.7,109.3 210.5,115.5 216.3,68.5 222.1,65.3 227.9,56.2 233.7,96.4 239.5,81.8 245.3,70.5 251.1,67.4 256.9,70.8 262.7,80.8 268.5,110.1 274.4,109.4 280.2,128.9 286.0,120.5 291.8,104.4 297.6,101.3 303.4,111.4 309.2,127.6 315.0,133.1 320.8,107.4 326.6,111.3 332.4,118.0 338.2,120.8 344.0,56.0"/>
+<text x="48.0" y="186.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
+<text x="198.9" y="186.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
+<text x="344.0" y="186.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
 </svg>
 <figcaption>최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</figcaption>
 </figure>
 
-## 연간 비교 (2025년 vs 2026년, W01~W51)
+## 연간 비교 (2025년 vs 2026년, 1~51주차)
 
-2026년 W01~W51 상위 10편 누계 매출은 **11,235억 원**로, 2025년 같은 기간(9,080억 원) 대비 **23.7% 늘었다**. 같은 기간 상위 10편 누계 관객은 10,857.6만 명으로 전년 대비 17.6% 늘었다. 가중 평균 객단가는 9,836원에서 10,348원로 +5.2% 변했다.
+2026년 1~51주차 상위 10편 누계 매출은 **11,235억 원**으로, 2025년 같은 기간(9,080억 원) 대비 **23.7% 늘었다**. 같은 기간 상위 10편 누계 관객은 10,857.6만 명으로 전년 대비 17.6% 늘었다. 가중 평균 객단가는 9,836원에서 10,348원으로 5.2% 올랐다.
 
 <div class="data-table-wrap">
 
-| 지표 | 2025년 (W01~W51) | 2026년 (W01~W51) | 전년 대비 |
+| 지표 | 2025년 (1~51주차) | 2026년 (1~51주차) | 전년 대비 |
 |---|---|---|---|
 | 상위 10편 누계 매출 | 9,080억 원 | 11,235억 원 | +23.7% |
 | 상위 10편 누계 관객 | 9,231.1만 명 | 10,857.6만 명 | +17.6% |
@@ -151,7 +194,7 @@ dataset: {"name": "한국 주간 박스오피스 상위 10편 집계 (KOBIS 기�
 
 | 월 | 주 수 | 상위 10편 합계 매출 | 상위 10편 합계 관객 | 평균 객단가 | 1위 평균 점유율 |
 |---|---:|---:|---:|---:|---:|
-| 2026-12 | 2 | 459.7억 원 | 429.8만 명 | 10,696원 | 53.2% |
+| 2026-12 (51주차까지) | 2 | 459.7억 원 | 429.8만 명 | 10,696원 | 53.2% |
 | 2026-11 | 5 | 444.1억 원 | 423.8만 명 | 10,478원 | 31.4% |
 | 2026-10 | 4 | 565.3억 원 | 551.0만 명 | 10,259원 | 38.5% |
 | 2026-09 | 4 | 954.8억 원 | 899.7만 명 | 10,613원 | 39.9% |
@@ -175,7 +218,6 @@ dataset: {"name": "한국 주간 박스오피스 상위 10편 집계 (KOBIS 기�
 | 2025-03 | 5 | 544.3억 원 | 567.9만 명 | 9,585원 | 54.1% |
 | 2025-02 | 4 | 491.3억 원 | 501.6만 명 | 9,796원 | 51.9% |
 | 2025-01 | 4 | 631.8억 원 | 656.2만 명 | 9,629원 | 42.0% |
-| 2024-12 | 2 | 662.0억 원 | 696.5만 명 | 9,505원 | 51.6% |
 
 </div>
 
@@ -183,9 +225,9 @@ dataset: {"name": "한국 주간 박스오피스 상위 10편 집계 (KOBIS 기�
 
 - **상위 10편 합계 기준**: 이 페이지의 매출액과 관객수는 KOBIS 주간 박스오피스 상위 10편의 합계이며, 한국 전체 극장 시장 합계가 아니다.
 - **1위 점유율 정의**: 표의 1위 점유율은 `1위 매출 ÷ 상위 10편 합계 매출`로 계산했다. KOBIS 원자료의 전체 시장 대비 매출 비중(`salesShare`)과는 분모가 다르므로 섞어 비교하지 않는다.
-- **평균 객단가**: `상위 10편 합계 매출 ÷ 상위 10편 합계 관객`으로 산출했다. IMAX·4DX·특별관 비중이 높은 주에는 객단가가 올라갈 수 있다.
-- **주차 및 월별 배정**: 각 주는 월요일~일요일 기준 ISO 주차를 따르며, 월별 요약은 해당 ISO 주의 시작일(월요일)이 속한 월로 합산했다.
-- **연간 비교 기준**: 2024년 52주차는 전년 동기 비교용으로만 포함했고, 연간 누계 비교는 2025년과 2026년의 같은 주차 구간(W01부터 최신 주까지)만 대조했다.
+- **평균 객단가**: `상위 10편 합계 매출 ÷ 상위 10편 합계 관객`으로 산출한 가중 평균값이다.
+- **주차 및 월별 배정**: 각 주는 월요일~일요일 기준 ISO 주차를 따르며, 월별 요약은 해당 ISO 주의 시작일(월요일)이 속한 월로 합산했다. 월별 합계는 해당 월에 포함된 ISO 주 수가 4주인지 5주인지에 따라 달라진다.
+- **연간 비교 기준**: 2024년 52주차는 전년 동기 비교용으로만 포함했고, 연간 누계 비교는 2025년과 2026년의 같은 주차 구간(1주차부터 최신 주까지)만 대조했다.
 
 ## 관련 주간 기사
 
@@ -204,5 +246,5 @@ dataset: {"name": "한국 주간 박스오피스 상위 10편 집계 (KOBIS 기�
 
 ## 갱신일 및 출처
 
-- 최종 갱신일: 2026-12-28
+- 최종 갱신일: 2026-12-20
 - 출처: [영화진흥위원회 영화관입장권통합전산망(KOBIS)](https://www.kobis.or.kr/kobis/business/stat/boxs/findWeeklyBoxOfficeList.do)

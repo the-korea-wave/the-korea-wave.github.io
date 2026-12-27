@@ -1,86 +1,138 @@
 ---
-title: "한국 주간 공연 시장 데이터 (최근 52주·장르·지역 추이)"
-date: "2026-12-28"
-lastmod: "2026-12-28"
+title: "2026년 한국 공연 시장: 주간 콘서트·뮤지컬 예매 순위"
+date: "2026-12-20"
+lastmod: "2026-12-20"
 draft: false
-description: "2026-W51 KOPIS 주간 공연 예매 순위 상위 50편 중 뮤지컬 비중 44.0%, 서울 비중 68.0%, 공연장 좌석 규모 중앙값 1,804석."
-dataset: {"name": "한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS 기반)", "description": "2026-W51 KOPIS 주간 공연 예매 순위 상위 50편 중 뮤지컬 비중 44.0%, 서울 비중 68.0%, 공연장 좌석 규모 중앙값 1,804석.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "예술경영지원센터 KOPIS 주간 예매 순위 상위 50편 원자료의 장르 비중·신규 진입률·지역 분포·공연장 좌석 규모 집계", "variableMeasured": ["장르별 상위 50편 편수 및 비중 (%)", "주간 신규 진입 편수 및 비율 (%)", "서울·수도권 공연 비중 (%)", "공연장 좌석 규모 중앙값 (석)"], "isBasedOn": "https://kopis.or.kr/por/boxoffice/boxoffice.do?menuId=MNU_00024"}
+description: "2026년 한국 공연 시장 KOPIS 주간 예매 순위 상위 50편 집계. 2026년 12월 14~20일(51주차) 뮤지컬 44.0%, 서울 68.0%, 좌석 중앙값 1,804석."
+summary_md: "2026년 12월 14~20일(51주차) KOPIS 상위 50편에서 **뮤지컬**이 **44.0%**로 가장 많았고, 서울 비중은 **68.0%**, 공연장 좌석 중앙값은 **1,804석**이다."
+dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS 기반)", "description": "2026년 한국 공연 시장 KOPIS 주간 예매 순위 상위 50편 집계. 2026년 12월 14~20일(51주차) 뮤지컬 44.0%, 서울 68.0%, 좌석 중앙값 1,804석.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "예술경영지원센터 KOPIS 주간 예매 순위 상위 50편 원자료의 장르 비중·신규 진입률·지역 분포·공연장 좌석 규모 집계", "variableMeasured": ["장르별 상위 50편 편수 및 비중 (%)", "주간 신규 진입 편수 및 비율 (%)", "서울·수도권 공연 비중 (%)", "공연장 좌석 규모 중앙값 (석)"], "isBasedOn": "https://kopis.or.kr/por/boxoffice/boxoffice.do?menuId=MNU_00024"}
 ---
 
-가장 최근 집계 주인 **2026-W51**(2026-12-14~2026-12-20) KOPIS 주간 공연 예매 순위 상위 50편에서는 **뮤지컬**이 22편(**44.0%**)으로 가장 큰 비중을 차지했다. 대중음악은 38.0%, 뮤지컬은 44.0%였다. 전년 같은 주(2025-W51)와 비교하면 대중음악 비중은 **-2.0%p**, 뮤지컬 비중은 **+4.0%p** 달라졌다. 예매 순위 1위는 *IVE WORLD TOUR: SHOW WHAT I AM (앵콜)*(대중음악, 서울)이며, 상위 50편 중 서울 공연 비중은 **68.0%**, 공연장 좌석 규모 중앙값은 **1,804석**다.
+**2026년 12월 14~20일(51주차)** KOPIS 주간 공연 예매 순위 상위 50편에서는 **뮤지컬**이 22편(**44.0%**)으로 가장 많았고, **대중음악**이 19편(**38.0%**)으로 뒤를 이었다. 전년 같은 주(2025-W51)와 비교하면 대중음악 비중은 **2.0%포인트 줄고**, 뮤지컬 비중은 **4.0%포인트 늘었다**. 예매 순위 1위는 *IVE WORLD TOUR: SHOW WHAT I AM (앵콜)*(대중음악, 서울)이며, 상위 50편 중 서울 공연 비중은 **68.0%**, 공연장 좌석 규모 중앙값은 **1,804석**이다.
 
 ## 주간 추세 그래프
 
 <figure class="data-chart">
-<svg viewBox="0 0 640 270" role="img" aria-labelledby="pa-genre-title-ko pa-genre-desc-ko" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="pa-genre-title-ko">최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</title>
-<desc id="pa-genre-desc-ko">2025-W52부터 2026-W51까지 KOPIS 주간 예매 순위 상위 50편 중 대중음악, 뮤지컬, 연극·클래식·기타 장르의 편수 비중 추이</desc>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-genre-title-ko-d pa-genre-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
+<title id="pa-genre-title-ko-d">최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</title>
+<desc id="pa-genre-desc-ko-d">2025-W52부터 2026-W51까지 KOPIS 주간 예매 순위 상위 50편 중 대중음악, 뮤지컬, 연극·클래식·기타 장르의 편수 비중 추이</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
-<line x1="54" y1="22" x2="74" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
-<text x="80" y="26" font-size="12" fill="var(--text, #1a1a1a)">대중음악</text>
-<line x1="160" y1="22" x2="180" y2="22" stroke="#20a779" stroke-width="2.5"/>
-<text x="186" y="26" font-size="12" fill="var(--text, #1a1a1a)">뮤지컬</text>
-<line x1="260" y1="22" x2="280" y2="22" stroke="#d97706" stroke-width="2.5"/>
-<text x="286" y="26" font-size="12" fill="var(--text, #1a1a1a)">연극·클래식·기타</text>
-<line x1="54.0" y1="222.0" x2="620.0" y2="222.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="226.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">0%</text>
-<line x1="54.0" y1="177.5" x2="620.0" y2="177.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="181.5" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">25%</text>
-<line x1="54.0" y1="133.0" x2="620.0" y2="133.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="137.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">50%</text>
-<line x1="54.0" y1="88.5" x2="620.0" y2="88.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="92.5" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">75%</text>
+<line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
+<text x="75" y="26" font-size="12" fill="var(--text, #1a1a1a)">대중음악</text>
+<line x1="179" y1="22" x2="195" y2="22" stroke="#20a779" stroke-width="2.4"/>
+<text x="200" y="26" font-size="12" fill="var(--text, #1a1a1a)">뮤지컬</text>
+<line x1="304" y1="22" x2="320" y2="22" stroke="#d97706" stroke-width="2.4"/>
+<text x="325" y="26" font-size="12" fill="var(--text, #1a1a1a)">연극·클래식·기타</text>
+<line x1="54.0" y1="224.0" x2="620.0" y2="224.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="228.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="54.0" y1="179.0" x2="620.0" y2="179.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="183.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="54.0" y1="134.0" x2="620.0" y2="134.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="138.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="54.0" y1="89.0" x2="620.0" y2="89.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="93.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="54.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="48.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#d97706" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="54.0,204.2 65.1,197.1 76.2,193.5 87.3,179.3 98.4,193.5 109.5,186.4 120.6,186.4 131.7,186.4 142.8,190.0 153.9,193.5 165.0,207.8 176.1,197.1 187.2,193.5 198.3,182.8 209.4,204.2 220.5,200.6 231.6,197.1 242.7,186.4 253.8,193.5 264.9,197.1 276.0,204.2 287.1,190.0 298.2,197.1 309.3,197.1 320.4,204.2 331.5,204.2 342.5,193.5 353.6,197.1 364.7,197.1 375.8,200.6 386.9,186.4 398.0,179.3 409.1,200.6 420.2,186.4 431.3,186.4 442.4,186.4 453.5,204.2 464.6,186.4 475.7,211.3 486.8,207.8 497.9,204.2 509.0,197.1 520.1,200.6 531.2,182.8 542.3,207.8 553.4,190.0 564.5,200.6 575.6,204.2 586.7,190.0 597.8,207.8 608.9,200.6 620.0,190.0"/>
-<polyline fill="none" stroke="#20a779" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="54.0,157.9 65.1,140.1 76.2,161.5 87.3,161.5 98.4,143.7 109.5,161.5 120.6,125.9 131.7,154.4 142.8,143.7 153.9,175.7 165.0,143.7 176.1,165.0 187.2,165.0 198.3,175.7 209.4,172.2 220.5,179.3 231.6,172.2 242.7,165.0 253.8,157.9 264.9,168.6 276.0,175.7 287.1,175.7 298.2,161.5 309.3,186.4 320.4,168.6 331.5,168.6 342.5,182.8 353.6,161.5 364.7,161.5 375.8,147.2 386.9,165.0 398.0,168.6 409.1,165.0 420.2,168.6 431.3,165.0 442.4,165.0 453.5,168.6 464.6,182.8 475.7,168.6 486.8,179.3 497.9,172.2 509.0,172.2 520.1,154.4 531.2,175.7 542.3,157.9 553.4,165.0 564.5,150.8 575.6,168.6 586.7,165.0 597.8,168.6 608.9,147.2 620.0,143.7"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="54.0,125.9 65.1,150.8 76.2,133.0 87.3,147.2 98.4,150.8 109.5,140.1 120.6,175.7 131.7,147.2 142.8,154.4 153.9,118.8 165.0,136.6 176.1,125.9 187.2,129.4 198.3,129.4 209.4,111.6 220.5,108.1 231.6,118.8 242.7,136.6 253.8,136.6 264.9,122.3 276.0,108.1 287.1,122.3 298.2,129.4 309.3,104.5 320.4,115.2 331.5,115.2 342.5,111.6 353.6,129.4 364.7,129.4 375.8,140.1 386.9,136.6 398.0,140.1 409.1,122.3 420.2,133.0 431.3,136.6 442.4,136.6 453.5,115.2 464.6,118.8 475.7,108.1 486.8,101.0 497.9,111.6 509.0,118.8 520.1,133.0 531.2,129.4 542.3,122.3 553.4,133.0 564.5,136.6 575.6,115.2 586.7,133.0 597.8,111.6 608.9,140.1 620.0,154.4"/>
-<text x="54.0" y="242.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="198.3" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="342.5" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="486.8" y="242.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="242.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">2026-W51</text>
+<text x="46.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="54.0,206.0 65.1,198.8 76.2,195.2 87.3,180.8 98.4,195.2 109.5,188.0 120.6,188.0 131.7,188.0 142.8,191.6 153.9,195.2 165.0,209.6 176.1,198.8 187.2,195.2 198.3,184.4 209.4,206.0 220.5,202.4 231.6,198.8 242.7,188.0 253.8,195.2 264.9,198.8 276.0,206.0 287.1,191.6 298.2,198.8 309.3,198.8 320.4,206.0 331.5,206.0 342.5,195.2 353.6,198.8 364.7,198.8 375.8,202.4 386.9,188.0 398.0,180.8 409.1,202.4 420.2,188.0 431.3,188.0 442.4,188.0 453.5,206.0 464.6,188.0 475.7,213.2 486.8,209.6 497.9,206.0 509.0,198.8 520.1,202.4 531.2,184.4 542.3,209.6 553.4,191.6 564.5,202.4 575.6,206.0 586.7,191.6 597.8,209.6 608.9,202.4 620.0,191.6"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="54.0,159.2 65.1,141.2 76.2,162.8 87.3,162.8 98.4,144.8 109.5,162.8 120.6,126.8 131.7,155.6 142.8,144.8 153.9,177.2 165.0,144.8 176.1,166.4 187.2,166.4 198.3,177.2 209.4,173.6 220.5,180.8 231.6,173.6 242.7,166.4 253.8,159.2 264.9,170.0 276.0,177.2 287.1,177.2 298.2,162.8 309.3,188.0 320.4,170.0 331.5,170.0 342.5,184.4 353.6,162.8 364.7,162.8 375.8,148.4 386.9,166.4 398.0,170.0 409.1,166.4 420.2,170.0 431.3,166.4 442.4,166.4 453.5,170.0 464.6,184.4 475.7,170.0 486.8,180.8 497.9,173.6 509.0,173.6 520.1,155.6 531.2,177.2 542.3,159.2 553.4,166.4 564.5,152.0 575.6,170.0 586.7,166.4 597.8,170.0 608.9,148.4 620.0,144.8"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="54.0,126.8 65.1,152.0 76.2,134.0 87.3,148.4 98.4,152.0 109.5,141.2 120.6,177.2 131.7,148.4 142.8,155.6 153.9,119.6 165.0,137.6 176.1,126.8 187.2,130.4 198.3,130.4 209.4,112.4 220.5,108.8 231.6,119.6 242.7,137.6 253.8,137.6 264.9,123.2 276.0,108.8 287.1,123.2 298.2,130.4 309.3,105.2 320.4,116.0 331.5,116.0 342.5,112.4 353.6,130.4 364.7,130.4 375.8,141.2 386.9,137.6 398.0,141.2 409.1,123.2 420.2,134.0 431.3,137.6 442.4,137.6 453.5,116.0 464.6,119.6 475.7,108.8 486.8,101.6 497.9,112.4 509.0,119.6 520.1,134.0 531.2,130.4 542.3,123.2 553.4,134.0 564.5,137.6 575.6,116.0 586.7,134.0 597.8,112.4 608.9,141.2 620.0,155.6"/>
+<text x="54.0" y="246.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
+<text x="198.3" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
+<text x="342.5" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
+<text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
+<text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+</svg>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-genre-title-ko-m pa-genre-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
+<title id="pa-genre-title-ko-m">최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</title>
+<desc id="pa-genre-desc-ko-m">2025-W52부터 2026-W51까지 KOPIS 주간 예매 순위 상위 50편 중 대중음악, 뮤지컬, 연극·클래식·기타 장르의 편수 비중 추이</desc>
+<rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
+<line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
+<text x="35" y="26" font-size="12" fill="var(--text, #1a1a1a)">대중음악</text>
+<line x1="126" y1="22" x2="142" y2="22" stroke="#20a779" stroke-width="2.4"/>
+<text x="147" y="26" font-size="12" fill="var(--text, #1a1a1a)">뮤지컬</text>
+<line x1="238" y1="22" x2="254" y2="22" stroke="#d97706" stroke-width="2.4"/>
+<text x="259" y="26" font-size="12" fill="var(--text, #1a1a1a)">기타 장르</text>
+<line x1="48.0" y1="190.0" x2="344.0" y2="190.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="194.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="48.0" y1="154.0" x2="344.0" y2="154.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="158.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="48.0" y1="118.0" x2="344.0" y2="118.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="122.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="48.0" y1="82.0" x2="344.0" y2="82.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="86.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
+<line x1="48.0" y1="46.0" x2="344.0" y2="46.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="50.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="48.0,175.6 53.8,169.8 59.6,167.0 65.4,155.4 71.2,167.0 77.0,161.2 82.8,161.2 88.6,161.2 94.4,164.1 100.2,167.0 106.0,178.5 111.8,169.8 117.6,167.0 123.5,158.3 129.3,175.6 135.1,172.7 140.9,169.8 146.7,161.2 152.5,167.0 158.3,169.8 164.1,175.6 169.9,164.1 175.7,169.8 181.5,169.8 187.3,175.6 193.1,175.6 198.9,167.0 204.7,169.8 210.5,169.8 216.3,172.7 222.1,161.2 227.9,155.4 233.7,172.7 239.5,161.2 245.3,161.2 251.1,161.2 256.9,175.6 262.7,161.2 268.5,181.4 274.4,178.5 280.2,175.6 286.0,169.8 291.8,172.7 297.6,158.3 303.4,178.5 309.2,164.1 315.0,172.7 320.8,175.6 326.6,164.1 332.4,178.5 338.2,172.7 344.0,164.1"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="48.0,138.2 53.8,123.8 59.6,141.0 65.4,141.0 71.2,126.6 77.0,141.0 82.8,112.2 88.6,135.3 94.4,126.6 100.2,152.6 106.0,126.6 111.8,143.9 117.6,143.9 123.5,152.6 129.3,149.7 135.1,155.4 140.9,149.7 146.7,143.9 152.5,138.2 158.3,146.8 164.1,152.6 169.9,152.6 175.7,141.0 181.5,161.2 187.3,146.8 193.1,146.8 198.9,158.3 204.7,141.0 210.5,141.0 216.3,129.5 222.1,143.9 227.9,146.8 233.7,143.9 239.5,146.8 245.3,143.9 251.1,143.9 256.9,146.8 262.7,158.3 268.5,146.8 274.4,155.4 280.2,149.7 286.0,149.7 291.8,135.3 297.6,152.6 303.4,138.2 309.2,143.9 315.0,132.4 320.8,146.8 326.6,143.9 332.4,146.8 338.2,129.5 344.0,126.6"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" points="48.0,112.2 53.8,132.4 59.6,118.0 65.4,129.5 71.2,132.4 77.0,123.8 82.8,152.6 88.6,129.5 94.4,135.3 100.2,106.5 106.0,120.9 111.8,112.2 117.6,115.1 123.5,115.1 129.3,100.7 135.1,97.8 140.9,106.5 146.7,120.9 152.5,120.9 158.3,109.4 164.1,97.8 169.9,109.4 175.7,115.1 181.5,95.0 187.3,103.6 193.1,103.6 198.9,100.7 204.7,115.1 210.5,115.1 216.3,123.8 222.1,120.9 227.9,123.8 233.7,109.4 239.5,118.0 245.3,120.9 251.1,120.9 256.9,103.6 262.7,106.5 268.5,97.8 274.4,92.1 280.2,100.7 286.0,106.5 291.8,118.0 297.6,115.1 303.4,109.4 309.2,118.0 315.0,120.9 320.8,103.6 326.6,118.0 332.4,100.7 338.2,123.8 344.0,135.3"/>
+<text x="48.0" y="212.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
+<text x="198.9" y="212.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
+<text x="344.0" y="212.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
 </svg>
 <figcaption>최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</figcaption>
 </figure>
 
 <figure class="data-chart">
-<svg viewBox="0 0 640 250" role="img" aria-labelledby="pa-seoul-title-ko pa-seoul-desc-ko" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="pa-seoul-title-ko">최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</title>
-<desc id="pa-seoul-desc-ko">2025-W52부터 2026-W51까지 KOPIS 상위 50편 중 서울 공연 비중과 전주 대비 신규 진입 편수 비율</desc>
-<rect x="0" y="0" width="640" height="250" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
-<line x1="54" y1="22" x2="74" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
-<text x="80" y="26" font-size="12" fill="var(--text, #1a1a1a)">서울 비중</text>
-<line x1="165" y1="22" x2="185" y2="22" stroke="#868e96" stroke-width="2.2" stroke-dasharray="5,3"/>
-<text x="191" y="26" font-size="12" fill="var(--text-muted, #666)">주간 신규 진입률</text>
-<line x1="54.0" y1="204.0" x2="620.0" y2="204.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="208.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">0%</text>
-<line x1="54.0" y1="163.5" x2="620.0" y2="163.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="167.5" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">25%</text>
-<line x1="54.0" y1="123.0" x2="620.0" y2="123.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="127.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">50%</text>
-<line x1="54.0" y1="82.5" x2="620.0" y2="82.5" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="86.5" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">75%</text>
-<line x1="54.0" y1="42.0" x2="620.0" y2="42.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
-<text x="46.0" y="46.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,100.3 65.1,123.0 76.2,116.5 87.3,103.6 98.4,90.6 109.5,106.8 120.6,103.6 131.7,100.3 142.8,119.8 153.9,103.6 165.0,100.3 176.1,106.8 187.2,97.1 198.3,93.8 209.4,90.6 220.5,93.8 231.6,100.3 242.7,113.3 253.8,106.8 264.9,119.8 276.0,93.8 287.1,100.3 298.2,100.3 309.3,87.4 320.4,116.5 331.5,100.3 342.5,100.3 353.6,106.8 364.7,106.8 375.8,110.0 386.9,110.0 398.0,110.0 409.1,100.3 420.2,103.6 431.3,106.8 442.4,97.1 453.5,113.3 464.6,97.1 475.7,80.9 486.8,103.6 497.9,100.3 509.0,103.6 520.1,103.6 531.2,97.1 542.3,90.6 553.4,97.1 564.5,110.0 575.6,110.0 586.7,113.3 597.8,110.0 608.9,119.8 620.0,97.1"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,93.8 65.1,97.1 76.2,100.3 87.3,93.8 98.4,74.4 109.5,84.1 120.6,74.4 131.7,80.9 142.8,77.6 153.9,74.4 165.0,90.6 176.1,77.6 187.2,97.1 198.3,74.4 209.4,77.6 220.5,84.1 231.6,93.8 242.7,74.4 253.8,74.4 264.9,87.4 276.0,103.6 287.1,113.3 298.2,100.3 309.3,113.3 320.4,106.8 331.5,113.3 342.5,106.8 353.6,90.6 364.7,97.1 375.8,93.8 386.9,71.2 398.0,67.9 409.1,90.6 420.2,90.6 431.3,84.1 442.4,93.8 453.5,97.1 464.6,90.6 475.7,103.6 486.8,116.5 497.9,84.1 509.0,97.1 520.1,71.2 531.2,71.2 542.3,87.4 553.4,87.4 564.5,80.9 575.6,100.3 586.7,97.1 597.8,103.6 608.9,97.1 620.0,93.8"/>
-<text x="54.0" y="224.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="198.3" y="224.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="342.5" y="224.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="486.8" y="224.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="224.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">2026-W51</text>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-seoul-title-ko-d pa-seoul-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
+<title id="pa-seoul-title-ko-d">최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</title>
+<desc id="pa-seoul-desc-ko-d">2025-W52부터 2026-W51까지 KOPIS 상위 50편 중 서울 공연 비중과 전주 대비 신규 진입 편수 비율</desc>
+<rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
+<line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
+<text x="75" y="26" font-size="12" fill="var(--text, #1a1a1a)">서울 비중</text>
+<line x1="199" y1="22" x2="215" y2="22" stroke="#868e96" stroke-width="2.4" stroke-dasharray="5,3"/>
+<text x="220" y="26" font-size="12" fill="var(--text, #1a1a1a)">주간 신규 진입률</text>
+<line x1="54.0" y1="224.0" x2="620.0" y2="224.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="228.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="54.0" y1="179.0" x2="620.0" y2="179.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="183.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="54.0" y1="134.0" x2="620.0" y2="134.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="138.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="54.0" y1="89.0" x2="620.0" y2="89.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="93.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
+<line x1="54.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="46.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,108.8 65.1,134.0 76.2,126.8 87.3,112.4 98.4,98.0 109.5,116.0 120.6,112.4 131.7,108.8 142.8,130.4 153.9,112.4 165.0,108.8 176.1,116.0 187.2,105.2 198.3,101.6 209.4,98.0 220.5,101.6 231.6,108.8 242.7,123.2 253.8,116.0 264.9,130.4 276.0,101.6 287.1,108.8 298.2,108.8 309.3,94.4 320.4,126.8 331.5,108.8 342.5,108.8 353.6,116.0 364.7,116.0 375.8,119.6 386.9,119.6 398.0,119.6 409.1,108.8 420.2,112.4 431.3,116.0 442.4,105.2 453.5,123.2 464.6,105.2 475.7,87.2 486.8,112.4 497.9,108.8 509.0,112.4 520.1,112.4 531.2,105.2 542.3,98.0 553.4,105.2 564.5,119.6 575.6,119.6 586.7,123.2 597.8,119.6 608.9,130.4 620.0,105.2"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,101.6 65.1,105.2 76.2,108.8 87.3,101.6 98.4,80.0 109.5,90.8 120.6,80.0 131.7,87.2 142.8,83.6 153.9,80.0 165.0,98.0 176.1,83.6 187.2,105.2 198.3,80.0 209.4,83.6 220.5,90.8 231.6,101.6 242.7,80.0 253.8,80.0 264.9,94.4 276.0,112.4 287.1,123.2 298.2,108.8 309.3,123.2 320.4,116.0 331.5,123.2 342.5,116.0 353.6,98.0 364.7,105.2 375.8,101.6 386.9,76.4 398.0,72.8 409.1,98.0 420.2,98.0 431.3,90.8 442.4,101.6 453.5,105.2 464.6,98.0 475.7,112.4 486.8,126.8 497.9,90.8 509.0,105.2 520.1,76.4 531.2,76.4 542.3,94.4 553.4,94.4 564.5,87.2 575.6,108.8 586.7,105.2 597.8,112.4 608.9,105.2 620.0,101.6"/>
+<text x="54.0" y="246.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2025-W52</text>
+<text x="198.3" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W13</text>
+<text x="342.5" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W26</text>
+<text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W39</text>
+<text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W51</text>
+</svg>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-seoul-title-ko-m pa-seoul-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
+<title id="pa-seoul-title-ko-m">최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</title>
+<desc id="pa-seoul-desc-ko-m">2025-W52부터 2026-W51까지 KOPIS 상위 50편 중 서울 공연 비중과 전주 대비 신규 진입 편수 비율</desc>
+<rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
+<line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
+<text x="35" y="26" font-size="12" fill="var(--text, #1a1a1a)">서울 비중</text>
+<line x1="182" y1="22" x2="198" y2="22" stroke="#868e96" stroke-width="2.4" stroke-dasharray="5,3"/>
+<text x="203" y="26" font-size="12" fill="var(--text, #1a1a1a)">주간 신규 진입률</text>
+<line x1="48.0" y1="190.0" x2="344.0" y2="190.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="194.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">0%</text>
+<line x1="48.0" y1="154.0" x2="344.0" y2="154.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="158.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">25%</text>
+<line x1="48.0" y1="118.0" x2="344.0" y2="118.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="122.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">50%</text>
+<line x1="48.0" y1="82.0" x2="344.0" y2="82.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="86.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
+<line x1="48.0" y1="46.0" x2="344.0" y2="46.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
+<text x="40.0" y="50.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="48.0,97.8 53.8,118.0 59.6,112.2 65.4,100.7 71.2,89.2 77.0,103.6 82.8,100.7 88.6,97.8 94.4,115.1 100.2,100.7 106.0,97.8 111.8,103.6 117.6,95.0 123.5,92.1 129.3,89.2 135.1,92.1 140.9,97.8 146.7,109.4 152.5,103.6 158.3,115.1 164.1,92.1 169.9,97.8 175.7,97.8 181.5,86.3 187.3,112.2 193.1,97.8 198.9,97.8 204.7,103.6 210.5,103.6 216.3,106.5 222.1,106.5 227.9,106.5 233.7,97.8 239.5,100.7 245.3,103.6 251.1,95.0 256.9,109.4 262.7,95.0 268.5,80.6 274.4,100.7 280.2,97.8 286.0,100.7 291.8,100.7 297.6,95.0 303.4,89.2 309.2,95.0 315.0,106.5 320.8,106.5 326.6,109.4 332.4,106.5 338.2,115.1 344.0,95.0"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,92.1 53.8,95.0 59.6,97.8 65.4,92.1 71.2,74.8 77.0,83.4 82.8,74.8 88.6,80.6 94.4,77.7 100.2,74.8 106.0,89.2 111.8,77.7 117.6,95.0 123.5,74.8 129.3,77.7 135.1,83.4 140.9,92.1 146.7,74.8 152.5,74.8 158.3,86.3 164.1,100.7 169.9,109.4 175.7,97.8 181.5,109.4 187.3,103.6 193.1,109.4 198.9,103.6 204.7,89.2 210.5,95.0 216.3,92.1 222.1,71.9 227.9,69.0 233.7,89.2 239.5,89.2 245.3,83.4 251.1,92.1 256.9,95.0 262.7,89.2 268.5,100.7 274.4,112.2 280.2,83.4 286.0,95.0 291.8,71.9 297.6,71.9 303.4,86.3 309.2,86.3 315.0,80.6 320.8,97.8 326.6,95.0 332.4,100.7 338.2,95.0 344.0,92.1"/>
+<text x="48.0" y="212.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">25-W52</text>
+<text x="198.9" y="212.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W26</text>
+<text x="344.0" y="212.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">26-W51</text>
 </svg>
 <figcaption>최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</figcaption>
 </figure>
 
-## 연간 비교 (2025년 vs 2026년, W01~W51)
+## 연간 비교 (2025년 vs 2026년, 1~51주차)
 
-2026년 W01~W51 주간 평균 기준으로 상위 50편 내 대중음악 비중은 **52.4%**로 2025년 같은 기간(50.9%)보다 **+1.5%p** 변했고, 뮤지컬 비중은 **32.6%**(-2.3%p)을 기록했다. 서울 공연 비중은 평균 70.2%(+2.7%p)이며, 공연장 좌석 규모 중앙값의 주간 평균은 1,658석다.
+2026년 1~51주차 주간 평균 기준으로 상위 50편 내 대중음악 비중은 **52.4%**로 2025년 같은 기간(50.9%)보다 **1.5%포인트 늘고**, 뮤지컬 비중은 **32.6%**로 **2.3%포인트 줄었다**. 서울 공연 비중은 평균 70.2%(+2.7%p)이며, 공연장 좌석 규모 중앙값의 주간 평균은 1,658석이다.
 
 <div class="data-table-wrap">
 
-| 지표 | 2025년 (W01~W51) | 2026년 (W01~W51) | 전년 대비 |
+| 지표 | 2025년 (1~51주차) | 2026년 (1~51주차) | 전년 대비 |
 |---|---|---|---|
 | 대중음악 평균 비중 | 50.9% | 52.4% | +1.5%p |
 | 뮤지컬 평균 비중 | 34.9% | 32.6% | -2.3%p |
@@ -164,7 +216,7 @@ dataset: {"name": "한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS
 
 | 월 | 주 수 | 대중음악 평균 | 뮤지컬 평균 | 연극 평균 | 클래식 평균 | 평균 신규 진입 | 서울 평균 | 좌석 중앙값 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 2 | 42.0% | 43.0% | 5.0% | 7.0% | 29.5편 | 67.0% | 1,548석 |
+| 2026-12 (51주차까지) | 2 | 42.0% | 43.0% | 5.0% | 7.0% | 29.5편 | 67.0% | 1,548석 |
 | 2026-11 | 5 | 54.0% | 32.8% | 3.6% | 4.0% | 29.6편 | 68.0% | 1,837석 |
 | 2026-10 | 4 | 54.0% | 32.0% | 3.5% | 5.5% | 32.5편 | 75.5% | 1,858석 |
 | 2026-09 | 4 | 63.0% | 26.0% | 4.0% | 3.0% | 33.5편 | 65.0% | 1,846석 |
@@ -188,7 +240,6 @@ dataset: {"name": "한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS
 | 2025-03 | 5 | 67.6% | 23.2% | 4.4% | 2.8% | 30.6편 | 63.2% | 2,109석 |
 | 2025-02 | 4 | 43.5% | 39.5% | 6.5% | 7.5% | 35.0편 | 70.0% | 1,460석 |
 | 2025-01 | 4 | 46.0% | 43.0% | 5.0% | 3.0% | 27.5편 | 73.0% | 1,443석 |
-| 2024-12 | 2 | 36.0% | 52.0% | 10.0% | 1.0% | 21.0편 | 71.0% | 1,252석 |
 
 </div>
 
@@ -198,7 +249,8 @@ dataset: {"name": "한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS
 - **연계 예매처 발권분 기준**: KOPIS 순위는 전산망에 연계된 예매처의 발권 자료를 바탕으로 집계된다.
 - **공연장 좌석 규모(seatcnt)의 의미**: 좌석 중앙값은 실제 예매 인원이 아니라 해당 공연장의 수용 좌석 규모다. 전체 원자료 5,200행 중 485행(9.3%)은 좌석 수가 0으로 기재돼 있어, 중앙값은 좌석 수가 양수인 행만 대상으로 계산했다.
 - **신규 진입 계산**: 전주 상위 50편에 없던 공연 식별자(`mt20id`)가 이번 주 상위 50편에 새로 나타난 편수를 센다.
-- **연간 비교 기준**: 2024년 52주차는 전년 동기 비교용 여분이며, 연간 비교는 2025년과 2026년의 같은 주차 구간(W01부터 최신 주까지)만 대조했다.
+- **월별 집계 기준**: 월별 평균은 해당 월에 포함된 ISO 주 수(4주 또는 5주)를 기준으로 계산했다.
+- **연간 비교 기준**: 2024년 52주차는 전년 동기 비교용 여분이며, 연간 비교는 2025년과 2026년의 같은 주차 구간(1주차부터 최신 주까지)만 대조했다.
 
 ## 관련 주간 기사
 
@@ -217,5 +269,5 @@ dataset: {"name": "한국 주간 공연 예매 순위 상위 50편 집계 (KOPIS
 
 ## 갱신일 및 출처
 
-- 최종 갱신일: 2026-12-28
+- 최종 갱신일: 2026-12-20
 - 출처: [예술경영지원센터 공연예술통합전산망(KOPIS)](https://kopis.or.kr/por/boxoffice/boxoffice.do?menuId=MNU_00024)
