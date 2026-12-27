@@ -4,6 +4,8 @@ date: "2026-12-14"
 draft: false
 description: "White Blast led Korea’s weekly box office as top-10 revenue fell 17.8% and the top three films’ revenue concentration eased."
 slug: "koreas-top-10-box-office-revenue-falls-178-in-week-50"
+url: "/reports/koreas-top-10-box-office-revenue-falls-178-in-week-50/"
+aliases: ["/posts/koreas-top-10-box-office-revenue-falls-178-in-week-50/"]
 keywords: ["Korea box office", "KOBIS", "White Blast", "weekly ticket sales"]
 categories: ["Film & Box Office"]
 media_type: "news"

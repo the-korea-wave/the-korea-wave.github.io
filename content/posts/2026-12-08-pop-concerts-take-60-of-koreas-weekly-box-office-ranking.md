@@ -4,6 +4,8 @@ date: "2026-12-08"
 draft: false
 description: "Popular music claimed 30 of the top 50 performances in Korea’s week 49 ranking, up from 50% to 60%."
 slug: "pop-concerts-take-60-of-koreas-weekly-box-office-ranking"
+url: "/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/"
+aliases: ["/posts/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/"]
 keywords: ["Korea performance market", "KOPIS", "popular music", "concerts", "box office"]
 categories: ["Music & K-pop"]
 media_type: "news"
