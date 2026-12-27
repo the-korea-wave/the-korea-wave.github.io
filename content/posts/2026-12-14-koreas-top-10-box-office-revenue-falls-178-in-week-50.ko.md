@@ -4,6 +4,8 @@ date: "2026-12-14"
 draft: false
 description: "2026년 50주차 국내 박스오피스에서 ‘폭설’이 1위를 지킨 가운데 톱10 매출은 17.8% 줄고 상위 3편의 매출 집중도도 낮아졌다."
 slug: "koreas-top-10-box-office-revenue-falls-178-in-week-50"
+url: "/ko/reports/koreas-top-10-box-office-revenue-falls-178-in-week-50/"
+aliases: ["/posts/koreas-top-10-box-office-revenue-falls-178-in-week-50/"]
 keywords: ["국내 박스오피스", "영화관입장권 통합전산망", "폭설", "주간 관객 수"]
 categories: ["Film & Box Office"]
 media_type: "news"

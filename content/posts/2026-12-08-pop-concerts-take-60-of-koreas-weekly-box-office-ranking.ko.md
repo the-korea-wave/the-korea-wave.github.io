@@ -4,6 +4,8 @@ date: "2026-12-08"
 draft: false
 description: "2026년 49주 차 국내 공연 흥행 상위 50개 중 대중음악 공연이 30개를 차지하며 비중이 50%에서 60%로 높아졌다."
 slug: "pop-concerts-take-60-of-koreas-weekly-box-office-ranking"
+url: "/ko/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/"
+aliases: ["/posts/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/"]
 keywords: ["국내 공연 시장", "공연예술통합전산망", "대중음악", "콘서트", "공연 흥행 순위"]
 categories: ["Music & K-pop"]
 media_type: "news"
