@@ -11,6 +11,8 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-rise-to-46-of-koreas-weekly-box-office-top-50.jpg"
 ---
 
+*Update (2026-12-28): KOPIS has since revised this week's ranking. In the record retrieved on December 28, 2026, popular music held 24 of the 50 places (48%) and musicals 20 (40%), so popular music led the week. The article below reports the ranking as it stood at publication.*
+
 Musicals accounted for 23 of the 50 productions in Korea’s weekly performance box office ranking, lifting their share from 36% to 46%. The 10 percentage point gain lifted musicals past popular music, which had 22 entries.
 
 ## New arrivals reshape the ranking

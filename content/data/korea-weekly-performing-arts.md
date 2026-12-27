@@ -304,6 +304,7 @@ Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, med
 
 - **Top-50 booking ranking only**: The KOPIS weekly box-office API publishes the top 50 ranked productions without monetary or unit-volume figures. All genre and regional shares on this page measure **production counts** within the top-50 chart.
 - **Connected ticketing systems**: KOPIS rankings reflect bookings processed through ticketing agencies connected to the KOPIS network.
+- **Later revisions**: KOPIS updates past rankings after they first appear. This page uses the latest records available when it was updated, so shares can differ from our weekly articles, which report the ranking as it stood when they were published.
 - **Venue seating capacity (`seatcnt`)**: Median venue seats measure physical hall capacity, not attendance or tickets sold. Because 485 of 5,200 raw rows (9.3%) record zero seats (unreported capacity), the median is computed over entries with positive seating capacity.
 - **Production titles**: KOPIS does not publish an official English title directory; production names appear as registered in KOPIS.
 - **Monthly calendar alignment**: Monthly averages reflect four or five ISO weeks per month depending on the calendar.
