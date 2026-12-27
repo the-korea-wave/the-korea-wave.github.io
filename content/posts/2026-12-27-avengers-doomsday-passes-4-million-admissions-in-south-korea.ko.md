@@ -4,7 +4,7 @@ date: "2026-12-27"
 draft: false
 description: "‘어벤져스: 둠스데이’가 개봉 전 예매 100만 장을 넘긴 데 이어 성탄절인 12월 25일까지 국내 누적 관객 402만 7397명을 기록했다."
 slug: "avengers-doomsday-passes-4-million-admissions-in-south-korea"
-keywords: ["어벤져스 둠스데이", "국내 박스오피스", "성탄절 관객", "개봉 전 예매"]
+keywords: ["어벤져스: 둠스데이", "국내 박스오피스", "성탄절 관객", "개봉 전 예매"]
 categories: ["Film & Box Office"]
 media_type: "news"
 news: {"dateline": null, "source_names": ["rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_newsis_entertain", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "rss_mydaily_movie", "kobis_boxoffice"], "source_urls": ["https://www.mydaily.co.kr/page/view/2026122520424981443", "https://www.mydaily.co.kr/page/view/2026120621295345591", "https://www.mydaily.co.kr/page/view/2026120308153210942", "https://www.mydaily.co.kr/page/view/2026120111181190484", "https://www.mydaily.co.kr/page/view/2026113008060660740", "https://www.newsis.com/view/NISX20261226_0003924233", "https://www.mydaily.co.kr/page/view/2026121808030300815", "https://www.mydaily.co.kr/page/view/2026121216521997681", "https://www.mydaily.co.kr/page/view/2026121008055251447", "https://www.mydaily.co.kr/page/view/2026121610203782070", "https://www.mydaily.co.kr/page/view/2026121309262476502", "https://www.mydaily.co.kr/page/view/2026121513301375417", "https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyBoxOfficeList.do"], "issue_cluster_id": "c-c5370d7f2178"}
