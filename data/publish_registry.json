@@ -1472,6 +1472,23 @@
       "slug_hint": "musicals-take-half-of-koreas-weekly-performance-top-50",
       "title": "Musicals Take Half of Korea’s Weekly Performance Top 50",
       "url": "https://wave.koreasignals.com/reports/musicals-take-half-of-koreas-weekly-performance-top-50/"
+    },
+    {
+      "content_id": "synd:c-d5bffc5984c2",
+      "gate_version": "1.4.0",
+      "keywords": [
+        "Korea box office",
+        "weekly ticket sales",
+        "Avengers: Doomsday",
+        "KOBIS"
+      ],
+      "language": "en",
+      "path": "content/posts/2026-12-29-koreas-top-10-box-office-sales-fall-212-in-week-52.md",
+      "platform": "github_site",
+      "published_at": "2026-12-28T22:15:31.765072Z",
+      "slug_hint": "koreas-top-10-box-office-sales-fall-212-in-week-52",
+      "title": "Korea’s Top-10 Box Office Sales Fall 21.2% in Week 52",
+      "url": "https://wave.koreasignals.com/reports/koreas-top-10-box-office-sales-fall-212-in-week-52/"
     }
   ],
   "version": 1
