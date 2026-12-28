@@ -2,7 +2,7 @@
 title: "2026년 48주 차 박스오피스 상위 10편 매출 5% 감소, 상위 3편 비중은 확대"
 date: "2026-12-01"
 draft: false
-description: "2026년 48주 차 박스오피스 상위 10편 매출은 5.0% 줄었지만, 흥행 상위 3편의 매출 비중은 50.3%에서 52.2%로 높아졌다."
+description: "2026년 48주 차 박스오피스 상위 10편 매출은 5.0% 줄었지만, 흥행 상위 3편이 전체 박스오피스 매출에서 차지한 비중은 50.3%에서 52.2%로 높아졌다."
 slug: "koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share"
 keywords: ["한국 영화 흥행", "주간 박스오피스", "폭설", "영화관입장권통합전산망"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share.jpg"
 ---
 
-2026년 48주 차 박스오피스 상위 10편의 매출은 전주보다 5.0% 감소했다. 반면 흥행 상위 3편의 매출 비중은 50.3%에서 52.2%로 높아졌다. 영화관입장권통합전산망(KOBIS) 집계 결과다.
+2026년 48주 차 박스오피스 상위 10편의 매출은 전주보다 5.0% 감소했다. 반면 흥행 상위 3편이 전체 박스오피스 매출에서 차지한 비중은 50.3%에서 52.2%로 높아졌다. 영화관입장권통합전산망(KOBIS) 집계 결과다.
 
 ## ‘폭설’ 1위 유지
 

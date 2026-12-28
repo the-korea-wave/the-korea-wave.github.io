@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-6-as-top-three-gain-share.jpg"
 ---
 
-2026년 41주 차(10월 5~11일) 국내 박스오피스 상위 10편 매출은 6.0% 감소했다. 반면 매출 상위 3편의 비중은 전주 65.0%에서 70.7%로 높아졌다.
+2026년 41주 차(10월 5~11일) 국내 박스오피스 상위 10편 매출은 6.0% 감소했다. 반면 매출 상위 3편이 전체 박스오피스 매출에서 차지한 비중은 전주 65.0%에서 70.7%로 높아졌다.
 
 ## 상위 3편의 매출 비중 확대
 

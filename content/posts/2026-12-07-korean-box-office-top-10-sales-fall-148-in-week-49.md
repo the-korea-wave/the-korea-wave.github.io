@@ -21,7 +21,7 @@ Other new entries included a Baby Shark Christmas special (아기상어 크리�
 
 ## The lead narrows
 
-The top three films’ share of sales declined from 52.2% to 48.4%. White Blast remained the clear leader in admissions and reached 1,085,572 cumulative admissions, but the smaller concentration shows that weekly sales were spread more broadly among other films as the top 10’s combined sales declined.
+The top three films’ share of total box office sales declined from 52.2% to 48.4%. White Blast remained the clear leader in admissions and reached 1,085,572 cumulative admissions, but the smaller concentration shows that weekly sales were spread more broadly among other films as the top 10’s combined sales declined.
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-6-as-top-three-gain-share.jpg"
 ---
 
-Revenue from South Korea’s top 10 films fell 6.0% in week 41 of 2026 (Oct. 5–11), even as the three highest-grossing films took a larger share of ticket sales. Their combined share rose from 65.0% to 70.7%.
+Revenue from South Korea’s top 10 films fell 6.0% in week 41 of 2026 (Oct. 5–11), even as the three highest-grossing films took a larger share of ticket sales. Their combined share of total box office revenue rose from 65.0% to 70.7%.
 
 ## The top three take a larger share
 

@@ -1,8 +1,8 @@
 ---
-title: "Korean Box Office Falls 32.6% in Week 35 as The Odyssey Towers Over a Thinning Market"
+title: "Korea's Top-10 Box Office Falls 32.6% in Week 35 as The Odyssey Towers Over a Thinning Market"
 date: "2026-08-31"
 draft: false
-description: "Weekly ticket sales in South Korea dropped 32.6% in late August 2026, with The Odyssey grossing 19.9 billion won — over four times its nearest rival."
+description: "Weekly ticket sales for South Korea's top 10 films dropped 32.6% in late August 2026, with The Odyssey grossing 19.9 billion won — over four times its nearest rival."
 slug: "korean-box-office-falls-326-in-week-35-as-the-odyssey-towers-over-a-thinning-mar"
 keywords: ["Korean box office", "The Odyssey", "Spider-Man Brand New Day", "KOBIS", "weekly ticket sales", "Korean cinema"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-falls-326-in-week-35-as-the-odyssey-towers-over-a-thinning-mar.jpg"
 ---
 
-South Korea's box office cooled sharply in the last week of August, with total weekly ticket revenue falling 32.6 percent from the previous week even as *The Odyssey* held its commanding position at the top of the chart. The pullback came despite three fresh titles entering the top ten, none of which opened strongly enough to offset the fading momentum of the summer's biggest releases.
+South Korea's box office cooled sharply in the last week of August, with ticket revenue for the top 10 films falling 32.6 percent from the previous week even as *The Odyssey* held its commanding position at the top of the chart. The pullback came despite three fresh titles entering the top ten, none of which opened strongly enough to offset the fading momentum of the summer's biggest releases.
 
 ## One Film, Two-Thirds of the Money
 
@@ -19,7 +19,7 @@ South Korea's box office cooled sharply in the last week of August, with total w
 
 That runner-up, *Spider-Man: Brand New Day*, earned 4.39 billion won from 420,800 admissions. Its weekly numbers now trail far behind, but the cumulative picture is much closer: at 8,548,398 total admissions, the superhero sequel sits only about 316,000 viewers behind *The Odyssey* — a race for the summer's overall crown that the weekly chart no longer captures.
 
-Notably, the concentration of revenue among the top three films actually eased, from 87.4 percent to 84.9 percent. The dip reflects less a broadening market than a shrinking one: the leaders lost altitude faster than the midtable gained it.
+Notably, the top three films' share of total box office revenue actually eased, from 87.4 percent to 84.9 percent. The dip reflects less a broadening market than a shrinking one: the leaders lost altitude faster than the midtable gained it.
 
 ## Newcomers Arrive Softly
 
@@ -37,7 +37,9 @@ At ninth, *Hope* illustrated the long tail of the season — a weekly take of ju
 
 ## The Question for September
 
-The week's numbers frame a familiar late-summer transition: the holiday-season tentpoles are exhausting their audiences faster than new releases are replacing them. With *The Odyssey* approaching nine million admissions and its weekly hauls inevitably set to compress, the market's near-term direction depends on whether any of the September slate can open at a scale the current newcomers did not. Until then, a third of the market's weekly revenue has simply gone missing — and one film is carrying most of what remains.
+The week's numbers frame a familiar late-summer transition: the holiday-season tentpoles are exhausting their audiences faster than new releases are replacing them. With *The Odyssey* approaching nine million admissions and its weekly hauls inevitably set to compress, the market's near-term direction depends on whether any of the September slate can open at a scale the current newcomers did not. Until then, a third of the top 10's weekly revenue has simply gone missing — and one film is carrying most of what remains.
+
+*Correction (2026-12-29): An earlier version described the 32.6% change as market-wide. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

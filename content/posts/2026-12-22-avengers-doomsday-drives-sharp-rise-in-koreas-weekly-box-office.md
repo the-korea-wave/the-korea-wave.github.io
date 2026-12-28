@@ -15,7 +15,7 @@ South Korea’s top 10 films recorded a 457.5% increase in weekly ticket sales i
 
 ## Two Dec. 16 releases take the lead
 
-*Dune: Part Three* (듄: 파트 3), released the same day, rose to No. 2 from No. 53 in the week before its release with ₩6.73 billion in sales and 546,150 admissions. KOBIS reported that the top three films’ share of sales rose from 43.9% to 92.4% over the week.
+*Dune: Part Three* (듄: 파트 3), released the same day, rose to No. 2 from No. 53 in the week before its release with ₩6.73 billion in sales and 546,150 admissions. KOBIS reported that the top three films’ share of total box office sales rose from 43.9% to 92.4% over the week.
 
 *Crayon Shin-chan the Movie: Spooky! My Yokai Vacation* (극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스) placed third with ₩701.3 million in sales. The gap between it and the two new leaders shows how heavily the week’s business rested on the biggest releases.
 

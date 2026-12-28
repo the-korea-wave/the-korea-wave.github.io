@@ -19,7 +19,7 @@ Revenue from South Korea’s top 10 box office films fell 17.8% in the 50th week
 
 White Blast has drawn 1,308,068 admissions cumulatively. In second place, Crayon Shin-chan the Movie: Spooky! My Yokai Vacation (극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스) earned ₩1.58 billion from 163,416 admissions during the week. Third-placed HEXED (헥스: 마녀왕국) earned ₩608.9 million from 70,280 admissions.
 
-The reported revenue concentration of the top three films declined to 43.9% from 48.4%, even as White Blast held the lead.
+The top three films’ share of total box office revenue declined to 43.9% from 48.4%, even as White Blast held the lead.
 
 ## Two films enter the chart
 

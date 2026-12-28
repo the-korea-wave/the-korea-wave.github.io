@@ -1,8 +1,8 @@
 ---
-title: "Korean box office revenue rises 176.8% in week 39"
+title: "Korea’s top-10 box office revenue rises 176.8% in week 39"
 date: "2026-09-28"
 draft: false
-description: "Korean cinema revenue surged in week 39 as the top three films captured nearly three-quarters of sales."
+description: "Revenue for Korea’s top 10 films surged in week 39 as the top three captured nearly three-quarters of total sales."
 slug: "korean-box-office-revenue-rises-1768-in-week-39"
 keywords: ["Korean box office", "cinema revenue", "KOBIS", "week 39"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-revenue-rises-1768-in-week-39.jpg"
 ---
 
-South Korea’s weekly box office revenue rose 176.8% in week 39, with the three highest-grossing films accounting for 74.7% of sales, up from 70.0% the previous week. The jump coincided with the Chuseok holiday (Sept. 24–26) and a slate of releases on Sept. 23, including the week's top two films.
+Weekly revenue for South Korea’s top 10 films rose 176.8% in week 39, with the three highest-grossing films accounting for 74.7% of total box office sales, up from 70.0% the previous week. The jump coincided with the Chuseok holiday (Sept. 24–26) and a slate of releases on Sept. 23, including the week's top two films.
 
 ## Three films drive the gains
 
@@ -22,6 +22,8 @@ Together, those three films generated ₩30.82 billion in weekly ticket sales. T
 ## New entries reshape the top ten
 
 Four films entered the weekly top ten. Among them, *Possible Love* (가능한 사랑) placed sixth with ₩1.23 billion, while an encore release of *Avengers: Endgame* (어벤져스: 엔드게임 앙코르) ranked seventh with ₩1.30 billion. Across the chart, one film rose in rank and five fell.
+
+*Correction (2026-12-29): An earlier version described the 176.8% change as market-wide. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

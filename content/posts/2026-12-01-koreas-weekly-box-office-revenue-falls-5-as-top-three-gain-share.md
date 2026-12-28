@@ -2,7 +2,7 @@
 title: "Korea’s Top-10 Box Office Sales Fall 5% as Top Three Gain Share"
 date: "2026-12-01"
 draft: false
-description: "Sales of the top 10 films at South Korea’s box office fell 5% in week 48, while the top three films increased their share of sales to 52.2%."
+description: "Sales of the top 10 films at South Korea’s box office fell 5% in week 48, while the top three films increased their share of total sales to 52.2%."
 slug: "koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share"
 keywords: ["Korean box office", "weekly ticket sales", "White Blast", "KOBIS"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share.jpg"
 ---
 
-Combined sales of the top 10 films at South Korea’s box office fell 5.0% in week 48 of 2026, even as the three highest-ranked films took a larger share of sales. Their combined share rose from 50.3% to 52.2%, according to KOBIS data.
+Combined sales of the top 10 films at South Korea’s box office fell 5.0% in week 48 of 2026, even as the three highest-ranked films took a larger share of sales. Their combined share of total box office sales rose from 50.3% to 52.2%, according to KOBIS data.
 
 ## *White Blast* holds the lead
 

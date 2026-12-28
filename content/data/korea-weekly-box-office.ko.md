@@ -334,7 +334,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 - [2026년 49주차 한국 박스오피스 상위 10편 매출 14.8% 감소](/ko/posts/korean-box-office-top-10-sales-fall-148-in-week-49/) (2026-12-07)
 - [2026년 48주 차 박스오피스 상위 10편 매출 5% 감소, 상위 3편 비중은 확대](/ko/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share/) (2026-12-01)
 - [신작 ‘폭설’ 흥행에 상위 10편 주간 매출 43% 증가](/ko/posts/korean-box-office-revenue-rises-43-as-new-releases-lift-weekly-chart/) (2026-11-23)
-- [한국 주간 박스오피스 매출 8.8% 감소, 상위 3편 점유율도 하락](/ko/posts/koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share/) (2026-11-16)
+- [한국 주간 박스오피스 상위 10편 매출 8.8% 감소, 상위 3편 점유율도 하락](/ko/posts/koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share/) (2026-11-16)
 - [2026년 45주차 한국 박스오피스 상위 10편 매출 12.7% 감소](/ko/posts/korean-box-office-revenue-falls-127-in-week-45/) (2026-11-09)
 - [2026년 44주차 한국 박스오피스 상위 10편 매출 5.4% 감소](/ko/posts/koreas-weekly-box-office-revenue-falls-54-in-week-44/) (2026-11-05)
 - [신작 5편 진입에도 한국 주간 박스오피스 상위 10편 매출 25.8% 감소](/ko/posts/koreas-weekly-box-office-revenue-falls-258-despite-new-releases/) (2026-10-29)
