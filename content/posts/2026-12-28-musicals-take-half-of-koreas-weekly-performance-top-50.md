@@ -12,7 +12,7 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-take-half-of-koreas-weekly-performance-top-50.jpg"
 ---
 
-Musicals accounted for 25 of the 50 shows in Korea’s weekly performance ranking for 2026-W52, up from 23 the previous week. Their share rose from 46% to 50%, a four percentage point gain, making musicals the largest genre in the chart.
+Musicals accounted for 25 of the 50 shows in Korea’s weekly performance ranking for 2026-W52, up from 23 the previous week. Their share rose from 46% to 50%, a four percentage point gain, keeping musicals the largest genre in the chart. The week-earlier figures here are as first counted. KOPIS has since revised W51: in the record retrieved on December 28, musicals held 22 places (44%), so the rise holds on either basis.
 
 ## A shift in the genre mix
 
@@ -20,11 +20,11 @@ Popular music fell from 19 ranked shows to 16, giving it a 32% share this week. 
 
 ## New concerts in a changing chart
 
-Thirty shows entered the ranking this week; 13 existing entries moved up and six moved down. Among the new entries were *KickFlip the 1st Tour: KICK OFF THE WALL [서울]* at No. 5, *TAEYONG CONCERT, TY TRACK II – PA: JANG* at No. 6, and *LEE YOUNGJI WORLD TOUR: 2.0 [서울 (앵콜) ]* at No. 9. *JEONGHAN X JOSHUA JOURNEY INTO: DREAMING [부산]* ranked third.
+Thirty shows entered the ranking this week; 13 existing entries moved up and six moved down. Among the new entries were *KickFlip the 1st Tour: KICK OFF THE WALL [Seoul]* at No. 5, *TAEYONG CONCERT, TY TRACK II – PA: JANG* at No. 6, and *LEE YOUNGJI WORLD TOUR: 2.0 [Seoul (Encore)]* at No. 9. *JEONGHAN X JOSHUA JOURNEY INTO: DREAMING [Busan]* ranked third.
 
 ## Venue capacity across eight weeks
 
-The median venue capacity among ranked shows was 1,301 seats in W52. That was 15.8% below the eight-week average of 1,546 seats. Across the W45–W52 window, the measure moved downward sharply, declining 27.2%. Venue capacity describes the size of venues in the ranking, not ticket sales or attendance.
+The median venue capacity among ranked shows was 1,301 seats in W52. That was 15.8% below the eight-week average of 1,546 seats. It was also 27.2% below W45’s 1,786 seats, but the path between was uneven, ranging from 1,246 seats in W50 to 2,032 in W49. Venue capacity describes the size of venues in the ranking, not ticket sales or attendance.
 
 <!-- syndicator:related-links -->
 Previous weeks: [Classical Music Gains Ground in Korea’s Weekly Performance Top 50](https://wave.koreasignals.com/posts/classical-music-gains-ground-in-koreas-weekly-performance-top-50/), [Musicals Claim 42% of Korea’s Weekly Performance Top 50](https://wave.koreasignals.com/posts/musicals-claim-42-of-koreas-weekly-performance-top-50/), and [Pop Concerts Take 60% of Korea’s Weekly Box Office Ranking](https://wave.koreasignals.com/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/). Full weekly series: [South Korea performing arts data](https://wave.koreasignals.com/data/korea-weekly-performing-arts/).

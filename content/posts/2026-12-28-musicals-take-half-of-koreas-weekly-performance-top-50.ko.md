@@ -12,7 +12,7 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-take-half-of-koreas-weekly-performance-top-50.jpg"
 ---
 
-2026년 52주차 한국 공연 순위 50편 중 뮤지컬은 25편으로, 전체의 50%를 차지했다. 지난주 23편·46%에서 4%p 늘어나 가장 비중이 큰 장르가 됐다.
+2026년 52주차 한국 공연 순위 50편 중 뮤지컬은 25편으로, 전체의 50%를 차지했다. 지난주 23편·46%에서 4%p 늘었고, 지난주에 이어 가장 비중이 큰 장르였다. 여기서 지난주 수치는 처음 집계한 값이다. KOPIS가 이후 51주차 순위를 고쳐, 12월 28일에 조회한 기록에서는 뮤지컬이 22편(44%)이다. 어느 값으로 비교해도 비중은 늘었다.
 
 ## 달라진 장르별 비중
 
@@ -24,7 +24,7 @@ og_image: "images/posts/musicals-take-half-of-koreas-weekly-performance-top-50.j
 
 ## 8주간 공연장 객석 수 추이
 
-52주차 순위에 오른 공연의 공연장 객석 수 중앙값은 1,301석이었다. 8주 평균인 1,546석보다 15.8% 낮다. 45~52주차 동안 이 중앙값은 27.2% 하락했다. 공연장 객석 수는 순위에 오른 공연의 장소 규모를 나타내며, 티켓 판매량이나 관객 수를 뜻하지 않는다.
+52주차 순위에 오른 공연의 공연장 객석 수 중앙값은 1,301석이었다. 8주 평균인 1,546석보다 15.8% 낮다. 45주차의 1,786석보다도 27.2% 낮지만 꾸준히 내려간 것은 아니며, 그 사이 50주차 1,246석과 49주차 2,032석 사이를 오르내렸다. 공연장 객석 수는 순위에 오른 공연의 장소 규모를 나타내며, 티켓 판매량이나 관객 수를 뜻하지 않는다.
 
 <!-- syndicator:related-links -->
 지난주까지의 흐름: [한국 주간 공연 흥행 상위 50선, 클래식 비중 12%로 상승](https://wave.koreasignals.com/ko/posts/classical-music-gains-ground-in-koreas-weekly-performance-top-50/), [2026년 50주차 공연 순위, 뮤지컬 비중 42%로 상승](https://wave.koreasignals.com/ko/posts/musicals-claim-42-of-koreas-weekly-performance-top-50/), [2026년 49주 차 공연 흥행 순위, 대중음악이 상위 50개 중 30개](https://wave.koreasignals.com/ko/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/). 전체 주간 시계열: [한국 주간 공연시장 데이터](https://wave.koreasignals.com/ko/data/korea-weekly-performing-arts/).
