@@ -1,8 +1,8 @@
 ---
-title: "Korea’s Weekly Box Office Revenue Falls 8.8% as Top Three Lose Share"
+title: "Korea’s Top-10 Box Office Revenue Falls 8.8% as Top Three Lose Share"
 date: "2026-11-16"
 draft: false
-description: "Weekly box office revenue fell 8.8%, while the top three films’ share dropped to 42.1%, according to KOBIS data for 2026-W46."
+description: "Revenue for Korea’s top 10 films fell 8.8%, while the top three films’ share of total sales dropped to 42.1%, according to KOBIS data for 2026-W46."
 slug: "koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share"
 keywords: ["Korea box office", "weekly revenue", "Chiikawa", "Fall 2: Deadpoint", "KOBIS"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share.jpg"
 ---
 
-South Korea’s weekly box office revenue fell 8.8% in 2026-W46, while the three highest-grossing films accounted for a smaller share of sales. Their combined share dropped from 51.4% to 42.1%, a decline of 9.3 percentage points, according to KOBIS data.
+Revenue for South Korea’s top 10 films fell 8.8% in 2026-W46, while the three highest-grossing films accounted for a smaller share of total box office sales. Their combined share dropped from 51.4% to 42.1%, a decline of 9.3 percentage points, according to KOBIS data.
 
 ## Chiikawa holds first place
 
@@ -23,7 +23,9 @@ South Korea’s weekly box office revenue fell 8.8% in 2026-W46, while the three
 
 Four films entered the weekly ranking, including *Fall 2: Deadpoint*, *La La Land* and *Dune*. *La La Land* placed sixth with ₩615.5 million in revenue, while *Dune* placed seventh with ₩513.2 million.
 
-The lower share held by the top three shows that weekly sales were spread more widely across the chart, even as overall box office revenue declined.
+The lower share held by the top three shows that weekly sales were spread more widely across the chart, even as top-10 revenue declined.
+
+*Correction (2026-12-29): An earlier version described the 8.8% change as market-wide. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

@@ -334,7 +334,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 - [Korean Box Office Top 10 Sales Fall 14.8% in Week 49](/posts/korean-box-office-top-10-sales-fall-148-in-week-49/) (2026-12-07)
 - [Korea’s Top-10 Box Office Sales Fall 5% as Top Three Gain Share](/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share/) (2026-12-01)
 - [Top-10 Korean Box Office Sales Rise 43% as New Releases Lift Weekly Chart](/posts/korean-box-office-revenue-rises-43-as-new-releases-lift-weekly-chart/) (2026-11-23)
-- [Korea’s Weekly Box Office Revenue Falls 8.8% as Top Three Lose Share](/posts/koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share/) (2026-11-16)
+- [Korea’s Top-10 Box Office Revenue Falls 8.8% as Top Three Lose Share](/posts/koreas-weekly-box-office-revenue-falls-88-as-top-three-lose-share/) (2026-11-16)
 - [Korea’s Weekly Top 10 Box Office Revenue Falls 12.7% in Week 45](/posts/korean-box-office-revenue-falls-127-in-week-45/) (2026-11-09)
 - [Korea’s Weekly Top 10 Box Office Revenue Falls 5.4% in Week 44](/posts/koreas-weekly-box-office-revenue-falls-54-in-week-44/) (2026-11-05)
 - [Korea’s Weekly Top 10 Box Office Revenue Falls 25.8% Despite New Releases](/posts/koreas-weekly-box-office-revenue-falls-258-despite-new-releases/) (2026-10-29)

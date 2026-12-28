@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-revenue-falls-351-in-week-40.jpg"
 ---
 
-Ticket revenue from South Korea’s top 10 films fell 35.1% in the 40th week of 2026, the week after the Chuseok holiday. Three films entered the top 10, but their arrival did not prevent the overall decline. The top three films accounted for 65.0% of revenue, down from 74.7% the previous week.
+Ticket revenue from South Korea’s top 10 films fell 35.1% in the 40th week of 2026, the week after the Chuseok holiday. Three films entered the top 10, but their arrival did not prevent the overall decline. The top three films accounted for 65.0% of total box office revenue, down from 74.7% the previous week.
 
 ## A new release takes second place
 

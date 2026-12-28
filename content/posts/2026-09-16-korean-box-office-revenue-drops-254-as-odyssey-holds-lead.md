@@ -1,8 +1,8 @@
 ---
-title: "Korean Box Office Revenue Drops 25.4% as Odyssey Holds Lead"
+title: "Korea’s Top-10 Box Office Revenue Drops 25.4% as Odyssey Holds Lead"
 date: "2026-09-16"
 draft: false
-description: "Korea’s weekly box office revenue fell 25.4%, while Odyssey remained No. 1 and the top three films’ market share declined."
+description: "Revenue for Korea’s top 10 films fell 25.4%, while Odyssey remained No. 1 and the top three films’ share of the whole market declined."
 slug: "korean-box-office-revenue-drops-254-as-odyssey-holds-lead"
 keywords: ["Korea box office", "Odyssey", "weekly revenue", "KOBIS", "cinema"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-revenue-drops-254-as-odyssey-holds-lead.jpg"
 ---
 
-South Korea’s box office lost momentum in the 37th week of 2026, with total weekly revenue falling 25.4%. “Odyssey” remained the clear market leader, but the top three films’ combined revenue share slipped from 80.6% to 76.6%, indicating that new releases and lower-ranked titles captured a larger portion of a shrinking market.
+South Korea’s box office lost momentum in the 37th week of 2026, with revenue for the top 10 films falling 25.4%. “Odyssey” remained the clear market leader, but the top three films’ share of total box office revenue slipped from 80.6% to 76.6%. The gain went to films outside the top 10, which took about 11.7% of the total, up from 6.2%.
 
 ## “Odyssey” stays far ahead
 
@@ -19,7 +19,7 @@ South Korea’s box office lost momentum in the 37th week of 2026, with total we
 
 Second-place “Obsession” generated 3.08 billion won from 289,710 moviegoers, bringing its cumulative attendance to 474,808. “Spider-Man: Brand New Day” followed with 1.20 billion won and 138,394 admissions. The superhero film has now drawn 8.93 million viewers overall.
 
-Together, the three leaders earned about 13.22 billion won during the week. Their declining concentration, however, shows that dominance at the top eased even though “Odyssey” remained well ahead of its nearest competitor.
+Together, the three leaders earned about 13.22 billion won during the week. Measured against the top 10 alone, their share was little changed, at 86.6% compared with 86.0% a week earlier.
 
 ## New arrivals broaden the chart
 
@@ -35,7 +35,9 @@ Below the leading three films, revenue was distributed across several comparativ
 
 “Bigwang” ranked seventh, recording 228.0 million won from 25,753 admissions. Across the chart, one film moved upward and three declined, while the influx of new titles reshaped the lower half of the top 10.
 
-The reduced concentration among the three biggest films offers some evidence of broader audience choice, but the 25.4% fall in overall revenue is the week’s defining result. New releases gained space without generating enough business to offset the wider downturn.
+The smaller share for the three biggest films offers some evidence of broader audience choice, but the 25.4% fall in top-10 revenue is the week’s defining result. New releases entered the chart without generating enough business to offset the downturn.
+
+*Correction (2026-12-29): An earlier version described the 25.4% change as market-wide. It covers the top 10 films only. It also said lower-ranked titles on the chart gained share, but the gain went to films outside the top 10.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

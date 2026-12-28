@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-revenue-falls-127-in-week-45.jpg"
 ---
 
-Revenue of the top 10 films at South Korea’s box office fell 12.7% in week 45 of 2026 (Nov. 2–8) from the previous week, even as five new releases entered the top 10. The leading three titles accounted for 51.4% of weekly revenue, down from 54.5% the previous week.
+Revenue of the top 10 films at South Korea’s box office fell 12.7% in week 45 of 2026 (Nov. 2–8) from the previous week, even as five new releases entered the top 10. The leading three titles accounted for 51.4% of total weekly box office revenue, down from 54.5% the previous week.
 
 ## Chiikawa holds first place
 

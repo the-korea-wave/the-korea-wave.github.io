@@ -1,8 +1,8 @@
 ---
-title: "Korea's Weekly Box Office Slips 5.5% as Odyssey Holds Top Spot Against Six Newcomers"
+title: "Korea's Top-10 Box Office Slips 5.5% as Odyssey Holds Top Spot Against Six Newcomers"
 date: "2026-09-22"
 draft: false
-description: "Korean cinemas took in 5.5% less in week 38 of 2026. Odyssey stayed first with 435,000 admissions while The Intern led six new entries. KOBIS data."
+description: "Korea's top 10 films took in 5.5% less in week 38 of 2026. Odyssey stayed first with 435,000 admissions while The Intern led six new entries. KOBIS data."
 slug: "koreas-weekly-box-office-slips-55-as-odyssey-holds-top-spot-against-six-newcomer"
 keywords: ["Korea box office", "KOBIS", "Odyssey", "The Intern", "weekly cinema sales", "Korean film market"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-slips-55-as-odyssey-holds-top-spot-against-six-newcomer.jpg"
 ---
 
-Korean theaters sold less in the 38th week of 2026 than the week before. Total weekly box office revenue fell 5.5%, according to the Korean Film Council's integrated ticketing system (KOBIS), even as six titles entered the chart for the first time. The top of the table barely moved: Odyssey (오디세이) stayed in first place, and the only real reshuffling happened below it, where no film climbed and three slid down.
+Korean theaters sold less in the 38th week of 2026 than the week before. Weekly revenue for the top 10 films fell 5.5%, according to the Korean Film Council's integrated ticketing system (KOBIS), even as six titles entered the chart for the first time. The top of the table barely moved: Odyssey (오디세이) stayed in first place, and the only real reshuffling happened below it, where no film climbed and three slid down.
 
 ## A holdover still outsells the biggest new release
 
@@ -23,7 +23,7 @@ Obsession (옵세션) rounded out the top three with about 2.45 billion won and 
 
 ## Concentration at the top eases
 
-The three leading films accounted for 70.0% of the week's total sales, down from 76.6% the previous week. That shift is the main structural change in the data. A wider spread of revenue usually comes from a crowded release slate rather than from stronger mid-table performers, and this week fits that description: the new entries absorbed audience share without lifting the overall market.
+The three leading films accounted for 70.0% of the week's total box office sales, down from 76.6% the previous week. That shift is the main structural change in the data. A wider spread of revenue usually comes from a crowded release slate rather than from stronger mid-table performers, and this week fits that description: the new entries absorbed audience share without lifting the overall market.
 
 The fourth-place opener, the Korean release of the latest Resident Evil film (레지던트 이블: 0번째 밤), earned about 1.08 billion won from 103,654 admissions in its first week. Spider-Man: Brand New Day, now deep into its run, fell to fifth with about 519 million won and 60,189 admissions. Its cumulative audience of 8,990,596 leaves it just short of 9 million.
 
@@ -44,6 +44,8 @@ Two details stand out. The Chiikawa film earned more than The Drama despite fewe
 ## What the numbers say about the coming weeks
 
 The week's -5.5% revenue change came with zero upward moves in the rankings, meaning none of the holdovers found a second wind. Odyssey's lead is large enough that it should retain first place unless a major release opens, but The Intern's opening-week ratio of admissions to revenue is the figure worth tracking. If it holds admissions while its per-ticket yield normalizes, the gap at the top will close quickly. For the market as a whole, the drop in top-three concentration is a healthier distribution than the previous week, but it arrived alongside shrinking total sales rather than growth.
+
+*Correction (2026-12-29): An earlier version described the 5.5% change as market-wide. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

@@ -1,8 +1,8 @@
 ---
-title: "Korean Box Office Falls 29.9% as The Odyssey Crosses 10 Million Admissions"
+title: "Korea's Top-10 Box Office Falls 29.9% as The Odyssey Crosses 10 Million Admissions"
 date: "2026-09-09"
 draft: false
-description: "Korea's weekly box office dropped 29.9% in the first week of September even as The Odyssey passed 10 million admissions; four new releases debuted."
+description: "Sales of Korea's top 10 films dropped 29.9% in the first week of September even as The Odyssey passed 10 million admissions; four new releases debuted."
 slug: "korean-box-office-falls-299-as-the-odyssey-crosses-10-million-admissions"
 keywords: ["Korean box office", "KOBIS", "The Odyssey", "Spider-Man Brand New Day", "weekly admissions", "September 2026"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/korean-box-office-falls-299-as-the-odyssey-crosses-10-million-admissions.jpg"
 ---
 
-Korea's theatrical market cooled sharply in the week of August 31 through September 6, with total weekly ticket revenue falling 29.9% from the prior week — even as *The Odyssey* pushed past the 10 million cumulative admissions mark, the country's traditional benchmark for a blockbuster. Four films entered the top 10, but none of them came close to offsetting the pullback at the top of the chart.
+Korea's theatrical market cooled sharply in the week of August 31 through September 6, with ticket revenue for the top 10 films falling 29.9% from the prior week — even as *The Odyssey* pushed past the 10 million cumulative admissions mark, the country's traditional benchmark for a blockbuster. Four films entered the top 10, but none of them came close to offsetting the pullback at the top of the chart.
 
 ## A 10-Million Milestone at the Top
 
@@ -27,7 +27,9 @@ The rest of the chart moved in one direction: no film climbed in rank, and four 
 
 ## Concentration Eases, but Only Slightly
 
-The share of weekly revenue captured by the top three films slipped from 84.9% to 80.6%. The four debuts spread the take marginally wider, yet four of every five won spent at the Korean box office still went to just three titles. Until a challenger opens at genuine scale, the market's weekly fortunes will continue to rise and fall with a single film's screen count and staying power.
+The top three films' share of total weekly box office revenue slipped from 84.9% to 80.6%. The four debuts spread the take marginally wider, yet four of every five won spent at the Korean box office still went to just three titles. Until a challenger opens at genuine scale, the market's weekly fortunes will continue to rise and fall with a single film's screen count and staying power.
+
+*Correction (2026-12-29): An earlier version described the 29.9% change as market-wide. It covers the top 10 films only.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

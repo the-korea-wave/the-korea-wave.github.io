@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-459-in-week-42.jpg"
 ---
 
-Revenue from South Korea’s top 10 films fell 45.9% in week 42 of 2026 (Oct. 12–18). *Chiikawa the Movie: The Secret of the Mermaid Island (극장판 치이카와: 인어 섬의 비밀)* led the chart, while three films released on Oct. 14 entered the top 10. The top three films accounted for 66.5% of revenue, down from 70.7% the previous week.
+Revenue from South Korea’s top 10 films fell 45.9% in week 42 of 2026 (Oct. 12–18). *Chiikawa the Movie: The Secret of the Mermaid Island (극장판 치이카와: 인어 섬의 비밀)* led the chart, while three films released on Oct. 14 entered the top 10. The top three films accounted for 66.5% of total box office revenue, down from 70.7% the previous week.
 
 ## Chiikawa holds a wide lead
 

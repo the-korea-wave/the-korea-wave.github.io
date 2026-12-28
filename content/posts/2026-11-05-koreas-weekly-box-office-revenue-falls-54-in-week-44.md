@@ -2,7 +2,7 @@
 title: "Korea’s Weekly Top 10 Box Office Revenue Falls 5.4% in Week 44"
 date: "2026-11-05"
 draft: false
-description: "Top 10 revenue fell 5.4% in the week of Oct. 26–Nov. 1 as three films entered the chart and the leading three titles took a smaller share of sales."
+description: "Top 10 revenue fell 5.4% in the week of Oct. 26–Nov. 1 as three films entered the chart and the leading three titles took a smaller share of total sales."
 slug: "koreas-weekly-box-office-revenue-falls-54-in-week-44"
 keywords: ["Korea box office", "weekly revenue", "Chiikawa", "Heart of the Beast", "KOBIS"]
 categories: ["Film & Box Office"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["kobis_boxoffice"], "source_urls": ["h
 og_image: "images/posts/koreas-weekly-box-office-revenue-falls-54-in-week-44.jpg"
 ---
 
-Revenue of the top 10 films at South Korea’s box office fell 5.4% in week 44 of 2026 (Oct. 26–Nov. 1) from the previous week. Three films entered the top 10, but the leading three titles accounted for 54.5% of weekly revenue, down from 56.5% the previous week.
+Revenue of the top 10 films at South Korea’s box office fell 5.4% in week 44 of 2026 (Oct. 26–Nov. 1) from the previous week. Three films entered the top 10, but the leading three titles accounted for 54.5% of total weekly box office revenue, down from 56.5% the previous week.
 
 ## Chiikawa Holds the Top Spot
 
@@ -23,7 +23,9 @@ New top-10 entry *Heart of the Beast (하트 오브 비스트)*, which opened on
 
 The other new entries were *Ugly Duckling Ms. Maeng (수능, 출제의 비밀)*, also released on Oct. 28, fourth with ₩646.2 million, and *Attack on Titan: Crimson Arrows (진격의 거인: 홍련의 화살)*, a 2015 release, sixth with ₩529.1 million. No film rose in rank, while six fell.
 
-The smaller revenue share for the top three shows that sales were spread more widely across the chart, even as the top 10’s weekly total declined.
+The share the top three lost went to films outside the top 10, which took about 19.5% of total sales, up from 15.6%. Within the top 10, the leading three titles’ share edged up from 66.9% to 67.7%.
+
+*Correction (2026-12-29): An earlier version said sales were spread more widely across the top 10. The top three’s smaller share was of total box office sales, and the gain went to films outside the top 10.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

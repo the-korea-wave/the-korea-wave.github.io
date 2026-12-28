@@ -19,7 +19,7 @@ Revenue from South Korea’s top 10 films fell 25.8% in week 43 of 2026 (Oct. 19
 
 ## Revenue spreads beyond the top three
 
-The top three films accounted for 56.5% of weekly revenue, down from 66.4% the previous week, a decline of 9.9 percentage points. Other new entries included *Clayface (클레이페이스)* in fifth place with ₩788.86 million and *Still Shining (여전히 찬란하게)* in seventh with ₩330.38 million.
+The top three films accounted for 56.5% of total weekly box office revenue, down from 66.4% the previous week, a decline of 9.9 percentage points. Other new entries included *Clayface (클레이페이스)* in fifth place with ₩788.86 million and *Still Shining (여전히 찬란하게)* in seventh with ₩330.38 million.
 
 The narrower concentration shows that sales were spread more widely across the chart. It did not mean a stronger market overall: top 10 revenue still declined by more than a quarter.
 
