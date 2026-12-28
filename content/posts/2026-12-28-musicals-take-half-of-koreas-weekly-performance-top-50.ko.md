@@ -20,7 +20,7 @@ og_image: "images/posts/musicals-take-half-of-koreas-weekly-performance-top-50.j
 
 ## 새로 진입한 콘서트
 
-이번 주에는 공연 30편이 새로 순위에 들었다. 기존 진입작 가운데 13편은 순위가 올랐고 6편은 내려갔다. 신규 진입작으로는 *KickFlip the 1st Tour: KICK OFF THE WALL [서울]*이 5위, *TAEYONG CONCERT, TY TRACK II – PA: JANG*이 6위, *LEE YOUNGJI WORLD TOUR: 2.0 [서울 (앵콜) ]*가 9위에 올랐다. *JEONGHAN X JOSHUA JOURNEY INTO: DREAMING [부산]*은 3위를 기록했다.
+이번 주에는 공연 30편이 새로 순위에 들었다. 기존 진입작 가운데 13편은 순위가 올랐고 6편은 내려갔다. 신규 진입작으로는 <em>KickFlip the 1st Tour: KICK OFF THE WALL [서울]</em>이 5위, *TAEYONG CONCERT, TY TRACK II – PA: JANG*이 6위, <em>LEE YOUNGJI WORLD TOUR: 2.0 [서울 (앵콜) ]</em>가 9위에 올랐다. <em>JEONGHAN X JOSHUA JOURNEY INTO: DREAMING [부산]</em>은 3위를 기록했다.
 
 ## 8주간 공연장 객석 수 추이
 
