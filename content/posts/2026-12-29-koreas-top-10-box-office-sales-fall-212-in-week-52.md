@@ -18,7 +18,7 @@ Korea’s top 10 films earned 30.71 billion won in 2026-W52, down 21.2% from 38.
 
 *Avengers: Doomsday* earned 19.17 billion won from 1,809,784 admissions. *Dune: Part Three* (듄: 파트 3) ranked second with 7.80 billion won, followed by *Crayon Shin-chan the Movie: Spooky! My Yokai Vacation* (극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스) with 1.33 billion won.
 
-Together, the top three accounted for 88.5% of top-10 sales, down from 92.4% in W51. The leading films still took most of the week’s revenue, though sales were less concentrated among them.
+Together, the top three accounted for 92.2% of top-10 sales, down from 95.1% in W51. The leading films still took most of the week’s revenue, though sales were less concentrated among them.
 
 ## Two films enter the top 10
 
