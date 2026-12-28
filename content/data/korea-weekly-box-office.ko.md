@@ -13,8 +13,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 ## 주간 추세 그래프
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="bo-sales-title-ko-d bo-sales-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-sales-title-ko-d">최근 52주 박스오피스 상위 10편 주간 매출 추이</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="최근 52주 박스오피스 상위 10편 주간 매출 추이" aria-describedby="bo-sales-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-sales-desc-ko-d">2026-W01부터 2026-W52까지 상위 10편 합계 주간 매출과 전년 같은 주차 비교 그래프</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="66" y1="22" x2="84" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
@@ -38,8 +37,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 <text x="489.6" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="244.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="bo-sales-title-ko-m bo-sales-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-sales-title-ko-m">최근 52주 박스오피스 상위 10편 주간 매출 추이</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="최근 52주 박스오피스 상위 10편 주간 매출 추이" aria-describedby="bo-sales-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-sales-desc-ko-m">2026-W01부터 2026-W52까지 상위 10편 합계 주간 매출과 전년 같은 주차 비교 그래프</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="16" y1="22" x2="34" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
@@ -65,8 +63,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 </figure>
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-labelledby="bo-share-title-ko-d bo-share-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-share-title-ko-d">최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-label="최근 52주 1위 영화의 상위 10편 매출 점유율 (%)" aria-describedby="bo-share-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-share-desc-ko-d">2026-W01부터 2026-W52까지 주간 1위 영화가 상위 10편 합계 매출에서 차지한 비중 추이</desc>
 <rect x="0" y="0" width="640" height="240" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54.0" y1="194.0" x2="620.0" y2="194.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
@@ -86,8 +83,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 <text x="486.8" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="216.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-labelledby="bo-share-title-ko-m bo-share-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-share-title-ko-m">최근 52주 1위 영화의 상위 10편 매출 점유율 (%)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-label="최근 52주 1위 영화의 상위 10편 매출 점유율 (%)" aria-describedby="bo-share-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-share-desc-ko-m">2026-W01부터 2026-W52까지 주간 1위 영화가 상위 10편 합계 매출에서 차지한 비중 추이</desc>
 <rect x="0" y="0" width="360" height="206" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="48.0" y1="164.0" x2="344.0" y2="164.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
@@ -334,7 +330,7 @@ dataset: {"name": "2026년 한국 주간 박스오피스 상위 10편 집계 (KO
 
 - [‘어벤져스: 둠스데이’, 성탄절 누적 관객 400만 명 돌파](/ko/posts/avengers-doomsday-passes-4-million-admissions-in-south-korea/) (2026-12-26)
 - [‘어벤져스: 둠스데이’ 흥행에 한국 주간 박스오피스 급증](/ko/posts/avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office/) (2026-12-21)
-- [2026년 50주차 국내 박스오피스 톱10 매출 17.8% 감소](/ko/posts/koreas-top-10-box-office-revenue-falls-178-in-week-50/) (2026-12-14)
+- [2026년 50주차 국내 박스오피스 톱10 매출 17.8% 감소](/ko/reports/koreas-top-10-box-office-revenue-falls-178-in-week-50/) (2026-12-14)
 - [2026년 49주차 한국 박스오피스 상위 10편 매출 14.8% 감소](/ko/posts/korean-box-office-top-10-sales-fall-148-in-week-49/) (2026-12-07)
 - [2026년 48주 차 박스오피스 상위 10편 매출 5% 감소, 상위 3편 비중은 확대](/ko/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share/) (2026-12-01)
 - [신작 ‘폭설’ 흥행에 상위 10편 주간 매출 43% 증가](/ko/posts/korean-box-office-revenue-rises-43-as-new-releases-lift-weekly-chart/) (2026-11-23)

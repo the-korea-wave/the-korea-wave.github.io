@@ -13,8 +13,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 ## Weekly Trend Charts
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-genre-title-en-d pa-genre-desc-en-d" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-genre-title-en-d">Genre Share of Korea&#x27;s Weekly Top-50 Performing Arts Chart (%, 52 Weeks)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="Genre Share of Korea&#x27;s Weekly Top-50 Performing Arts Chart (%, 52 Weeks)" aria-describedby="pa-genre-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-genre-desc-en-d">Weekly share of top-50 ranked productions held by pop music, musicals, and plays/classical/other from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -42,8 +41,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 <text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-genre-title-en-m pa-genre-desc-en-m" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-genre-title-en-m">Genre Share of Korea&#x27;s Weekly Top-50 Performing Arts Chart (%, 52 Weeks)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="Genre Share of Korea&#x27;s Weekly Top-50 Performing Arts Chart (%, 52 Weeks)" aria-describedby="pa-genre-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-genre-desc-en-m">Weekly share of top-50 ranked productions held by pop music, musicals, and plays/classical/other from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -73,8 +71,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 </figure>
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-seoul-title-en-d pa-seoul-desc-en-d" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-seoul-title-en-d">Seoul Share and Weekly New-Entry Turnover (%, 52 Weeks)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="Seoul Share and Weekly New-Entry Turnover (%, 52 Weeks)" aria-describedby="pa-seoul-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-seoul-desc-en-d">Weekly share of top-50 ranked productions staged in Seoul and share of new entries from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -91,7 +88,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 <text x="46.0" y="93.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="54.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="46.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,134.0 65.1,126.8 76.2,112.4 87.3,98.0 98.4,116.0 109.5,112.4 120.6,108.8 131.7,130.4 142.8,112.4 153.9,108.8 165.0,116.0 176.1,105.2 187.2,101.6 198.3,98.0 209.4,101.6 220.5,108.8 231.6,123.2 242.7,116.0 253.8,130.4 264.9,101.6 276.0,108.8 287.1,108.8 298.2,94.4 309.3,126.8 320.4,108.8 331.5,108.8 342.5,116.0 353.6,116.0 364.7,119.6 375.8,119.6 386.9,119.6 398.0,108.8 409.1,112.4 420.2,116.0 431.3,105.2 442.4,123.2 453.5,105.2 464.6,87.2 475.7,112.4 486.8,108.8 497.9,112.4 509.0,112.4 520.1,105.2 531.2,98.0 542.3,105.2 553.4,119.6 564.5,119.6 575.6,123.2 586.7,119.6 597.8,130.4 608.9,105.2 620.0,130.4"/>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,134.0 65.1,126.8 76.2,112.4 87.3,98.0 98.4,116.0 109.5,112.4 120.6,108.8 131.7,130.4 142.8,112.4 153.9,108.8 165.0,116.0 176.1,105.2 187.2,101.6 198.3,98.0 209.4,101.6 220.5,108.8 231.6,123.2 242.7,116.0 253.8,130.4 264.9,101.6 276.0,108.8 287.1,108.8 298.2,94.4 309.3,126.8 320.4,108.8 331.5,108.8 342.5,116.0 353.6,116.0 364.7,119.6 375.8,119.6 386.9,119.6 398.0,108.8 409.1,112.4 420.2,116.0 431.3,105.2 442.4,123.2 453.5,105.2 464.6,87.2 475.7,112.4 486.8,108.8 497.9,112.4 509.0,112.4 520.1,105.2 531.2,98.0 542.3,105.2 553.4,119.6 564.5,119.6 575.6,123.2 586.7,119.6 597.8,130.4 608.9,105.2 620.0,126.8"/>
 <polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,105.2 65.1,108.8 76.2,101.6 87.3,80.0 98.4,90.8 109.5,80.0 120.6,87.2 131.7,83.6 142.8,80.0 153.9,98.0 165.0,83.6 176.1,105.2 187.2,80.0 198.3,83.6 209.4,90.8 220.5,101.6 231.6,80.0 242.7,80.0 253.8,94.4 264.9,112.4 276.0,123.2 287.1,108.8 298.2,123.2 309.3,116.0 320.4,123.2 331.5,116.0 342.5,98.0 353.6,105.2 364.7,101.6 375.8,76.4 386.9,72.8 398.0,98.0 409.1,98.0 420.2,90.8 431.3,101.6 442.4,105.2 453.5,98.0 464.6,112.4 475.7,126.8 486.8,90.8 497.9,105.2 509.0,76.4 520.1,76.4 531.2,94.4 542.3,94.4 553.4,87.2 564.5,108.8 575.6,105.2 586.7,112.4 597.8,105.2 608.9,101.6 620.0,80.0"/>
 <text x="54.0" y="246.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2026-W01</text>
 <text x="198.3" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W14</text>
@@ -99,8 +96,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 <text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-seoul-title-en-m pa-seoul-desc-en-m" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-seoul-title-en-m">Seoul Share and Weekly New-Entry Turnover (%, 52 Weeks)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="Seoul Share and Weekly New-Entry Turnover (%, 52 Weeks)" aria-describedby="pa-seoul-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-seoul-desc-en-m">Weekly share of top-50 ranked productions staged in Seoul and share of new entries from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -117,7 +113,7 @@ In the week of **December 21–27, 2026 (W52)**, **musicals** led South Korea's 
 <text x="40.0" y="86.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="48.0" y1="46.0" x2="344.0" y2="46.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="40.0" y="50.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="48.0,118.0 53.8,112.2 59.6,100.7 65.4,89.2 71.2,103.6 77.0,100.7 82.8,97.8 88.6,115.1 94.4,100.7 100.2,97.8 106.0,103.6 111.8,95.0 117.6,92.1 123.5,89.2 129.3,92.1 135.1,97.8 140.9,109.4 146.7,103.6 152.5,115.1 158.3,92.1 164.1,97.8 169.9,97.8 175.7,86.3 181.5,112.2 187.3,97.8 193.1,97.8 198.9,103.6 204.7,103.6 210.5,106.5 216.3,106.5 222.1,106.5 227.9,97.8 233.7,100.7 239.5,103.6 245.3,95.0 251.1,109.4 256.9,95.0 262.7,80.6 268.5,100.7 274.4,97.8 280.2,100.7 286.0,100.7 291.8,95.0 297.6,89.2 303.4,95.0 309.2,106.5 315.0,106.5 320.8,109.4 326.6,106.5 332.4,115.1 338.2,95.0 344.0,115.1"/>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="48.0,118.0 53.8,112.2 59.6,100.7 65.4,89.2 71.2,103.6 77.0,100.7 82.8,97.8 88.6,115.1 94.4,100.7 100.2,97.8 106.0,103.6 111.8,95.0 117.6,92.1 123.5,89.2 129.3,92.1 135.1,97.8 140.9,109.4 146.7,103.6 152.5,115.1 158.3,92.1 164.1,97.8 169.9,97.8 175.7,86.3 181.5,112.2 187.3,97.8 193.1,97.8 198.9,103.6 204.7,103.6 210.5,106.5 216.3,106.5 222.1,106.5 227.9,97.8 233.7,100.7 239.5,103.6 245.3,95.0 251.1,109.4 256.9,95.0 262.7,80.6 268.5,100.7 274.4,97.8 280.2,100.7 286.0,100.7 291.8,95.0 297.6,89.2 303.4,95.0 309.2,106.5 315.0,106.5 320.8,109.4 326.6,106.5 332.4,115.1 338.2,95.0 344.0,112.2"/>
 <polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,95.0 53.8,97.8 59.6,92.1 65.4,74.8 71.2,83.4 77.0,74.8 82.8,80.6 88.6,77.7 94.4,74.8 100.2,89.2 106.0,77.7 111.8,95.0 117.6,74.8 123.5,77.7 129.3,83.4 135.1,92.1 140.9,74.8 146.7,74.8 152.5,86.3 158.3,100.7 164.1,109.4 169.9,97.8 175.7,109.4 181.5,103.6 187.3,109.4 193.1,103.6 198.9,89.2 204.7,95.0 210.5,92.1 216.3,71.9 222.1,69.0 227.9,89.2 233.7,89.2 239.5,83.4 245.3,92.1 251.1,95.0 256.9,89.2 262.7,100.7 268.5,112.2 274.4,83.4 280.2,95.0 286.0,71.9 291.8,71.9 297.6,86.3 303.4,86.3 309.2,80.6 315.0,97.8 320.8,95.0 326.6,100.7 332.4,95.0 338.2,92.1 344.0,74.8"/>
 <text x="48.0" y="212.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">26-W01</text>
 <text x="198.9" y="212.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W27</text>
@@ -138,7 +134,7 @@ Across W01–W52 of 2026, pop music averaged **52.0%** of top-50 ranked producti
 | Avg. Musicals share | 35.0% | 33.0% | -2.0 pp |
 | Avg. Plays share | 5.1% | 7.1% | +2.0 pp |
 | Avg. Classical share | 4.4% | 4.8% | +0.3 pp |
-| Avg. weekly new-entry turnover | 62.2% | 61.7% | -0.4 pp |
+| Avg. weekly new-entry turnover | 62.2% | 61.8% | -0.4 pp |
 | Avg. Seoul share | 67.5% | 70.4% | +2.9 pp |
 | Avg. Capital Area share | 81.4% | 84.0% | +2.7 pp |
 | Avg. median venue capacity (seats) | 1,680 | 1,652 | -1.7% |
@@ -212,7 +208,7 @@ Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, med
 
 | Week | Pop Music | Musicals | New Entries | Seoul Share | Median Seats | No. 1 Ranked Production |
 |---|---:|---:|---:|---:|---:|---|
-| 2026-W52 | 32.0% | 50.0% | 26 (52.0%) | 80.0% | 1,301 | 오페라의 유령 40주년 스페셜 시즌 (Musicals) |
+| 2026-W52 | 32.0% | 50.0% | 27 (54.0%) | 80.0% | 1,301 | 오페라의 유령 40주년 스페셜 시즌 (Musicals) |
 | 2026-W51 | 38.0% | 44.0% | 33 (66.0%) | 68.0% | 1,804 | IVE WORLD TOUR: SHOW WHAT I AM (앵콜) (Pop Music) |
 | 2026-W50 | 46.0% | 42.0% | 26 (52.0%) | 66.0% | 1,292 | Stray Kids World Tour: RUN IT SEOUL SPECIAL (Pop Music) |
 | 2026-W49 | 62.0% | 30.0% | 29 (58.0%) | 62.0% | 2,036 | PLAVE World Tour: KEEP IT MANIC [서울 (앵콜) ] (Pop Music) |
@@ -273,7 +269,7 @@ Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, med
 
 | Month | Weeks | Pop Music | Musicals | Plays | Classical | Avg. New Entries | Seoul Share | Median Seats |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 (through W52) | 3 | 38.7% | 45.3% | 5.3% | 7.3% | 28.3 | 71.3% | 1,466 |
+| 2026-12 (through W52) | 3 | 38.7% | 45.3% | 5.3% | 7.3% | 28.7 | 71.3% | 1,466 |
 | 2026-11 | 5 | 54.0% | 32.8% | 3.6% | 4.0% | 29.6 | 68.0% | 1,837 |
 | 2026-10 | 4 | 54.0% | 32.0% | 3.5% | 5.5% | 32.5 | 75.5% | 1,858 |
 | 2026-09 | 4 | 63.0% | 26.0% | 4.0% | 3.0% | 33.5 | 65.0% | 1,846 |
@@ -314,7 +310,7 @@ Weekly rows summarize genre shares, new-entry turnover, Seoul concentration, med
 
 - [Classical Music Gains Ground in Korea’s Weekly Performance Top 50](/posts/classical-music-gains-ground-in-koreas-weekly-performance-top-50/) (2026-12-22)
 - [Musicals Claim 42% of Korea’s Weekly Performance Top 50](/posts/musicals-claim-42-of-koreas-weekly-performance-top-50/) (2026-12-14)
-- [Pop Concerts Take 60% of Korea’s Weekly Box Office Ranking](/posts/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/) (2026-12-08)
+- [Pop Concerts Take 60% of Korea’s Weekly Box Office Ranking](/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/) (2026-12-08)
 - [Classical Music Takes 10% of Korea’s Weekly Performance Top 50](/posts/classical-music-takes-10-of-koreas-weekly-performance-top-50/) (2026-11-30)
 - [Popular Music Takes 58% of Korea’s Weekly Performance Chart](/posts/popular-music-takes-58-of-koreas-weekly-performance-chart/) (2026-11-23)
 - [Musicals Rise to 46% of Korea’s Weekly Box Office Top 50](/posts/musicals-rise-to-46-of-koreas-weekly-box-office-top-50/) (2026-11-16)

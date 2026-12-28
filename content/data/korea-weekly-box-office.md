@@ -13,8 +13,7 @@ In the week of **December 21–27, 2026 (W52)**, South Korea's top-10 films gene
 ## Weekly Trend Charts
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="bo-sales-title-en-d bo-sales-desc-en-d" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-sales-title-en-d">Weekly Top-10 Box-Office Sales Trend (52 Weeks)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="Weekly Top-10 Box-Office Sales Trend (52 Weeks)" aria-describedby="bo-sales-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-sales-desc-en-d">Weekly top-10 gross ticket sales from 2026-W01 to 2026-W52 compared with the same ISO week a year earlier.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="66" y1="22" x2="84" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
@@ -38,8 +37,7 @@ In the week of **December 21–27, 2026 (W52)**, South Korea's top-10 films gene
 <text x="489.6" y="244.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="244.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="bo-sales-title-en-m bo-sales-desc-en-m" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-sales-title-en-m">Weekly Top-10 Box-Office Sales Trend (52 Weeks)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="Weekly Top-10 Box-Office Sales Trend (52 Weeks)" aria-describedby="bo-sales-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-sales-desc-en-m">Weekly top-10 gross ticket sales from 2026-W01 to 2026-W52 compared with the same ISO week a year earlier.</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="16" y1="22" x2="34" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.6"/>
@@ -65,8 +63,7 @@ In the week of **December 21–27, 2026 (W52)**, South Korea's top-10 films gene
 </figure>
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-labelledby="bo-share-title-en-d bo-share-desc-en-d" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-share-title-en-d">Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 240" role="img" aria-label="Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)" aria-describedby="bo-share-desc-en-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-share-desc-en-d">Weekly share of top-10 box-office sales captured by the No. 1 film from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="240" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54.0" y1="194.0" x2="620.0" y2="194.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
@@ -86,8 +83,7 @@ In the week of **December 21–27, 2026 (W52)**, South Korea's top-10 films gene
 <text x="486.8" y="216.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="216.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-labelledby="bo-share-title-en-m bo-share-desc-en-m" style="width:100%;height:auto;font-family:inherit">
-<title id="bo-share-title-en-m">Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 206" role="img" aria-label="Top-1 Film Share of Top-10 Weekly Sales (%, 52 Weeks)" aria-describedby="bo-share-desc-en-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="bo-share-desc-en-m">Weekly share of top-10 box-office sales captured by the No. 1 film from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="206" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="48.0" y1="164.0" x2="344.0" y2="164.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
@@ -334,7 +330,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 
 - [Avengers: Doomsday passes 4 million admissions in South Korea](/posts/avengers-doomsday-passes-4-million-admissions-in-south-korea/) (2026-12-26)
 - [Avengers: Doomsday drives sharp rise in Korea’s weekly box office](/posts/avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office/) (2026-12-21)
-- [Korea’s Top-10 Box Office Revenue Falls 17.8% in Week 50](/posts/koreas-top-10-box-office-revenue-falls-178-in-week-50/) (2026-12-14)
+- [Korea’s Top-10 Box Office Revenue Falls 17.8% in Week 50](/reports/koreas-top-10-box-office-revenue-falls-178-in-week-50/) (2026-12-14)
 - [Korean Box Office Top 10 Sales Fall 14.8% in Week 49](/posts/korean-box-office-top-10-sales-fall-148-in-week-49/) (2026-12-07)
 - [Korea’s Top-10 Box Office Sales Fall 5% as Top Three Gain Share](/posts/koreas-weekly-box-office-revenue-falls-5-as-top-three-gain-share/) (2026-12-01)
 - [Top-10 Korean Box Office Sales Rise 43% as New Releases Lift Weekly Chart](/posts/korean-box-office-revenue-rises-43-as-new-releases-lift-weekly-chart/) (2026-11-23)

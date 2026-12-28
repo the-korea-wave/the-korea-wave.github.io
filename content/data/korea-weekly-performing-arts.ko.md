@@ -13,8 +13,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 ## 주간 추세 그래프
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-genre-title-ko-d pa-genre-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-genre-title-ko-d">최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)" aria-describedby="pa-genre-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-genre-desc-ko-d">2026-W01부터 2026-W52까지 KOPIS 주간 예매 순위 상위 50편 중 대중음악, 뮤지컬, 연극·클래식·기타 장르의 편수 비중 추이</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -42,8 +41,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 <text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-genre-title-ko-m pa-genre-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-genre-title-ko-m">최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="최근 52주 공연 예매 순위 상위 50편 장르별 비중 추이 (%)" aria-describedby="pa-genre-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-genre-desc-ko-m">2026-W01부터 2026-W52까지 KOPIS 주간 예매 순위 상위 50편 중 대중음악, 뮤지컬, 연극·클래식·기타 장르의 편수 비중 추이</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -73,8 +71,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 </figure>
 
 <figure class="data-chart">
-<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-labelledby="pa-seoul-title-ko-d pa-seoul-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-seoul-title-ko-d">최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</title>
+<svg class="data-chart-desktop" viewBox="0 0 640 270" role="img" aria-label="최근 52주 서울 비중 및 주간 신규 진입 비율 (%)" aria-describedby="pa-seoul-desc-ko-d" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-seoul-desc-ko-d">2026-W01부터 2026-W52까지 KOPIS 상위 50편 중 서울 공연 비중과 전주 대비 신규 진입 편수 비율</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="54" y1="22" x2="70" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -91,7 +88,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 <text x="46.0" y="93.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="54.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="46.0" y="48.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,134.0 65.1,126.8 76.2,112.4 87.3,98.0 98.4,116.0 109.5,112.4 120.6,108.8 131.7,130.4 142.8,112.4 153.9,108.8 165.0,116.0 176.1,105.2 187.2,101.6 198.3,98.0 209.4,101.6 220.5,108.8 231.6,123.2 242.7,116.0 253.8,130.4 264.9,101.6 276.0,108.8 287.1,108.8 298.2,94.4 309.3,126.8 320.4,108.8 331.5,108.8 342.5,116.0 353.6,116.0 364.7,119.6 375.8,119.6 386.9,119.6 398.0,108.8 409.1,112.4 420.2,116.0 431.3,105.2 442.4,123.2 453.5,105.2 464.6,87.2 475.7,112.4 486.8,108.8 497.9,112.4 509.0,112.4 520.1,105.2 531.2,98.0 542.3,105.2 553.4,119.6 564.5,119.6 575.6,123.2 586.7,119.6 597.8,130.4 608.9,105.2 620.0,130.4"/>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="54.0,134.0 65.1,126.8 76.2,112.4 87.3,98.0 98.4,116.0 109.5,112.4 120.6,108.8 131.7,130.4 142.8,112.4 153.9,108.8 165.0,116.0 176.1,105.2 187.2,101.6 198.3,98.0 209.4,101.6 220.5,108.8 231.6,123.2 242.7,116.0 253.8,130.4 264.9,101.6 276.0,108.8 287.1,108.8 298.2,94.4 309.3,126.8 320.4,108.8 331.5,108.8 342.5,116.0 353.6,116.0 364.7,119.6 375.8,119.6 386.9,119.6 398.0,108.8 409.1,112.4 420.2,116.0 431.3,105.2 442.4,123.2 453.5,105.2 464.6,87.2 475.7,112.4 486.8,108.8 497.9,112.4 509.0,112.4 520.1,105.2 531.2,98.0 542.3,105.2 553.4,119.6 564.5,119.6 575.6,123.2 586.7,119.6 597.8,130.4 608.9,105.2 620.0,126.8"/>
 <polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="54.0,105.2 65.1,108.8 76.2,101.6 87.3,80.0 98.4,90.8 109.5,80.0 120.6,87.2 131.7,83.6 142.8,80.0 153.9,98.0 165.0,83.6 176.1,105.2 187.2,80.0 198.3,83.6 209.4,90.8 220.5,101.6 231.6,80.0 242.7,80.0 253.8,94.4 264.9,112.4 276.0,123.2 287.1,108.8 298.2,123.2 309.3,116.0 320.4,123.2 331.5,116.0 342.5,98.0 353.6,105.2 364.7,101.6 375.8,76.4 386.9,72.8 398.0,98.0 409.1,98.0 420.2,90.8 431.3,101.6 442.4,105.2 453.5,98.0 464.6,112.4 475.7,126.8 486.8,90.8 497.9,105.2 509.0,76.4 520.1,76.4 531.2,94.4 542.3,94.4 553.4,87.2 564.5,108.8 575.6,105.2 586.7,112.4 597.8,105.2 608.9,101.6 620.0,80.0"/>
 <text x="54.0" y="246.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">2026-W01</text>
 <text x="198.3" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W14</text>
@@ -99,8 +96,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 <text x="486.8" y="246.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">2026-W40</text>
 <text x="620.0" y="246.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
-<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-labelledby="pa-seoul-title-ko-m pa-seoul-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
-<title id="pa-seoul-title-ko-m">최근 52주 서울 비중 및 주간 신규 진입 비율 (%)</title>
+<svg class="data-chart-mobile" viewBox="0 0 360 232" role="img" aria-label="최근 52주 서울 비중 및 주간 신규 진입 비율 (%)" aria-describedby="pa-seoul-desc-ko-m" style="width:100%;height:auto;font-family:inherit">
 <desc id="pa-seoul-desc-ko-m">2026-W01부터 2026-W52까지 KOPIS 상위 50편 중 서울 공연 비중과 전주 대비 신규 진입 편수 비율</desc>
 <rect x="0" y="0" width="360" height="232" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="14" y1="22" x2="30" y2="22" stroke="var(--link, #7048e8)" stroke-width="2.4"/>
@@ -117,7 +113,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 <text x="40.0" y="86.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">75%</text>
 <line x1="48.0" y1="46.0" x2="344.0" y2="46.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="40.0" y="50.0" text-anchor="end" font-size="12" fill="var(--text-muted, #666)">100%</text>
-<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="48.0,118.0 53.8,112.2 59.6,100.7 65.4,89.2 71.2,103.6 77.0,100.7 82.8,97.8 88.6,115.1 94.4,100.7 100.2,97.8 106.0,103.6 111.8,95.0 117.6,92.1 123.5,89.2 129.3,92.1 135.1,97.8 140.9,109.4 146.7,103.6 152.5,115.1 158.3,92.1 164.1,97.8 169.9,97.8 175.7,86.3 181.5,112.2 187.3,97.8 193.1,97.8 198.9,103.6 204.7,103.6 210.5,106.5 216.3,106.5 222.1,106.5 227.9,97.8 233.7,100.7 239.5,103.6 245.3,95.0 251.1,109.4 256.9,95.0 262.7,80.6 268.5,100.7 274.4,97.8 280.2,100.7 286.0,100.7 291.8,95.0 297.6,89.2 303.4,95.0 309.2,106.5 315.0,106.5 320.8,109.4 326.6,106.5 332.4,115.1 338.2,95.0 344.0,115.1"/>
+<polyline fill="none" stroke="#868e96" stroke-width="2.0" stroke-dasharray="5,3" points="48.0,118.0 53.8,112.2 59.6,100.7 65.4,89.2 71.2,103.6 77.0,100.7 82.8,97.8 88.6,115.1 94.4,100.7 100.2,97.8 106.0,103.6 111.8,95.0 117.6,92.1 123.5,89.2 129.3,92.1 135.1,97.8 140.9,109.4 146.7,103.6 152.5,115.1 158.3,92.1 164.1,97.8 169.9,97.8 175.7,86.3 181.5,112.2 187.3,97.8 193.1,97.8 198.9,103.6 204.7,103.6 210.5,106.5 216.3,106.5 222.1,106.5 227.9,97.8 233.7,100.7 239.5,103.6 245.3,95.0 251.1,109.4 256.9,95.0 262.7,80.6 268.5,100.7 274.4,97.8 280.2,100.7 286.0,100.7 291.8,95.0 297.6,89.2 303.4,95.0 309.2,106.5 315.0,106.5 320.8,109.4 326.6,106.5 332.4,115.1 338.2,95.0 344.0,112.2"/>
 <polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="48.0,95.0 53.8,97.8 59.6,92.1 65.4,74.8 71.2,83.4 77.0,74.8 82.8,80.6 88.6,77.7 94.4,74.8 100.2,89.2 106.0,77.7 111.8,95.0 117.6,74.8 123.5,77.7 129.3,83.4 135.1,92.1 140.9,74.8 146.7,74.8 152.5,86.3 158.3,100.7 164.1,109.4 169.9,97.8 175.7,109.4 181.5,103.6 187.3,109.4 193.1,103.6 198.9,89.2 204.7,95.0 210.5,92.1 216.3,71.9 222.1,69.0 227.9,89.2 233.7,89.2 239.5,83.4 245.3,92.1 251.1,95.0 256.9,89.2 262.7,100.7 268.5,112.2 274.4,83.4 280.2,95.0 286.0,71.9 291.8,71.9 297.6,86.3 303.4,86.3 309.2,80.6 315.0,97.8 320.8,95.0 326.6,100.7 332.4,95.0 338.2,92.1 344.0,74.8"/>
 <text x="48.0" y="212.0" text-anchor="start" font-size="12" fill="var(--text-muted, #666)">26-W01</text>
 <text x="198.9" y="212.0" text-anchor="middle" font-size="12" fill="var(--text-muted, #666)">26-W27</text>
@@ -138,7 +134,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 | 뮤지컬 평균 비중 | 35.0% | 33.0% | -2.0%p |
 | 연극 평균 비중 | 5.1% | 7.1% | +2.0%p |
 | 클래식 평균 비중 | 4.4% | 4.8% | +0.3%p |
-| 주간 평균 신규 진입률 | 62.2% | 61.7% | -0.4%p |
+| 주간 평균 신규 진입률 | 62.2% | 61.8% | -0.4%p |
 | 서울 공연 평균 비중 | 67.5% | 70.4% | +2.9%p |
 | 수도권(서울·경기·인천) 평균 비중 | 81.4% | 84.0% | +2.7%p |
 | 공연장 좌석 규모 중앙값 평균 | 1,680석 | 1,652석 | -1.7% |
@@ -212,7 +208,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 
 | 주차 | 대중음악 | 뮤지컬 | 신규 진입 | 서울 비중 | 좌석 중앙값 | 예매 순위 1위 |
 |---|---:|---:|---:|---:|---:|---|
-| 2026-W52 | 32.0% | 50.0% | 26편 (52.0%) | 80.0% | 1,301석 | 오페라의 유령 40주년 스페셜 시즌 (뮤지컬) |
+| 2026-W52 | 32.0% | 50.0% | 27편 (54.0%) | 80.0% | 1,301석 | 오페라의 유령 40주년 스페셜 시즌 (뮤지컬) |
 | 2026-W51 | 38.0% | 44.0% | 33편 (66.0%) | 68.0% | 1,804석 | IVE WORLD TOUR: SHOW WHAT I AM (앵콜) (대중음악) |
 | 2026-W50 | 46.0% | 42.0% | 26편 (52.0%) | 66.0% | 1,292석 | Stray Kids World Tour: RUN IT SEOUL SPECIAL (대중음악) |
 | 2026-W49 | 62.0% | 30.0% | 29편 (58.0%) | 62.0% | 2,036석 | PLAVE World Tour: KEEP IT MANIC [서울 (앵콜) ] (대중음악) |
@@ -273,7 +269,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 
 | 월 | 주 수 | 대중음악 평균 | 뮤지컬 평균 | 연극 평균 | 클래식 평균 | 평균 신규 진입 | 서울 평균 | 좌석 중앙값 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 (52주차까지) | 3 | 38.7% | 45.3% | 5.3% | 7.3% | 28.3편 | 71.3% | 1,466석 |
+| 2026-12 (52주차까지) | 3 | 38.7% | 45.3% | 5.3% | 7.3% | 28.7편 | 71.3% | 1,466석 |
 | 2026-11 | 5 | 54.0% | 32.8% | 3.6% | 4.0% | 29.6편 | 68.0% | 1,837석 |
 | 2026-10 | 4 | 54.0% | 32.0% | 3.5% | 5.5% | 32.5편 | 75.5% | 1,858석 |
 | 2026-09 | 4 | 63.0% | 26.0% | 4.0% | 3.0% | 33.5편 | 65.0% | 1,846석 |
@@ -314,7 +310,7 @@ dataset: {"name": "2026년 한국 주간 공연 예매 순위 상위 50편 집�
 
 - [한국 주간 공연 흥행 상위 50선, 클래식 비중 12%로 상승](/ko/posts/classical-music-gains-ground-in-koreas-weekly-performance-top-50/) (2026-12-22)
 - [2026년 50주차 공연 순위, 뮤지컬 비중 42%로 상승](/ko/posts/musicals-claim-42-of-koreas-weekly-performance-top-50/) (2026-12-14)
-- [2026년 49주 차 공연 흥행 순위, 대중음악이 상위 50개 중 30개](/ko/posts/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/) (2026-12-08)
+- [2026년 49주 차 공연 흥행 순위, 대중음악이 상위 50개 중 30개](/ko/reports/pop-concerts-take-60-of-koreas-weekly-box-office-ranking/) (2026-12-08)
 - [한국 공연 주간 상위 50위, 클래식 5개 작품 진입](/ko/posts/classical-music-takes-10-of-koreas-weekly-performance-top-50/) (2026-11-30)
 - [2026년 47주 차 공연 순위, 대중음악이 58% 차지](/ko/posts/popular-music-takes-58-of-koreas-weekly-performance-chart/) (2026-11-23)
 - [국내 주간 공연 흥행 상위 50편 중 뮤지컬 46%](/ko/posts/musicals-rise-to-46-of-koreas-weekly-box-office-top-50/) (2026-11-16)
