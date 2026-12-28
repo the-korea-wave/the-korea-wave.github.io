@@ -12,7 +12,7 @@ news: {"dateline": null, "source_names": ["kopis_performance"], "source_urls": [
 og_image: "images/posts/musicals-take-half-of-koreas-weekly-performance-top-50.jpg"
 ---
 
-Musicals accounted for 25 of the 50 shows in Korea’s weekly performance ranking for 2026-W52, up from 23 the previous week. Their share rose from 46% to 50%, a four percentage point gain, keeping musicals the largest genre in the chart. The week-earlier figures here are as first counted. KOPIS has since revised W51: in the record retrieved on December 28, musicals held 22 places (44%), so the rise holds on either basis.
+Musicals accounted for 25 of the 50 shows in Korea’s weekly performance ranking for 2026-W52, up from 23 the previous week. Their share rose from 46% to 50%, a four percentage point gain, keeping musicals the largest genre in the chart. The week-earlier figures here are as first counted. KOPIS adjusts past rankings, and W51 records retrieved on December 28 showed musicals with 22 or 23 places (44% or 46%), so the rise holds on either count.
 
 ## A shift in the genre mix
 
