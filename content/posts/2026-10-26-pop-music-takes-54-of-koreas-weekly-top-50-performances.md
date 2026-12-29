@@ -23,7 +23,7 @@ Seoul hosted eight of the top ten ranked performances; the Yonezu and Xdinary He
 
 The top 50 included 13 musicals, five classical music performances, three plays, one dance performance and one Korean traditional music performance. Thirty-two productions entered the ranking this week, while eight rose and eight fell.
 
-The 54% figure describes pop music’s share of ranked productions. The digest does not provide ticket sales or revenue by genre, so the ranking alone cannot establish pop music’s share of overall box office receipts.
+The 54% figure describes pop music’s share of ranked productions. It counts productions, not tickets or revenue, so it is not pop music’s share of overall box office receipts.
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
