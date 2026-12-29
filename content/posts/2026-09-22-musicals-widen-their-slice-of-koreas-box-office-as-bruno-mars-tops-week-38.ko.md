@@ -4,6 +4,8 @@ date: "2026-09-22"
 draft: false
 description: "공연예술통합전산망(KOPIS) 2026년 38주차 집계에서 뮤지컬이 박스오피스 순위 50편 중 30%를 차지했고, 브루노 마스와 조용필이 이끄는 신규 진입작 39편이 순위표를 흔들었다."
 slug: "musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38"
+url: "/ko/reports/musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38/"
+aliases: ["/posts/musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38/"]
 keywords: ["공연 시장", "KOPIS", "뮤지컬 점유율", "브루노 마스 내한", "조용필 콘서트", "K팝 콘서트"]
 categories: ["Music & K-pop"]
 media_type: "news"

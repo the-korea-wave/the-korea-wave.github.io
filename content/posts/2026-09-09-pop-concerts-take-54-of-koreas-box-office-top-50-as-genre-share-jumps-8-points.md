@@ -4,6 +4,8 @@ date: "2026-09-09"
 draft: false
 description: "KOPIS week-36 data show pop music claiming 27 of Korea's top 50 shows, up from 46% to 54%, led by Kim Dong-ryul, WONDERLIVET and Choi Yu-ree."
 slug: "pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points"
+url: "/reports/pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points/"
+aliases: ["/posts/pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points/"]
 keywords: ["Korea performing arts", "KOPIS box office", "pop concerts", "K-pop concerts", "musical theater", "Kim Dong-ryul"]
 categories: ["Music & K-pop"]
 media_type: "news"
