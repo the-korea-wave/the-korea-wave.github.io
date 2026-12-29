@@ -4,6 +4,8 @@ date: "2026-09-22"
 draft: false
 description: "KOPIS data for week 38 of 2026 shows musicals rising to 30% of the 50 ranked performances, with 39 new entries led by Bruno Mars and Cho Yong-pil."
 slug: "musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38"
+url: "/reports/musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38/"
+aliases: ["/posts/musicals-widen-their-slice-of-koreas-box-office-as-bruno-mars-tops-week-38/"]
 keywords: ["Korea performance market", "KOPIS", "musicals", "Bruno Mars Seoul", "Cho Yong-pil", "K-pop concerts"]
 categories: ["Music & K-pop"]
 media_type: "news"

@@ -4,6 +4,8 @@ date: "2026-09-09"
 draft: false
 description: "공연예술통합전산망(KOPIS) 9월 첫째 주 집계에서 김동률·원더리벳·최유리 공연을 앞세운 대중음악이 박스오피스 상위 50편 중 27편, 점유율 54%를 차지하며 전주보다 8%p 뛰었다."
 slug: "pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points"
+url: "/ko/reports/pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points/"
+aliases: ["/posts/pop-concerts-take-54-of-koreas-box-office-top-50-as-genre-share-jumps-8-points/"]
 keywords: ["공연 박스오피스", "KOPIS", "대중음악 콘서트", "김동률", "뮤지컬", "최유리"]
 categories: ["Music & K-pop"]
 media_type: "news"
