@@ -232,7 +232,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 |---|---|---:|---:|---:|---|
 | 2026-W52 | 12-21 to 12-27 | ₩30.71B | 2.82M | ₩10,880 | Avengers: Doomsday (62.4%) |
 | 2026-W51 | 12-14 to 12-20 | ₩38.98B | 3.59M | ₩10,871 | Avengers: Doomsday (76.0%) |
-| 2026-W50 | 12-07 to 12-13 | ₩6.99B | 712,545 | ₩9,812 | White Blast (30.4%) |
+| 2026-W50 | 12-07 to 12-13 | ₩6.99B | 712,523 | ₩9,812 | White Blast (30.4%) |
 | 2026-W49 | 11-30 to 12-06 | ₩8.50B | 819,590 | ₩10,375 | White Blast (32.4%) |
 | 2026-W48 | 11-23 to 11-29 | ₩9.98B | 965,955 | ₩10,334 | White Blast (37.1%) |
 | 2026-W47 | 11-16 to 11-22 | ₩10.51B | 939,707 | ₩11,183 | White Blast (39.9%) |
@@ -328,6 +328,7 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 
 ## Related Weekly Articles
 
+- [Korea’s Top-10 Box Office Sales Fall 21.2% in Week 52](/reports/koreas-top-10-box-office-sales-fall-212-in-week-52/) (2026-12-28)
 - [Avengers: Doomsday passes 4 million admissions in South Korea](/posts/avengers-doomsday-passes-4-million-admissions-in-south-korea/) (2026-12-26)
 - [Avengers: Doomsday drives sharp rise in Korea’s weekly box office](/posts/avengers-doomsday-drives-sharp-rise-in-koreas-weekly-box-office/) (2026-12-21)
 - [Korea’s Top-10 Box Office Revenue Falls 17.8% in Week 50](/reports/koreas-top-10-box-office-revenue-falls-178-in-week-50/) (2026-12-14)
@@ -339,7 +340,6 @@ Weekly aggregates below cover only the top-10 films combined and the No. 1 title
 - [Korea’s Weekly Top 10 Box Office Revenue Falls 5.4% in Week 44](/posts/koreas-weekly-box-office-revenue-falls-54-in-week-44/) (2026-11-05)
 - [Korea’s Weekly Top 10 Box Office Revenue Falls 25.8% Despite New Releases](/posts/koreas-weekly-box-office-revenue-falls-258-despite-new-releases/) (2026-10-29)
 - [Korea’s Box Office: Top-10 Revenue Falls 45.9% in Week 42](/posts/koreas-weekly-box-office-revenue-falls-459-in-week-42/) (2026-10-20)
-- [Korea’s Box Office: Top-10 Revenue Falls 6% as Top Three Gain Share](/posts/koreas-weekly-box-office-revenue-falls-6-as-top-three-gain-share/) (2026-10-12)
 
 ## Data Date & Source
 
